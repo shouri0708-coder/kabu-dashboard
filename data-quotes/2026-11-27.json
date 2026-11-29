@@ -96,17 +96,17 @@
     },
     "GC=F": {
       "label": "金(ドル/oz)",
-      "close": 3639.6,
+      "close": 3668.5,
       "prevClose": 3535.8,
-      "chg": 2.94
+      "chg": 3.75
     },
     "GOLD_JPY_G": {
       "label": "金1g(円換算)",
-      "close": 18638,
+      "close": 18786,
       "prevClose": 18105,
-      "chg": 2.95,
+      "chg": 3.77,
       "asOf": "2026-11-27",
-      "goldUsdOz": 3639.6,
+      "goldUsdOz": 3668.5,
       "usdJpy": 159.28
     }
   },
