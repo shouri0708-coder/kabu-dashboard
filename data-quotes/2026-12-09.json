@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-09",
+  "quotes": {
+    "NVDA": {
+      "close": 132.82,
+      "prevClose": 129.86,
+      "chg": 2.28
+    },
+    "AVGO": {
+      "close": 316.37,
+      "prevClose": 312.04,
+      "chg": 1.39
+    },
+    "TSM": {
+      "close": 341.43,
+      "prevClose": 337.64,
+      "chg": 1.12
+    },
+    "AMD": {
+      "close": 437.85,
+      "prevClose": 418.96,
+      "chg": 4.51
+    },
+    "INTC": {
+      "close": 57.55,
+      "prevClose": 55.35,
+      "chg": 3.97
+    },
+    "MSFT": {
+      "close": 457.89,
+      "prevClose": 476.88,
+      "chg": -3.98
+    },
+    "AAPL": {
+      "close": 352.27,
+      "prevClose": 354.05,
+      "chg": -0.5
+    },
+    "GOOGL": {
+      "close": 282.54,
+      "prevClose": 284.55,
+      "chg": -0.71
+    },
+    "AMZN": {
+      "close": 257.55,
+      "prevClose": 259.43,
+      "chg": -0.72
+    },
+    "META": {
+      "close": 651.17,
+      "prevClose": 660.62,
+      "chg": -1.43
+    },
+    "TSLA": {
+      "close": 349.02,
+      "prevClose": 364.7,
+      "chg": -4.3
+    }
+  },
+  "extra": {
+    "^GSPC": {
+      "label": "S&P500",
+      "close": 7258.07,
+      "prevClose": 7257.08,
+      "chg": 0.01
+    },
+    "^DJI": {
+      "label": "NYダウ",
+      "close": 50735.17,
+      "prevClose": 50738.8,
+      "chg": -0.01
+    },
+    "^IXIC": {
+      "label": "ナスダック",
+      "close": 24063.38,
+      "prevClose": 24026.11,
+      "chg": 0.16
+    },
+    "JPY=X": {
+      "label": "ドル円",
+      "close": 160.99,
+      "prevClose": 160.33,
+      "chg": 0.41
+    },
+    "^TNX": {
+      "label": "米10年金利",
+      "close": 4.94,
+      "prevClose": 5,
+      "chg": -1.34
+    },
+    "CL=F": {
+      "label": "WTI原油",
+      "close": 82.35,
+      "prevClose": 82.29,
+      "chg": 0.07
+    },
+    "GC=F": {
+      "label": "金(ドル/oz)",
+      "close": 3858.6,
+      "prevClose": 3797.1,
+      "chg": 1.62
+    },
+    "GOLD_JPY_G": {
+      "label": "金1g(円換算)",
+      "close": 19972,
+      "prevClose": 19573,
+      "chg": 2.04,
+      "asOf": "2026-12-09",
+      "goldUsdOz": 3858.6,
+      "usdJpy": 160.99
+    }
+  },
+  "fund": {
+    "orukan": {
+      "name": "eMAXIS Slim 全世界株式（オール・カントリー）",
+      "nav": 36534,
+      "chgYen": 243,
+      "chgPct": 0.67,
+      "asOf": "2026-12-09",
+      "source": "みんかぶ",
+      "sourceUrl": "https://itf.minkabu.jp/fund/0331418A"
+    }
+  }
+}
