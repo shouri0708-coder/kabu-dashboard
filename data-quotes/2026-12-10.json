@@ -90,23 +90,23 @@
     },
     "CL=F": {
       "label": "WTI原油",
-      "close": 81.38,
+      "close": 81.91,
       "prevClose": 82.01,
-      "chg": -0.77
+      "chg": -0.12
     },
     "GC=F": {
       "label": "金(ドル/oz)",
-      "close": 3705.3,
+      "close": 3745.8,
       "prevClose": 3801.8,
-      "chg": -2.54
+      "chg": -1.47
     },
     "GOLD_JPY_G": {
       "label": "金1g(円換算)",
-      "close": 19250,
+      "close": 19460,
       "prevClose": 19647,
-      "chg": -2.02,
+      "chg": -0.95,
       "asOf": "2026-12-10",
-      "goldUsdOz": 3705.3,
+      "goldUsdOz": 3745.8,
       "usdJpy": 161.59
     }
   },
