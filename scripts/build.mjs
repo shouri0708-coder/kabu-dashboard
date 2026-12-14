@@ -39,11 +39,11 @@ const evItem = (e, i) => `
       <div class="ev-item">
         <div class="ev-no">${i + 1}</div>
         <div>
-          <div class="ev-tag">${e.tag}</div>
+          ${e.tag ? `<div class="ev-tag">${e.tag}</div>` : ""}
           <h5>${e.title}</h5>
           <p>${e.body}</p>
           <div class="ev-so">→ <b>だから：</b>${e.so}</div>
-          <a href="${e.url}" target="_blank" rel="noopener">${e.src}</a>
+          <a href="${e.url || e.u}" target="_blank" rel="noopener">${e.src}</a>
         </div>
       </div>`;
 
@@ -59,15 +59,15 @@ const kpiCard = (k) => `
 
 const reasonBlock = (r) => `
     <div class="reason">
-      <h3><span style="color:var(--${r.dir})">${r.mark}</span>${r.title}</h3>
+      <h3><span style="color:var(--${r.dir})">${r.mark || "◆"}</span>${r.title}</h3>
       <p>${r.body}</p>
       <div class="tsumari"><b>つまり：</b>${r.tsumari}</div>
-      <div class="tags">${r.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
+      ${(r.tags || []).length ? `<div class="tags">${r.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>` : ""}
     </div>`;
 
 const scenarioBlock = (s) => `
-    <div class="scenario ${s.type}">
-      <div class="label">${s.label}</div>
+    <div class="scenario ${s.type || "base"}">
+      ${s.label ? `<div class="label">${s.label}</div>` : ""}
       <h3>${s.title}</h3>
       <p>${s.body}</p>
       <div class="flow">${s.flow}</div>
@@ -77,7 +77,7 @@ const newsGroup = (g) => `
       <div class="news-cat">${g.cat}${g.catNote ? `<small>${g.catNote}</small>` : ""}</div>` +
   g.items.map(n => `
       <div class="news-item${n.body.replace(/<[^>]+>/g, "").length > 70 ? " long" : ""}">
-        <a href="${n.url}" target="_blank" rel="noopener">${n.title}</a><span class="src">${n.src}</span>
+        <a href="${n.url || n.u}" target="_blank" rel="noopener">${n.title}</a><span class="src">${n.src}</span>
         <p>${n.body}</p>
       </div>`).join("");
 
