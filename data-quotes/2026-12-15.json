@@ -78,9 +78,9 @@
     },
     "JPY=X": {
       "label": "ドル円",
-      "close": 161.79,
+      "close": 161.76,
       "prevClose": 161.41,
-      "chg": 0.23
+      "chg": 0.22
     },
     "^TNX": {
       "label": "米10年金利",
@@ -90,33 +90,33 @@
     },
     "CL=F": {
       "label": "WTI原油",
-      "close": 76.13,
+      "close": 76.08,
       "prevClose": 77.52,
-      "chg": -1.79
+      "chg": -1.86
     },
     "GC=F": {
       "label": "金(ドル/oz)",
-      "close": 3724.7,
+      "close": 3738.1,
       "prevClose": 3689.6,
-      "chg": 0.95
+      "chg": 1.31
     },
     "GOLD_JPY_G": {
       "label": "金1g(円換算)",
-      "close": 19374,
+      "close": 19441,
       "prevClose": 19147,
-      "chg": 1.19,
+      "chg": 1.54,
       "asOf": "2026-12-15",
-      "goldUsdOz": 3724.7,
-      "usdJpy": 161.79
+      "goldUsdOz": 3738.1,
+      "usdJpy": 161.76
     }
   },
   "fund": {
     "orukan": {
       "name": "eMAXIS Slim 全世界株式（オール・カントリー）",
-      "nav": 35476,
-      "chgYen": -186,
-      "chgPct": -0.52,
-      "asOf": "2026-12-15",
+      "nav": 35012,
+      "chgYen": -464,
+      "chgPct": -1.31,
+      "asOf": "2026-12-16",
       "source": "みんかぶ",
       "sourceUrl": "https://itf.minkabu.jp/fund/0331418A"
     }
