@@ -1,0 +1,1964 @@
+{
+ "dateLabel": "2026年12月17日（木）米国市場の終値",
+ "headerNote": "※カードの株価・指数・原油・金は、すべて2026年12月17日（木）の米国市場の終値（実測の確定値）です。<b>ラトニック商務長官の上院証言で対中規制への不安が後退し、半導体が歴史的な急反発となりました。</b>S&P500は3.19%高、ナスダック総合は4.14%高、半導体指数SOXは8.65%高。新規失業保険申請は18.1万件と57年ぶりの低水準でした。ECBは2.75%へ利上げ、引け後のマイクロン決算は過去最高です。",
+ "headline": {
+  "kicker": "きょうの結論（2026年12月17日・木の終値）",
+  "lead": "半導体が急反発 — S&P500は3.19%高",
+  "sub": "ラトニック商務長官の上院証言で「決定的な不正」が示されず、対中規制への不安が後退しました。ベッセント財務長官が将来の対中販売拡大に含みを持たせたことも重なり、エヌビディアは11.75%高です。新規失業保険申請は18.1万件と57年ぶりの低さで、景気の底堅さも確認されました。11業種すべてが上昇し、恐怖指数VIXは20.38へ低下しています。",
+  "summary": "見どころは3つです。①商務長官証言で規制不安が和らぎ、半導体指数SOXは8.65%高。②新規失業保険申請は18.1万件で、4週平均は1969年以来の低さ。③ECBは2.75%へ利上げ、引け後のマイクロン決算は過去最高でした。",
+  "evidence": [
+   {
+    "tag": "半導体",
+    "title": "商務長官証言で規制不安が後退 — エヌビディア11.75%高",
+    "body": "<b>ラトニック商務長官は上院銀行委員会で対中輸出管理の運用を擁護し、フアンCEOが密輸を知っていたとは「思わない」と述べました。</b>ベッセント財務長官は、H200より先の製品が出れば対中販売を認めうると発言。実測でエヌビディアは137.77ドル（+11.75%）です。",
+    "so": "「規制が一段と厳しくなる」という12月の前提が和らぎ、売られすぎていた半導体に買い戻しが入りました。",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+    "u": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+    "src": "Investing.com（英語）・12/17",
+    "s": "Investing.com（英語）・12/17"
+   },
+   {
+    "tag": "雇用",
+    "title": "新規失業保険申請が18.1万件 — 4週平均は57年ぶりの低さ",
+    "body": "<b>12日までの週の新規失業保険申請件数は18.1万件で、前週の19.5万件から1.4万件減り、予想も下回りました。</b>4週平均は18.7万件と1969年以来の低水準です。ただし州の失業保険システムへのサイバー攻撃で申請が抑えられた可能性も指摘されています。",
+    "so": "解雇が少ない＝景気は底堅い、という読みが株高を支えました。半面、利上げを止めにくい材料でもあります。",
+    "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+    "u": "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+    "src": "StockAnalysis（英語）・12/17",
+    "s": "StockAnalysis（英語）・12/17"
+   },
+   {
+    "tag": "ECB",
+    "title": "ECBが2.75%へ利上げ — 今後は「約束しない」",
+    "body": "<b>ECBは日本時間17日22時15分、預金金利を0.25%引き上げて2.75%としました。2026年では3回目の利上げです。</b>イランを巡るエネルギー高が理由で、今後の道筋は「あらかじめ約束しない」としました。ラガルド総裁は現水準を「ぎりぎり引き締め的」と表現しています。",
+    "so": "英中銀は据え置き、ECBは利上げと対応が割れました。あす18日は日銀の決定です。",
+    "url": "https://think.ing.com/snaps/ecb-hikes-interest-rates-again-and-brings-deposit-rate-to-275",
+    "u": "https://think.ing.com/snaps/ecb-hikes-interest-rates-again-and-brings-deposit-rate-to-275",
+    "src": "ING（英語）・12/17",
+    "s": "ING（英語）・12/17"
+   },
+   {
+    "tag": "決算",
+    "title": "マイクロンが過去最高決算 — 引け後に発表",
+    "body": "<b>マイクロンの2027年度第1四半期は売上636.1億ドル、調整後EPS39.93ドルで、会社計画（売上615億ドル±15億、EPS38.15ドル±1）と市場予想をいずれも上回りました。</b>第2四半期も売上680億ドル±15億の最高益見通しで、自社株買い枠を360億ドル追加しています。",
+    "so": "AI向けメモリーの値上がりが実際の数字で裏づけられ、半導体の戻りに根拠が加わりました。",
+    "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+    "u": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+    "src": "StockTitan（英語）・12/17",
+    "s": "StockTitan（英語）・12/17"
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "key": "SPY",
+   "name": "S&P500（市場全体の平均像）",
+   "valAttr": " id=\"v-SPY\"",
+   "valueHtml": "7,197",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-SPY\"",
+   "delta": "▲ +3.19%（12/17終値・222.52高）",
+   "why": "規制不安の後退で半導体主導の急反発。11業種すべて上昇"
+  },
+  {
+   "key": "ORUKAN",
+   "name": "オルカン（全世界株の投資信託）",
+   "valAttr": " id=\"v-ORUKAN\"",
+   "valueHtml": "35,284<span style=\"font-size:13px\">円</span>",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-ORUKAN\"",
+   "delta": "▲ +272円（+0.78%）",
+   "why": "17日公表の前回値。17日の米株高は18日夕の公表に反映"
+  },
+  {
+   "key": "DIA",
+   "name": "NYダウ（代表的な30社）",
+   "valAttr": " id=\"v-DIA\"",
+   "valueHtml": "48,974",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-DIA\"",
+   "delta": "▲ +2.21%（12/17終値・1057.37高）",
+   "why": "1,057ドル高。ハイテク比率が低く上げ幅は3指数で最小"
+  },
+  {
+   "key": "QQQ",
+   "name": "ナスダック100（ハイテク中心）",
+   "valAttr": " id=\"v-QQQ\"",
+   "valueHtml": "24,420",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-QQQ\"",
+   "delta": "▲ +4.14%（12/17終値・971.68高）",
+   "why": "SMHは8.33%高、半導体指数SOXは8.65%高でした"
+  },
+  {
+   "key": "JPY",
+   "name": "ドル円（1ドル＝何円か）",
+   "valAttr": " id=\"v-JPY\"",
+   "valueHtml": "161.53",
+   "deltaClass": "d-down",
+   "deltaAttr": " id=\"d-JPY\"",
+   "delta": "▼ −0.26円の円高（12/17終値）",
+   "why": "小動き。あす18日の日銀は1.50%への利上げが前提です"
+  },
+  {
+   "key": "US10Y",
+   "name": "米10年金利（長期金利）",
+   "valAttr": " id=\"v-US10Y\"",
+   "valueHtml": "4.97",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-US10Y\"",
+   "delta": "▲ +0.08pt（12/17・4.97%）",
+   "why": "雇用の強さと原油高で、5%が再び視野に入りました"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI原油（1バレル＝何ドル）",
+   "valAttr": " id=\"v-WTI\"",
+   "valueHtml": "81.17",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-WTI\"",
+   "delta": "▲ +3.61%（12/17・1月限）",
+   "why": "ホルムズ緊張で3日続伸し、81ドル台に乗せました"
+  },
+  {
+   "key": "GOLD",
+   "name": "金 1g（円換算）",
+   "valAttr": " id=\"v-GOLD\"",
+   "valueHtml": "19,292<span style=\"font-size:13px\">円</span>",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-GOLD\"",
+   "delta": "▲ +364円（+1.92%・円換算）",
+   "why": "国際価格3,714.90ドル/oz×ドル円の換算値。店頭価格とは差"
+  }
+ ],
+ "reasons": [
+  {
+   "mark": "▲",
+   "dir": "up",
+   "title": "規制不安の後退で半導体が歴史的な急反発",
+   "body": "<b>ラトニック商務長官の上院証言で決定的な不正の証拠が示されず、ベッセント財務長官が将来の対中販売拡大に含みを持たせました。</b>半導体指数SOXは8.65%高の10,180.03、ETFのSMHは8.33%高。エヌビディア+11.75%、AMD+11.60%、インテル+9.21%、TSM+7.10%と軒並み急騰しました。",
+   "tsumari": "つまり：12月に売られた最大の理由が「規制強化」だったため、その不安が薄れるだけで大きな買い戻しが起きました。",
+   "tags": [
+    "ロイター／Investing.com：ラトニック氏の擁護でエヌビディアが急伸（12/17）",
+    "実測：SOXは10,180.03（+8.65%）、SMHは+8.33%（実測・12/17）",
+    "実測：NVDA+11.75%、AMD+11.60%、INTC+9.21%（実測・12/17）"
+   ]
+  },
+  {
+   "mark": "▲",
+   "dir": "up",
+   "title": "失業保険申請18.1万件 — 解雇の少なさを確認",
+   "body": "<b>12日までの週の新規失業保険申請は18.1万件で、前週の19.5万件から減り、4週平均は18.7万件と1969年以来の低さになりました。</b>継続受給は168.3万件へ増加しています。州システムへのサイバー攻撃で申請が過少になった可能性も指摘されました。",
+   "tsumari": "つまり：景気の底堅さが確認され、「利上げの中でも企業の業績は崩れない」という見方を支えました。",
+   "tags": [
+    "StockAnalysis：申請18.1万件、4週平均は57年ぶりの低さ（12/17）",
+    "US News：改善は過大評価の可能性とオックスフォード・エコノミクス（12/17）",
+    "実測：米10年金利は4.97%（+0.08pt）（実測・12/17）"
+   ]
+  },
+  {
+   "mark": "⇄",
+   "dir": "mix",
+   "title": "ECBは利上げ、原油は3日続伸で81ドル台",
+   "body": "<b>ECBは預金金利を2.75%へ引き上げ、ラガルド総裁は現水準を「ぎりぎり引き締め的」と述べました。</b>一方でWTI1月限は81.17ドル（+3.61%）と3日続伸。ホルムズ海峡を巡る緊張が続き、金も3,714.90ドル/オンス（+2.09%）と反発しています。",
+   "tsumari": "つまり：株は大きく上げましたが、物価の上振れ要因（原油高）と金利の上昇は残ったままです。",
+   "tags": [
+    "ING：ECBが0.25%利上げ、預金金利2.75%へ（12/17）",
+    "実測：WTI1月限は81.17ドル（+3.61%）（実測・12/17）",
+    "実測：金は3,714.90ドル/オンス（+2.09%）（実測・12/17）"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "type": "base",
+   "label": "中立シナリオ →",
+   "title": "マイクロンの最高益が戻りの「裏づけ」になるか",
+   "body": "<b>引け後に発表されたマイクロンの決算は売上636.1億ドル・調整後EPS39.93ドルで、会社計画と市場予想をともに上回りました。</b>第2四半期も売上680億ドルの最高益見通しです。期待だけで上げていた半導体に、実際の数字が追いついた形になります。",
+   "flow": "→ だから：18日以降は「決算の中身がどこまで続くか」へ関心が移りやすくなります。"
+  },
+  {
+   "type": "flat",
+   "label": "分かれ道 ⇄",
+   "title": "対中販売の「容認」はまだ発言どまり",
+   "body": "<b>ベッセント財務長官の発言は「将来H200より先の製品が出れば認めうる」という趣旨で、許可そのものではありません。</b>エヌビディアは規制適合品の対中出荷を止めたままで、メガスピード社を巡る捜査も続いています。",
+   "flow": "→ だから：実際の許可や出荷が確認できるまで、戻りが続くかどうかは読みにくい状態です。"
+  },
+  {
+   "type": "base",
+   "label": "今週の日程 🗓",
+   "title": "あす18日は日銀の決定と今年最後の清算日",
+   "body": "<b>18日は日銀が1.25%から1.50%への利上げを決める見通しで（ロイター調査のエコノミスト70人全員）、約31年ぶりの高さになります。</b>同日は今年最後のクアドラプル・ウィッチング（清算日）にあたり、売買が膨らみやすい日です。",
+   "flow": "→ だから：週末にかけては政策発表と清算日が重なり、値動きが荒くなりやすい日程です。"
+  }
+ ],
+ "news": [
+  {
+   "cat": "📌 12月17日（木）米国市場の終値（半導体主導で3指数そろって急反発）",
+   "items": [
+    {
+     "t": "実測：S&P500は7,196.60（+3.19%・222.52高）",
+     "title": "実測：S&P500は7,196.60（+3.19%・222.52高）",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値6,974.08からの急伸です。12月に入って最大の上げ幅となりました。",
+     "body": "16日の終値6,974.08からの急伸です。12月に入って最大の上げ幅となりました。",
+     "pl": "→ 追い風。急反発",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ナスダック総合は24,420.18（+4.14%・971.68高）",
+     "title": "実測：ナスダック総合は24,420.18（+4.14%・971.68高）",
+     "u": "https://finance.yahoo.com/quote/%5EIXIC",
+     "url": "https://finance.yahoo.com/quote/%5EIXIC",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "ダウ平均は48,973.79ドル（+2.21%・1,057.37高）で、初めて4万9,000ドルに迫りました。",
+     "body": "ダウ平均は48,973.79ドル（+2.21%・1,057.37高）で、初めて4万9,000ドルに迫りました。",
+     "pl": "→ 追い風。ハイテク主導",
+     "dir": "up"
+    },
+    {
+     "t": "実測：半導体指数SOXは10,180.03（+8.65%）— 1万台を回復",
+     "title": "実測：半導体指数SOXは10,180.03（+8.65%）— 1万台を回復",
+     "u": "https://finance.yahoo.com/quote/%5ESOX",
+     "url": "https://finance.yahoo.com/quote/%5ESOX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "ETFのSMHは8.33%高、ソフトウエアのIGVは3.37%高でした。",
+     "body": "ETFのSMHは8.33%高、ソフトウエアのIGVは3.37%高でした。",
+     "pl": "→ 追い風。半導体が牽引",
+     "dir": "up"
+    },
+    {
+     "t": "実測：11業種すべてが上昇 — 情報技術が5.71%高",
+     "title": "実測：11業種すべてが上昇 — 情報技術が5.71%高",
+     "u": "https://finance.yahoo.com/quote/XLK",
+     "url": "https://finance.yahoo.com/quote/XLK",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "次いでエネルギー+2.62%、資本財+2.20%。最も小さいのは生活必需品+0.34%でした。",
+     "body": "次いでエネルギー+2.62%、資本財+2.20%。最も小さいのは生活必需品+0.34%でした。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：恐怖指数VIXは20.38（−14.26%）",
+     "title": "実測：恐怖指数VIXは20.38（−14.26%）",
+     "u": "https://finance.yahoo.com/quote/%5EVIX",
+     "url": "https://finance.yahoo.com/quote/%5EVIX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "警戒感が大きく後退しました。ラッセル2000は2,667.86（+2.34%）です。",
+     "body": "警戒感が大きく後退しました。ラッセル2000は2,667.86（+2.34%）です。",
+     "pl": "→ 追い風。警戒感の後退",
+     "dir": "up"
+    },
+    {
+     "t": "ロイター：半導体の上昇が続き、ラトニック証言が焦点に（英語）",
+     "title": "ロイター：半導体の上昇が続き、ラトニック証言が焦点に（英語）",
+     "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-jump-2-as-chips-extend-rally-lutnick-testimony-in-focus-ce7850ddda89f22c",
+     "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-jump-2-as-chips-extend-rally-lutnick-testimony-in-focus-ce7850ddda89f22c",
+     "s": "ロイター／MarketScreener（英語）・12/17",
+     "src": "ロイター／MarketScreener（英語）・12/17",
+     "sm": "寄り付き後から半導体が買われ、商務長官の証言待ちで上げ幅を広げました。",
+     "body": "寄り付き後から半導体が買われ、商務長官の証言待ちで上げ幅を広げました。",
+     "pl": "→ 追い風。買い戻し",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：エヌビディア主導のAI相場でダウは700ドル超高（英語）",
+     "title": "Yahoo Finance：エヌビディア主導のAI相場でダウは700ドル超高（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "モデルナなど半導体以外の材料株も買われ、上昇銘柄数が優勢でした。",
+     "body": "モデルナなど半導体以外の材料株も買われ、上昇銘柄数が優勢でした。",
+     "pl": "→ 追い風。上昇が優勢",
+     "dir": "up"
+    },
+    {
+     "t": "FinancialMarkets：金利上昇の中でも半導体が3%近い上昇を主導（英語）",
+     "title": "FinancialMarkets：金利上昇の中でも半導体が3%近い上昇を主導（英語）",
+     "u": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise",
+     "url": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise",
+     "s": "FinancialMarkets（英語）・12/17",
+     "src": "FinancialMarkets（英語）・12/17",
+     "sm": "通常は金利高が重しですが、この日は半導体の買い戻しが上回りました。",
+     "body": "通常は金利高が重しですが、この日は半導体の買い戻しが上回りました。",
+     "pl": "→ 中立。金利上昇は継続",
+     "dir": "mix"
+    },
+    {
+     "t": "Longbridge：半導体株の時価総額が1日で9,000億ドル増加（英語）",
+     "title": "Longbridge：半導体株の時価総額が1日で9,000億ドル増加（英語）",
+     "u": "https://longbridge.com/en/news/309098607",
+     "url": "https://longbridge.com/en/news/309098607",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "エヌビディア1社の増加分がインテルの時価総額に匹敵する規模でした。",
+     "body": "エヌビディア1社の増加分がインテルの時価総額に匹敵する規模でした。",
+     "pl": "→ 追い風。記録的な上げ",
+     "dir": "up"
+    },
+    {
+     "t": "FXEmpire：ナスダックはエヌビディアの11%高で上昇（英語）",
+     "title": "FXEmpire：ナスダックはエヌビディアの11%高で上昇（英語）",
+     "u": "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-rallies-as-nvidia-soars-11-1653320",
+     "url": "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-rallies-as-nvidia-soars-11-1653320",
+     "s": "FXEmpire（英語）・12/17",
+     "src": "FXEmpire（英語）・12/17",
+     "sm": "ただしS&P500は過去最高値からはまだ8%程度低い水準にとどまります。",
+     "body": "ただしS&P500は過去最高値からはまだ8%程度低い水準にとどまります。",
+     "pl": "→ 中立。戻りは途上",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "🤖 AI・半導体（12/17 の動き）",
+   "items": [
+    {
+     "t": "PBS：ラトニック商務長官が上院銀行委員会で証言（英語）",
+     "title": "PBS：ラトニック商務長官が上院銀行委員会で証言（英語）",
+     "u": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+     "s": "PBS（英語）・12/17",
+     "src": "PBS（英語）・12/17",
+     "sm": "シンガポールのメガスピード社を通じた対中横流しが主な論点になりました。",
+     "body": "シンガポールのメガスピード社を通じた対中横流しが主な論点になりました。",
+     "pl": "→ 中立。規制の行方が焦点",
+     "dir": "mix"
+    },
+    {
+     "t": "CBS：ラトニック氏は責任を否定、「密輸は起きる」とも発言（英語）",
+     "title": "CBS：ラトニック氏は責任を否定、「密輸は起きる」とも発言（英語）",
+     "u": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "s": "CBS News（英語）・12/17",
+     "src": "CBS News（英語）・12/17",
+     "sm": "同社を止めなかった判断は自分のものではないと述べ、規則の改善が必要としました。",
+     "body": "同社を止めなかった判断は自分のものではないと述べ、規則の改善が必要としました。",
+     "pl": "→ 中立。責任の所在は曖昧",
+     "dir": "mix"
+    },
+    {
+     "t": "CNBC：メガスピード社の幹部が「近く起訴される」と証言（英語）",
+     "title": "CNBC：メガスピード社の幹部が「近く起訴される」と証言（英語）",
+     "u": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+     "s": "CNBC（英語）・12/17",
+     "src": "CNBC（英語）・12/17",
+     "sm": "承認済みでH200が約12.7万個、中国の購入者に渡ったとも述べています。",
+     "body": "承認済みでH200が約12.7万個、中国の購入者に渡ったとも述べています。",
+     "pl": "→ 中立。捜査は継続",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：Anthropicが半導体購入へ約170億ドルの借り入れを協議（英語）",
+     "title": "Yahoo Finance：Anthropicが半導体購入へ約170億ドルの借り入れを協議（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "アポロ、ブラックストーン、ゴールドマンが組成を協議中と報じられました。",
+     "body": "アポロ、ブラックストーン、ゴールドマンが組成を協議中と報じられました。",
+     "pl": "→ 追い風。需要の裏づけ",
+     "dir": "up"
+    },
+    {
+     "t": "FinanceFeeds：スペースXのAI半導体、設計にブロードコムが関与と報道（英語）",
+     "title": "FinanceFeeds：スペースXのAI半導体、設計にブロードコムが関与と報道（英語）",
+     "u": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters",
+     "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters",
+     "s": "FinanceFeeds（英語）・12/17",
+     "src": "FinanceFeeds（英語）・12/17",
+     "sm": "製造はTSMCに委託する計画とされ、ブロードコムとTSMCの材料になりました。",
+     "body": "製造はTSMCに委託する計画とされ、ブロードコムとTSMCの材料になりました。",
+     "pl": "→ 追い風。受注の広がり",
+     "dir": "up"
+    },
+    {
+     "t": "Trefis：エヌビディアは対中出荷を停止したまま — 影響額を試算（英語）",
+     "title": "Trefis：エヌビディアは対中出荷を停止したまま — 影響額を試算（英語）",
+     "u": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+     "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+     "s": "Trefis（英語）・12/17",
+     "src": "Trefis（英語）・12/17",
+     "sm": "10月期の中国・香港向けは110.5億ドルで、売上の9.5%を占めていました。",
+     "body": "10月期の中国・香港向けは110.5億ドルで、売上の9.5%を占めていました。",
+     "pl": "→ 向かい風。中国売上の空白",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "cat": "📈 決算と個別銘柄",
+   "items": [
+    {
+     "t": "StockTitan：マイクロンが売上636.1億ドルの過去最高（英語）",
+     "title": "StockTitan：マイクロンが売上636.1億ドルの過去最高（英語）",
+     "u": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+     "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+     "s": "StockTitan（英語）・12/17",
+     "src": "StockTitan（英語）・12/17",
+     "sm": "GAAP EPSは41.19ドル。株式投資の評価益15億ドルが含まれます。",
+     "body": "GAAP EPSは41.19ドル。株式投資の評価益15億ドルが含まれます。",
+     "pl": "→ 追い風。最高益",
+     "dir": "up"
+    },
+    {
+     "t": "Panabee：マイクロンの第2四半期見通しは売上680億ドル（英語）",
+     "title": "Panabee：マイクロンの第2四半期見通しは売上680億ドル（英語）",
+     "u": "https://www.panabee.com/news/micron-earnings-q1-2027",
+     "url": "https://www.panabee.com/news/micron-earnings-q1-2027",
+     "s": "Panabee（英語）・12/17",
+     "src": "Panabee（英語）・12/17",
+     "sm": "自社株買い枠を360億ドル追加し、連続の最高益を見込んでいます。",
+     "body": "自社株買い枠を360億ドル追加し、連続の最高益を見込んでいます。",
+     "pl": "→ 追い風。強い見通し",
+     "dir": "up"
+    },
+    {
+     "t": "Benzinga：モデルナが膀胱がん治療の試験データで急騰（英語）",
+     "title": "Benzinga：モデルナが膀胱がん治療の試験データで急騰（英語）",
+     "u": "https://benzinga.com/z/22043105",
+     "url": "https://benzinga.com/z/22043105",
+     "s": "Benzinga（英語）・12/17",
+     "src": "Benzinga（英語）・12/17",
+     "sm": "実測で242.05ドル（+9.61%）。S&P500の上昇率上位に入りました。",
+     "body": "実測で242.05ドル（+9.61%）。S&P500の上昇率上位に入りました。",
+     "pl": "→ 追い風。試験データ",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：アポロがAnthropic案件の報道で急伸（英語）",
+     "title": "Yahoo Finance：アポロがAnthropic案件の報道で急伸（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/apollo-soars-7-17-billion-195244580.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-soars-7-17-billion-195244580.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "実測で113.34ドル（+6.57%）。AI向け資金需要を1.8兆ドル規模と見込む発言も。",
+     "body": "実測で113.34ドル（+6.57%）。AI向け資金需要を1.8兆ドル規模と見込む発言も。",
+     "pl": "→ 追い風。AI金融",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：ブロードコムが上昇、2027年の半導体トップ推奨にも（英語）",
+     "title": "Investing.com：ブロードコムが上昇、2027年の半導体トップ推奨にも（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-surging-today-93CH-5093010",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-surging-today-93CH-5093010",
+     "s": "Investing.com（英語）・12/17",
+     "src": "Investing.com（英語）・12/17",
+     "sm": "実測の終値は389.05ドル（+7.87%）でした。",
+     "body": "実測の終値は389.05ドル（+7.87%）でした。",
+     "pl": "→ 追い風。受注と評価",
+     "dir": "up"
+    },
+    {
+     "t": "Trefis：S&P500の下落率上位はレナー、ピルグリムズ・プライドなど（英語）",
+     "title": "Trefis：S&P500の下落率上位はレナー、ピルグリムズ・プライドなど（英語）",
+     "u": "https://www.trefis.com/stock/spy/articles/635691/sp-500-movers-winners-jbl-cien-p-losers-lvs-cmg-coin/2026-12-17",
+     "url": "https://www.trefis.com/stock/spy/articles/635691/sp-500-movers-winners-jbl-cien-p-losers-lvs-cmg-coin/2026-12-17",
+     "s": "Trefis（英語）・12/17",
+     "src": "Trefis（英語）・12/17",
+     "sm": "実測でレナーは−5.49%、スポティファイは−4.96%と全面高の中で下げました。",
+     "body": "実測でレナーは−5.49%、スポティファイは−4.96%と全面高の中で下げました。",
+     "pl": "→ 向かい風。逆行安",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "cat": "💴 為替・金利・資源",
+   "items": [
+    {
+     "t": "実測：ドル円は161.53円（−0.26円の円高）",
+     "title": "実測：ドル円は161.53円（−0.26円の円高）",
+     "u": "https://finance.yahoo.com/quote/JPY=X",
+     "url": "https://finance.yahoo.com/quote/JPY=X",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の161.79円からわずかに円高。あす18日の日銀待ちで小動きでした。",
+     "body": "16日の161.79円からわずかに円高。あす18日の日銀待ちで小動きでした。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：米10年金利は4.97%（+0.08pt）",
+     "title": "実測：米10年金利は4.97%（+0.08pt）",
+     "u": "https://finance.yahoo.com/quote/%5ETNX",
+     "url": "https://finance.yahoo.com/quote/%5ETNX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "雇用の強さと原油高で、再び5%が視野に入る水準まで上がりました。",
+     "body": "雇用の強さと原油高で、再び5%が視野に入る水準まで上がりました。",
+     "pl": "→ 向かい風。金利上昇",
+     "dir": "down"
+    },
+    {
+     "t": "実測：WTI1月限は81.17ドル（+3.61%）— 3日続伸",
+     "title": "実測：WTI1月限は81.17ドル（+3.61%）— 3日続伸",
+     "u": "https://finance.yahoo.com/quote/CLF27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLF27.NYM",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "2月限は80.64ドル（+3.46%）。限月をそろえて比べた実測値です。",
+     "body": "2月限は80.64ドル（+3.46%）。限月をそろえて比べた実測値です。",
+     "pl": "→ 向かい風。原油高",
+     "dir": "down"
+    },
+    {
+     "t": "実測：金は3,714.90ドル/オンス（+2.09%）、1gの円換算は19,292円",
+     "title": "実測：金は3,714.90ドル/オンス（+2.09%）、1gの円換算は19,292円",
+     "u": "https://finance.yahoo.com/quote/GC=F",
+     "url": "https://finance.yahoo.com/quote/GC=F",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "前日の急落から反発しました。円換算では364円高です。",
+     "body": "前日の急落から反発しました。円換算では364円高です。",
+     "pl": "→ 中立。リスク警戒は残存",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：ドル指数は106.38、1月利上げの織り込みは約80%（英語）",
+     "title": "Yahoo Finance：ドル指数は106.38、1月利上げの織り込みは約80%（英語）",
+     "u": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065909463.html",
+     "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065909463.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "CME FedWatchでの0.25%利上げ確率は80.4%と伝えられました。",
+     "body": "CME FedWatchでの0.25%利上げ確率は80.4%と伝えられました。",
+     "pl": "→ 向かい風。利上げ観測",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "cat": "🌍 世界の大きな動き",
+   "items": [
+    {
+     "t": "ING：ECBが0.25%利上げ、預金金利は2.75%へ（英語）",
+     "title": "ING：ECBが0.25%利上げ、預金金利は2.75%へ（英語）",
+     "u": "https://think.ing.com/snaps/ecb-hikes-interest-rates-again-and-brings-deposit-rate-to-275",
+     "url": "https://think.ing.com/snaps/ecb-hikes-interest-rates-again-and-brings-deposit-rate-to-275",
+     "s": "ING（英語）・12/17",
+     "src": "ING（英語）・12/17",
+     "sm": "主要リファイナンス金利は2.9%、限界貸出金利は3.15%になりました。",
+     "body": "主要リファイナンス金利は2.9%、限界貸出金利は3.15%になりました。",
+     "pl": "→ 中立。引き締め継続",
+     "dir": "mix"
+    },
+    {
+     "t": "CentralBanking：ECBは「特定の金利経路を約束しない」（英語）",
+     "title": "CentralBanking：ECBは「特定の金利経路を約束しない」（英語）",
+     "u": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978247/ecb-delivers-25bp-christmas-rate-hike",
+     "url": "https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978247/ecb-delivers-25bp-christmas-rate-hike",
+     "s": "Central Banking（英語）・12/17",
+     "src": "Central Banking（英語）・12/17",
+     "sm": "全会一致かどうかは明らかにされませんでした。ラガルド総裁は2月に退任予定です。",
+     "body": "全会一致かどうかは明らかにされませんでした。ラガルド総裁は2月に退任予定です。",
+     "pl": "→ 中立。先行きは未定",
+     "dir": "mix"
+    },
+    {
+     "t": "TheCompanyChronicle：ラガルド氏「2.75%はぎりぎり引き締め的」（英語）",
+     "title": "TheCompanyChronicle：ラガルド氏「2.75%はぎりぎり引き締め的」（英語）",
+     "u": "https://thecompanychronicle.com/story/lagarde-ecb-hike-borderline-restrictive-rate-below-inflation-december-17-2026",
+     "url": "https://thecompanychronicle.com/story/lagarde-ecb-hike-borderline-restrictive-rate-below-inflation-december-17-2026",
+     "s": "The Company Chronicle（英語）・12/17",
+     "src": "The Company Chronicle（英語）・12/17",
+     "sm": "ユーロ圏の総合物価3.7%に対し、政策金利はなお1ポイント近く低い水準です。",
+     "body": "ユーロ圏の総合物価3.7%に対し、政策金利はなお1ポイント近く低い水準です。",
+     "pl": "→ 中立。追加利上げの余地",
+     "dir": "mix"
+    },
+    {
+     "t": "Newsquawk：日銀は18日に1.50%への利上げの公算（英語）",
+     "title": "Newsquawk：日銀は18日に1.50%への利上げの公算（英語）",
+     "u": "https://www.newsquawk.com/headlines/preview-boj-rate-decision-scheduled-for-friday-18th-december-2026-anytime-after-0230gmt2130est",
+     "url": "https://www.newsquawk.com/headlines/preview-boj-rate-decision-scheduled-for-friday-18th-december-2026-anytime-after-0230gmt2130est",
+     "s": "Newsquawk（英語）・12/17",
+     "src": "Newsquawk（英語）・12/17",
+     "sm": "ロイター調査ではエコノミスト70人全員が利上げを予想しています。",
+     "body": "ロイター調査ではエコノミスト70人全員が利上げを予想しています。",
+     "pl": "→ 注目。あすの決定",
+     "dir": "mix"
+    },
+    {
+     "t": "FXStreet：介入警戒とともに円が強含み、日銀待ち（英語）",
+     "title": "FXStreet：介入警戒とともに円が強含み、日銀待ち（英語）",
+     "u": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+     "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+     "s": "FXStreet（英語）・12/17",
+     "src": "FXStreet（英語）・12/17",
+     "sm": "160円前後は過去2年に介入が入った水準で、上値を抑える要因とされています。",
+     "body": "160円前後は過去2年に介入が入った水準で、上値を抑える要因とされています。",
+     "pl": "→ 中立。介入警戒",
+     "dir": "mix"
+    },
+    {
+     "t": "TrendAndTicker：失業保険の申請はシステム障害の影響も（英語）",
+     "title": "TrendAndTicker：失業保険の申請はシステム障害の影響も（英語）",
+     "u": "https://trendandticker.com/news/markets/capital-markets/2026-12-17/jobless-claims-181000-state-portal-outages",
+     "url": "https://trendandticker.com/news/markets/capital-markets/2026-12-17/jobless-claims-181000-state-portal-outages",
+     "s": "TrendAndTicker（英語）・12/17",
+     "src": "TrendAndTicker（英語）・12/17",
+     "sm": "メリーランド州の窓口が停止し、ニュージャージー州は電話受付に切り替えました。",
+     "body": "メリーランド州の窓口が停止し、ニュージャージー州は電話受付に切り替えました。",
+     "pl": "→ 中立。データの歪み",
+     "dir": "mix"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "when": "12/17（木）（米国市場の終値）",
+   "what": "3指数そろって急反発 — S&P500は3.19%高の7,196.60",
+   "note": "ダウは2.21%高の48,973.79、ナスダック総合は4.14%高の24,420.18。11業種すべてが上昇しました（実測）"
+  },
+  {
+   "when": "12/17（木）23:00ごろ（日本時間）",
+   "what": "ラトニック商務長官が上院銀行委員会で証言",
+   "note": "対中輸出管理の運用を擁護。フアンCEOの関与は「ないと思う」と述べました（PBS・CBS）"
+  },
+  {
+   "when": "12/17（木）22:30（日本時間）",
+   "what": "新規失業保険申請が18.1万件 — 4週平均は1969年以来の低さ",
+   "note": "前週19.5万件から1.4万件減。州システムへのサイバー攻撃の影響も指摘されています（StockAnalysis）"
+  },
+  {
+   "when": "12/17（木）22:15（日本時間）",
+   "what": "ECBが預金金利を2.75%へ引き上げ",
+   "note": "2026年で3回目の利上げ。今後の金利経路は「あらかじめ約束しない」としました（ING）"
+  },
+  {
+   "when": "12/17（木）21:00（日本時間）",
+   "what": "イングランド銀行が政策金利を4.00%に据え置き（5対4）",
+   "note": "市場予想に反する据え置きで、4人は0.25%の利上げを主張しました。次回は2027年2月4日です（Investing.com）"
+  },
+  {
+   "when": "12/18（金）6:30ごろ（日本時間）",
+   "what": "マイクロンが過去最高の決算を発表",
+   "note": "売上636.1億ドル、調整後EPS39.93ドル。第2四半期は売上680億ドル±15億を見込みます（StockTitan）"
+  },
+  {
+   "when": "12/17（木）（米国市場）",
+   "what": "半導体指数SOXが8.65%高の10,180.03",
+   "note": "時価総額は1日で約9,000億ドル増加。エヌビディアの増加分はインテル1社分に匹敵します（Longbridge・実測）"
+  },
+  {
+   "when": "12/17（木）（米国・報道）",
+   "what": "Anthropicが半導体購入へ約170億ドルの借り入れを協議",
+   "note": "アポロ、ブラックストーン、ゴールドマンが組成を協議中とブルームバーグが報道（Yahoo Finance）"
+  },
+  {
+   "when": "12/17（木）（米国・報道）",
+   "what": "スペースXのAI半導体、設計にブロードコムが関与と報道",
+   "note": "製造はTSMCに委託する計画とされます。ロイターの報道で両社が買われました（FinanceFeeds）"
+  },
+  {
+   "when": "12/17（木）（米国・個別）",
+   "what": "モデルナが膀胱がん治療の試験データで急騰",
+   "note": "実測で242.05ドル（+9.61%）。S&P500の上昇率上位に入りました（Benzinga・実測）"
+  },
+  {
+   "when": "12/18（金）（日本時間）",
+   "what": "日銀が今年最後の政策決定会合の結果を公表",
+   "note": "1.25%から1.50%への利上げが市場の前提で、約31年ぶりの高さになります（ロイター調査・Newsquawk）"
+  },
+  {
+   "when": "12/18（金）（米国時間）",
+   "what": "今年最後のクアドラプル・ウィッチング（清算日）",
+   "note": "株価指数先物・オプションなど4種類の期限が重なる日で、売買が膨らみ値動きが荒くなりやすくなります"
+  },
+  {
+   "when": "12/16（水）（米国市場の終値）",
+   "what": "S&P500が1.17%高の6,974.08 — 半導体主導で反発",
+   "note": "中国側の「対中半導体の輸出拡大」発言と、アップル＝マイクロンの約85億ドル契約が材料でした（実測）"
+  },
+  {
+   "when": "12/16（水）引け後（米国時間）",
+   "what": "レナーの決算が市場予想を下回る",
+   "note": "調整後EPS0.79ドル（予想1.43ドル）。17日の実測終値は66.09ドル（−5.49%）でした（Investing.com・実測）"
+  },
+  {
+   "when": "12/24（木）（米国時間）",
+   "what": "次の新規失業保険申請件数の発表",
+   "note": "今回の急減がシステム障害によるものだったかどうかの確認点になります（TrendAndTicker）"
+  }
+ ],
+ "watch": [
+  {
+   "nm": "エヌビディア",
+   "en": "NVIDIA / NVDA",
+   "px": "$137.77",
+   "chg": 11.75,
+   "t": "prev",
+   "note": "商務長官証言で規制不安が後退し11.75%高",
+   "news": [
+    {
+     "t": "Investing.com：ラトニック氏の擁護で株価が約10%上昇（英語）",
+     "title": "Investing.com：ラトニック氏の擁護で株価が約10%上昇（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+     "s": "Investing.com（英語）・12/17",
+     "src": "Investing.com（英語）・12/17",
+     "sm": "ベッセント財務長官の「将来は対中販売を認めうる」発言も重なりました。",
+     "body": "ベッセント財務長官の「将来は対中販売を認めうる」発言も重なりました。",
+     "pl": "→ 追い風。規制不安の後退",
+     "dir": "up"
+    },
+    {
+     "t": "実測：137.77ドル（+11.75%）— 2日間で約15%の戻り",
+     "title": "実測：137.77ドル（+11.75%）— 2日間で約15%の戻り",
+     "u": "https://finance.yahoo.com/quote/NVDA",
+     "url": "https://finance.yahoo.com/quote/NVDA",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値123.28ドルからの急伸です。15日には52週安値を付けていました。",
+     "body": "16日の終値123.28ドルからの急伸です。15日には52週安値を付けていました。",
+     "pl": "→ 追い風。急反発",
+     "dir": "up"
+    },
+    {
+     "t": "CNBC：承認済みでH200が約12.7万個、中国の購入者に渡ったと証言（英語）",
+     "title": "CNBC：承認済みでH200が約12.7万個、中国の購入者に渡ったと証言（英語）",
+     "u": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+     "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+     "s": "CNBC（英語）・12/17",
+     "src": "CNBC（英語）・12/17",
+     "sm": "メガスピード社の幹部は「近く起訴される」とも述べています。",
+     "body": "メガスピード社の幹部は「近く起訴される」とも述べています。",
+     "pl": "→ 中立。捜査は継続",
+     "dir": "mix"
+    },
+    {
+     "t": "Trefis：規制適合品の対中出荷は停止したまま（英語）",
+     "title": "Trefis：規制適合品の対中出荷は停止したまま（英語）",
+     "u": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+     "url": "https://www.trefis.com/stock/nvda/articles/635672/nvda-halts-china-shipments-how-much-revenue-at-risk/2026-12-17",
+     "s": "Trefis（英語）・12/17",
+     "src": "Trefis（英語）・12/17",
+     "sm": "10月期の中国・香港向けは110.5億ドルで、売上の9.5%にあたります。",
+     "body": "10月期の中国・香港向けは110.5億ドルで、売上の9.5%にあたります。",
+     "pl": "→ 向かい風。中国売上の空白",
+     "dir": "down"
+    },
+    {
+     "t": "Yahoo Finance：Anthropicが半導体購入へ約170億ドルの借り入れを協議（英語）",
+     "title": "Yahoo Finance：Anthropicが半導体購入へ約170億ドルの借り入れを協議（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "同社が発表した5,000億ドル規模の資金計画の第1号案件になる見込みです。",
+     "body": "同社が発表した5,000億ドル規模の資金計画の第1号案件になる見込みです。",
+     "pl": "→ 追い風。需要の裏づけ",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "ブロードコム",
+   "en": "Broadcom / AVGO",
+   "px": "$389.05",
+   "chg": 7.87,
+   "t": "prev",
+   "note": "スペースXのAI半導体への関与報道で7.87%高",
+   "news": [
+    {
+     "t": "Investing.com：株価上昇の理由 — 2027年の半導体トップ推奨にも（英語）",
+     "title": "Investing.com：株価上昇の理由 — 2027年の半導体トップ推奨にも（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-surging-today-93CH-5093010",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-surging-today-93CH-5093010",
+     "s": "Investing.com（英語）・12/17",
+     "src": "Investing.com（英語）・12/17",
+     "sm": "午前の取引で約6%高と伝えられ、終値では7.87%高になりました。",
+     "body": "午前の取引で約6%高と伝えられ、終値では7.87%高になりました。",
+     "pl": "→ 追い風。評価の引き上げ",
+     "dir": "up"
+    },
+    {
+     "t": "FinanceFeeds：スペースXのAI半導体、設計に関与と報道（英語）",
+     "title": "FinanceFeeds：スペースXのAI半導体、設計に関与と報道（英語）",
+     "u": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters",
+     "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters",
+     "s": "FinanceFeeds（英語）・12/17",
+     "src": "FinanceFeeds（英語）・12/17",
+     "sm": "製造はTSMCへの委託が計画されているとロイターが伝えました。",
+     "body": "製造はTSMCへの委託が計画されているとロイターが伝えました。",
+     "pl": "→ 追い風。新規の受注観測",
+     "dir": "up"
+    },
+    {
+     "t": "実測：389.05ドル（+7.87%）",
+     "title": "実測：389.05ドル（+7.87%）",
+     "u": "https://finance.yahoo.com/quote/AVGO",
+     "url": "https://finance.yahoo.com/quote/AVGO",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値360.68ドルからの上昇です。半導体の全面高に乗りました。",
+     "body": "16日の終値360.68ドルからの上昇です。半導体の全面高に乗りました。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "TSMC",
+   "en": "TSMC / TSM",
+   "px": "$357.07",
+   "chg": 7.1,
+   "t": "prev",
+   "note": "スペースX案件の受託観測と値上げ報道で7.10%高",
+   "news": [
+    {
+     "t": "実測：357.07ドル（+7.10%）",
+     "title": "実測：357.07ドル（+7.10%）",
+     "u": "https://finance.yahoo.com/quote/TSM",
+     "url": "https://finance.yahoo.com/quote/TSM",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値333.40ドルからの上昇です。AI向け需要の継続が材料とされました。",
+     "body": "16日の終値333.40ドルからの上昇です。AI向け需要の継続が材料とされました。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "FinanceFeeds：スペースXのAI半導体の製造を受託する計画と報道（英語）",
+     "title": "FinanceFeeds：スペースXのAI半導体の製造を受託する計画と報道（英語）",
+     "u": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters",
+     "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters",
+     "s": "FinanceFeeds（英語）・12/17",
+     "src": "FinanceFeeds（英語）・12/17",
+     "sm": "設計にはブロードコムが関与するとされ、両社そろって買われました。",
+     "body": "設計にはブロードコムが関与するとされ、両社そろって買われました。",
+     "pl": "→ 追い風。受注観測",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：大型ハイテクが全面高、TSMは約4%高で推移（英語）",
+     "title": "Longbridge：大型ハイテクが全面高、TSMは約4%高で推移（英語）",
+     "u": "https://longbridge.com/en/news/309068759",
+     "url": "https://longbridge.com/en/news/309068759",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "記事は取引時間中の数字で、終値ではさらに上げ幅を広げました。",
+     "body": "記事は取引時間中の数字で、終値ではさらに上げ幅を広げました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アドバンスト・マイクロ・デバイシズ",
+   "en": "AMD / AMD",
+   "px": "$507.18",
+   "chg": 11.6,
+   "t": "prev",
+   "note": "対中販売の緩和観測で11.60%高と急騰",
+   "news": [
+    {
+     "t": "実測：507.18ドル（+11.60%）",
+     "title": "実測：507.18ドル（+11.60%）",
+     "u": "https://finance.yahoo.com/quote/AMD",
+     "url": "https://finance.yahoo.com/quote/AMD",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値454.45ドルからの急騰で、2日間で約22%上げました。",
+     "body": "16日の終値454.45ドルからの急騰で、2日間で約22%上げました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：AMD・インテル・マーベルがそろって7%高（英語）",
+     "title": "Yahoo Finance：AMD・インテル・マーベルがそろって7%高（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "記事は取引時間中の数字です。終値ではさらに上げ幅を広げました。",
+     "body": "記事は取引時間中の数字です。終値ではさらに上げ幅を広げました。",
+     "pl": "→ 追い風。半導体の全面高",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：規制不安の後退が半導体全体を押し上げ（英語）",
+     "title": "Investing.com：規制不安の後退が半導体全体を押し上げ（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+     "s": "Investing.com（英語）・12/17",
+     "src": "Investing.com（英語）・12/17",
+     "sm": "対中販売の拡大観測では、AMDも恩恵銘柄と受け止められています。",
+     "body": "対中販売の拡大観測では、AMDも恩恵銘柄と受け止められています。",
+     "pl": "→ 追い風。緩和観測",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "インテル",
+   "en": "Intel / INTC",
+   "px": "$58.59",
+   "chg": 9.21,
+   "t": "prev",
+   "note": "半導体の全面高に乗り9.21%高",
+   "news": [
+    {
+     "t": "実測：58.59ドル（+9.21%）",
+     "title": "実測：58.59ドル（+9.21%）",
+     "u": "https://finance.yahoo.com/quote/INTC",
+     "url": "https://finance.yahoo.com/quote/INTC",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値53.65ドルからの上昇です。2日続けて大きく買われました。",
+     "body": "16日の終値53.65ドルからの上昇です。2日続けて大きく買われました。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：インテルも7%超の上昇（英語）",
+     "title": "Yahoo Finance：インテルも7%超の上昇（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "記事は取引時間中の数字で、終値では9%台まで上げ幅を広げました。",
+     "body": "記事は取引時間中の数字で、終値では9%台まで上げ幅を広げました。",
+     "pl": "→ 追い風。買い戻し",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：半導体の時価総額が1日で約9,000億ドル増加（英語）",
+     "title": "Longbridge：半導体の時価総額が1日で約9,000億ドル増加（英語）",
+     "u": "https://longbridge.com/en/news/309098607",
+     "url": "https://longbridge.com/en/news/309098607",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "エヌビディア1社の増加分がインテルの時価総額に匹敵する規模でした。",
+     "body": "エヌビディア1社の増加分がインテルの時価総額に匹敵する規模でした。",
+     "pl": "→ 中立。相対的な小ささ",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "マイクロソフト",
+   "en": "Microsoft / MSFT",
+   "px": "$439.20",
+   "chg": 4,
+   "t": "prev",
+   "note": "AI関連の買い戻しで4.00%高",
+   "news": [
+    {
+     "t": "実測：439.20ドル（+4.00%）",
+     "title": "実測：439.20ドル（+4.00%）",
+     "u": "https://finance.yahoo.com/quote/MSFT",
+     "url": "https://finance.yahoo.com/quote/MSFT",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値422.29ドルからの上昇です。大型ハイテクでは上位の上げでした。",
+     "body": "16日の終値422.29ドルからの上昇です。大型ハイテクでは上位の上げでした。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：大型ハイテクが全面高、マイクロソフトも約4%高（英語）",
+     "title": "Longbridge：大型ハイテクが全面高、マイクロソフトも約4%高（英語）",
+     "u": "https://longbridge.com/en/news/309068759",
+     "url": "https://longbridge.com/en/news/309068759",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "アルファベット、メタ、テスラもそろって4%前後の上昇と伝えられました。",
+     "body": "アルファベット、メタ、テスラもそろって4%前後の上昇と伝えられました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "FinancialMarkets：金利上昇下でも半導体とAI関連が上昇を主導（英語）",
+     "title": "FinancialMarkets：金利上昇下でも半導体とAI関連が上昇を主導（英語）",
+     "u": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise",
+     "url": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise",
+     "s": "FinancialMarkets（英語）・12/17",
+     "src": "FinancialMarkets（英語）・12/17",
+     "sm": "米10年金利は4.97%まで上がりましたが、株高が上回りました。",
+     "body": "米10年金利は4.97%まで上がりましたが、株高が上回りました。",
+     "pl": "→ 中立。金利は上昇",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "アップル",
+   "en": "Apple / AAPL",
+   "px": "$328.73",
+   "chg": 0.66,
+   "t": "prev",
+   "note": "全面高の中では小幅な0.66%高",
+   "news": [
+    {
+     "t": "実測：328.73ドル（+0.66%）",
+     "title": "実測：328.73ドル（+0.66%）",
+     "u": "https://finance.yahoo.com/quote/AAPL",
+     "url": "https://finance.yahoo.com/quote/AAPL",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値326.57ドルからの小幅高。大型株では上げ幅が最も小さい部類でした。",
+     "body": "16日の終値326.57ドルからの小幅高。大型株では上げ幅が最も小さい部類でした。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "XTB：アップル＝マイクロンのメモリー契約が半導体の反発を後押し（英語）",
+     "title": "XTB：アップル＝マイクロンのメモリー契約が半導体の反発を後押し（英語）",
+     "u": "https://www.xtb.com/en/market-analysis/us-open-semiconductors-drive-nasdaq-rebound-as-micron-and-apple-strike-billion-dollar-deal",
+     "url": "https://www.xtb.com/en/market-analysis/us-open-semiconductors-drive-nasdaq-rebound-as-micron-and-apple-strike-billion-dollar-deal",
+     "s": "XTB（英語）・12/16",
+     "src": "XTB（英語）・12/16",
+     "sm": "16日発表の約85億ドルの米国産メモリー購入契約が引き続き材料です。",
+     "body": "16日発表の約85億ドルの米国産メモリー購入契約が引き続き材料です。",
+     "pl": "→ 追い風。供給の確保",
+     "dir": "up"
+    },
+    {
+     "t": "StockTitan：マイクロンが過去最高の決算 — メモリー価格は上昇基調（英語）",
+     "title": "StockTitan：マイクロンが過去最高の決算 — メモリー価格は上昇基調（英語）",
+     "u": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+     "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+     "s": "StockTitan（英語）・12/17",
+     "src": "StockTitan（英語）・12/17",
+     "sm": "メモリー高は、買い手であるアップルにとっては原価の押し上げ要因です。",
+     "body": "メモリー高は、買い手であるアップルにとっては原価の押し上げ要因です。",
+     "pl": "→ 向かい風。部材コスト",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "nm": "アルファベット（グーグル）",
+   "en": "Alphabet / GOOGL",
+   "px": "$279.92",
+   "chg": 5.23,
+   "t": "prev",
+   "note": "AIと政府需要の観測で5.23%高",
+   "news": [
+    {
+     "t": "Investing.com：株価上昇の理由 — AIと政府向け需要（英語）",
+     "title": "Investing.com：株価上昇の理由 — AIと政府向け需要（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-rallying-today-93CH-5092994",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-rallying-today-93CH-5092994",
+     "s": "Investing.com（英語）・12/17",
+     "src": "Investing.com（英語）・12/17",
+     "sm": "国防総省のAI計算基盤に約500億ドルの追加予算を求める動きが伝えられました。",
+     "body": "国防総省のAI計算基盤に約500億ドルの追加予算を求める動きが伝えられました。",
+     "pl": "→ 追い風。政府需要",
+     "dir": "up"
+    },
+    {
+     "t": "実測：279.92ドル（+5.23%）",
+     "title": "実測：279.92ドル（+5.23%）",
+     "u": "https://finance.yahoo.com/quote/GOOGL",
+     "url": "https://finance.yahoo.com/quote/GOOGL",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値266.00ドルからの上昇で、大型株では上位の上げ幅でした。",
+     "body": "16日の終値266.00ドルからの上昇で、大型株では上位の上げ幅でした。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：大型ハイテクが全面高、アルファベットも約4%高（英語）",
+     "title": "Longbridge：大型ハイテクが全面高、アルファベットも約4%高（英語）",
+     "u": "https://longbridge.com/en/news/309068759",
+     "url": "https://longbridge.com/en/news/309068759",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "記事は取引時間中の数字です。終値では5%台まで上げました。",
+     "body": "記事は取引時間中の数字です。終値では5%台まで上げました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アマゾン",
+   "en": "Amazon / AMZN",
+   "px": "$259.43",
+   "chg": 3.65,
+   "t": "prev",
+   "note": "大型ハイテクの買い戻しで3.65%高",
+   "news": [
+    {
+     "t": "実測：259.43ドル（+3.65%）",
+     "title": "実測：259.43ドル（+3.65%）",
+     "u": "https://finance.yahoo.com/quote/AMZN",
+     "url": "https://finance.yahoo.com/quote/AMZN",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値250.29ドルからの上昇です。一般消費財セクターは1.79%高でした。",
+     "body": "16日の終値250.29ドルからの上昇です。一般消費財セクターは1.79%高でした。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：大型ハイテクが全面高（英語）",
+     "title": "Longbridge：大型ハイテクが全面高（英語）",
+     "u": "https://longbridge.com/en/news/309068759",
+     "url": "https://longbridge.com/en/news/309068759",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "AI関連への資金流入が戻り、主要銘柄がそろって買われました。",
+     "body": "AI関連への資金流入が戻り、主要銘柄がそろって買われました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：Anthropicが約170億ドルの借り入れを協議（英語）",
+     "title": "Yahoo Finance：Anthropicが約170億ドルの借り入れを協議（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "同社はアマゾンが出資するAI企業で、計算基盤への投資継続を示す材料です。",
+     "body": "同社はアマゾンが出資するAI企業で、計算基盤への投資継続を示す材料です。",
+     "pl": "→ 追い風。AI投資の継続",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "メタ",
+   "en": "Meta / META",
+   "px": "$703.80",
+   "chg": 3.82,
+   "t": "prev",
+   "note": "全面高で3.82%高。欧州の制裁金は重し",
+   "news": [
+    {
+     "t": "実測：703.80ドル（+3.82%）",
+     "title": "実測：703.80ドル（+3.82%）",
+     "u": "https://finance.yahoo.com/quote/META",
+     "url": "https://finance.yahoo.com/quote/META",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値677.91ドルからの上昇で、700ドル台を回復しました。",
+     "body": "16日の終値677.91ドルからの上昇で、700ドル台を回復しました。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：メタは約4%高、大型ハイテクが全面高（英語）",
+     "title": "Longbridge：メタは約4%高、大型ハイテクが全面高（英語）",
+     "u": "https://longbridge.com/en/news/309068759",
+     "url": "https://longbridge.com/en/news/309068759",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "記事ではイタリア当局による8億8,700万ユーロの制裁金にも触れています。",
+     "body": "記事ではイタリア当局による8億8,700万ユーロの制裁金にも触れています。",
+     "pl": "→ 中立。規制コスト",
+     "dir": "mix"
+    },
+    {
+     "t": "FinancialMarkets：半導体とAI関連が上昇を主導（英語）",
+     "title": "FinancialMarkets：半導体とAI関連が上昇を主導（英語）",
+     "u": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise",
+     "url": "https://www.financialmarkets.com/article/chipmakers-drive-sp-500-rally-of-nearly-3-as-bond-yields-rise",
+     "s": "FinancialMarkets（英語）・12/17",
+     "src": "FinancialMarkets（英語）・12/17",
+     "sm": "通信サービスセクター（XLC）は2.13%高でした。",
+     "body": "通信サービスセクター（XLC）は2.13%高でした。",
+     "pl": "→ 追い風。セクター全体の上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "テスラ",
+   "en": "Tesla / TSLA",
+   "px": "$376.03",
+   "chg": 3.43,
+   "t": "prev",
+   "note": "EV納車データが支えとなり3.43%高",
+   "news": [
+    {
+     "t": "実測：376.03ドル（+3.43%）",
+     "title": "実測：376.03ドル（+3.43%）",
+     "u": "https://finance.yahoo.com/quote/TSLA",
+     "url": "https://finance.yahoo.com/quote/TSLA",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値363.56ドルからの上昇です。一般消費財セクターを押し上げました。",
+     "body": "16日の終値363.56ドルからの上昇です。一般消費財セクターを押し上げました。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：テスラは約4%高、EV納車データが支え（英語）",
+     "title": "Longbridge：テスラは約4%高、EV納車データが支え（英語）",
+     "u": "https://longbridge.com/en/news/309068759",
+     "url": "https://longbridge.com/en/news/309068759",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "記事は取引時間中の数字で、終値では3.43%高でした。",
+     "body": "記事は取引時間中の数字で、終値では3.43%高でした。",
+     "pl": "→ 追い風。販売データ",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：リスク選好の回復で大型株が全面高（英語）",
+     "title": "Yahoo Finance：リスク選好の回復で大型株が全面高（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "恐怖指数VIXは20.38まで低下し、警戒感が後退しました。",
+     "body": "恐怖指数VIXは20.38まで低下し、警戒感が後退しました。",
+     "pl": "→ 追い風。リスク選好",
+     "dir": "up"
+    }
+   ]
+  }
+ ],
+ "movers": [
+  {
+   "nm": "マーベル・テクノロジー",
+   "en": "Marvell / MRVL",
+   "pct": 11.02,
+   "why": "AI向けカスタム半導体への買い戻し",
+   "desc": "データセンター向けの通信・カスタム半導体の大手です。AI基盤の配線部分を担います。",
+   "news": [
+    {
+     "t": "実測：176.68ドル（+11.02%）",
+     "title": "実測：176.68ドル（+11.02%）",
+     "u": "https://finance.yahoo.com/quote/MRVL",
+     "url": "https://finance.yahoo.com/quote/MRVL",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値159.15ドルからの急騰です。半導体の全面高で上昇率上位に入りました。",
+     "body": "16日の終値159.15ドルからの急騰です。半導体の全面高で上昇率上位に入りました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：AMD・インテルと並び7%超の上昇（英語）",
+     "title": "Yahoo Finance：AMD・インテルと並び7%超の上昇（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "記事は取引時間中の数字で、終値では11%台まで上げ幅を広げました。",
+     "body": "記事は取引時間中の数字で、終値では11%台まで上げ幅を広げました。",
+     "pl": "→ 追い風。半導体の全面高",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "ブルーム・エナジー",
+   "en": "Bloom Energy / BE",
+   "pct": 10.51,
+   "why": "AIデータセンター向け電源への期待",
+   "desc": "燃料電池による分散型電源の会社です。データセンターへの電力供給で注目されています。",
+   "news": [
+    {
+     "t": "実測：212.21ドル（+10.51%）",
+     "title": "実測：212.21ドル（+10.51%）",
+     "u": "https://finance.yahoo.com/quote/BE",
+     "url": "https://finance.yahoo.com/quote/BE",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値192.02ドルからの急騰です。AI関連の裾野にも買いが広がりました。",
+     "body": "16日の終値192.02ドルからの急騰です。AI関連の裾野にも買いが広がりました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：Anthropicの約170億ドル借り入れ協議でAI関連が上昇（英語）",
+     "title": "Yahoo Finance：Anthropicの約170億ドル借り入れ協議でAI関連が上昇（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "データセンター向け電源としてブルーム・エナジーが8.7%高と紹介されました。",
+     "body": "データセンター向け電源としてブルーム・エナジーが8.7%高と紹介されました。",
+     "pl": "→ 追い風。AI投資の継続",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "モデルナ",
+   "en": "Moderna / MRNA",
+   "pct": 9.61,
+   "why": "膀胱がん治療の試験で良好なデータ",
+   "desc": "mRNA技術のバイオ企業です。新型コロナワクチン以降は、がん領域の開発が焦点です。",
+   "news": [
+    {
+     "t": "Benzinga：膀胱がん向けの試験データで株価が上昇（英語）",
+     "title": "Benzinga：膀胱がん向けの試験データで株価が上昇（英語）",
+     "u": "https://benzinga.com/z/22043105",
+     "url": "https://benzinga.com/z/22043105",
+     "s": "Benzinga（英語）・12/17",
+     "src": "Benzinga（英語）・12/17",
+     "sm": "52週高値を更新する場面もありました。S&P500の上昇率上位です。",
+     "body": "52週高値を更新する場面もありました。S&P500の上昇率上位です。",
+     "pl": "→ 追い風。試験データ",
+     "dir": "up"
+    },
+    {
+     "t": "実測：242.05ドル（+9.61%）",
+     "title": "実測：242.05ドル（+9.61%）",
+     "u": "https://finance.yahoo.com/quote/MRNA",
+     "url": "https://finance.yahoo.com/quote/MRNA",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値220.83ドルからの上昇です。寄り付き直後は15%高の場面もありました。",
+     "body": "16日の終値220.83ドルからの上昇です。寄り付き直後は15%高の場面もありました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "マイクロン・テクノロジー",
+   "en": "Micron / MU",
+   "pct": 7.24,
+   "why": "決算発表を前にメモリー高への期待",
+   "desc": "DRAMとNAND型メモリーの大手です。AI向けの高帯域メモリー（HBM）でも中心的な存在です。",
+   "news": [
+    {
+     "t": "StockTitan：売上636.1億ドルの過去最高、EPSも計画超え（英語）",
+     "title": "StockTitan：売上636.1億ドルの過去最高、EPSも計画超え（英語）",
+     "u": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+     "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html",
+     "s": "StockTitan（英語）・12/17",
+     "src": "StockTitan（英語）・12/17",
+     "sm": "引け後の発表です。第2四半期は売上680億ドル±15億を見込みます。",
+     "body": "引け後の発表です。第2四半期は売上680億ドル±15億を見込みます。",
+     "pl": "→ 追い風。最高益",
+     "dir": "up"
+    },
+    {
+     "t": "実測：859.81ドル（+7.24%）",
+     "title": "実測：859.81ドル（+7.24%）",
+     "u": "https://finance.yahoo.com/quote/MU",
+     "url": "https://finance.yahoo.com/quote/MU",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値801.79ドルからの上昇です。決算前から期待が先行していました。",
+     "body": "16日の終値801.79ドルからの上昇です。決算前から期待が先行していました。",
+     "pl": "→ 追い風。決算期待",
+     "dir": "up"
+    },
+    {
+     "t": "Quartz：AI向けメモリー需要で記録的な売上と報道（英語）",
+     "title": "Quartz：AI向けメモリー需要で記録的な売上と報道（英語）",
+     "u": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726",
+     "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726",
+     "s": "Quartz（英語）・12/17",
+     "src": "Quartz（英語）・12/17",
+     "sm": "自社株買い枠を360億ドル追加したことも発表されました。",
+     "body": "自社株買い枠を360億ドル追加したことも発表されました。",
+     "pl": "→ 追い風。株主還元",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アポロ・グローバル・マネジメント",
+   "en": "Apollo / APO",
+   "pct": 6.57,
+   "why": "AI向け大型融資の組成に関与と報道",
+   "desc": "米国の大手オルタナティブ運用会社です。社債やプライベート融資の組成を手がけます。",
+   "news": [
+    {
+     "t": "Yahoo Finance：Anthropic向け約170億ドルの融資協議で急伸（英語）",
+     "title": "Yahoo Finance：Anthropic向け約170億ドルの融資協議で急伸（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/apollo-soars-7-17-billion-195244580.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-soars-7-17-billion-195244580.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "同社幹部はAI関連の外部資金需要を1.8兆ドル規模と見込むと述べました。",
+     "body": "同社幹部はAI関連の外部資金需要を1.8兆ドル規模と見込むと述べました。",
+     "pl": "→ 追い風。AI金融の拡大",
+     "dir": "up"
+    },
+    {
+     "t": "実測：113.34ドル（+6.57%）",
+     "title": "実測：113.34ドル（+6.57%）",
+     "u": "https://finance.yahoo.com/quote/APO",
+     "url": "https://finance.yahoo.com/quote/APO",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値106.35ドルからの上昇です。金融セクターは2.03%高でした。",
+     "body": "16日の終値106.35ドルからの上昇です。金融セクターは2.03%高でした。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "レナー",
+   "en": "Lennar / LEN",
+   "pct": -5.49,
+   "why": "決算が市場予想を大きく下回る",
+   "desc": "米国最大級の住宅建設会社です。住宅ローン金利の影響を受けやすい業種です。",
+   "news": [
+    {
+     "t": "実測：66.09ドル（−5.49%）— S&P500の下落率トップ",
+     "title": "実測：66.09ドル（−5.49%）— S&P500の下落率トップ",
+     "u": "https://finance.yahoo.com/quote/LEN",
+     "url": "https://finance.yahoo.com/quote/LEN",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値69.93ドルからの下落です。全面高の中で逆行安となりました。",
+     "body": "16日の終値69.93ドルからの下落です。全面高の中で逆行安となりました。",
+     "pl": "→ 向かい風。逆行安",
+     "dir": "down"
+    },
+    {
+     "t": "Trefis：S&P500の下落率上位にレナーが入る（英語）",
+     "title": "Trefis：S&P500の下落率上位にレナーが入る（英語）",
+     "u": "https://www.trefis.com/stock/spy/articles/635691/sp-500-movers-winners-jbl-cien-p-losers-lvs-cmg-coin/2026-12-17",
+     "url": "https://www.trefis.com/stock/spy/articles/635691/sp-500-movers-winners-jbl-cien-p-losers-lvs-cmg-coin/2026-12-17",
+     "s": "Trefis（英語）・12/17",
+     "src": "Trefis（英語）・12/17",
+     "sm": "16日引け後の決算は調整後EPS0.79ドルで、予想1.43ドルを下回りました。",
+     "body": "16日引け後の決算は調整後EPS0.79ドルで、予想1.43ドルを下回りました。",
+     "pl": "→ 向かい風。決算未達",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "nm": "スポティファイ",
+   "en": "Spotify / SPOT",
+   "pct": -4.96,
+   "why": "ハイテク全面高の中で逆行安",
+   "desc": "音楽配信の世界最大手です。有料会員数と1人当たり単価が業績の軸になります。",
+   "news": [
+    {
+     "t": "実測：582.15ドル（−4.96%）",
+     "title": "実測：582.15ドル（−4.96%）",
+     "u": "https://finance.yahoo.com/quote/SPOT",
+     "url": "https://finance.yahoo.com/quote/SPOT",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値612.50ドルからの下落です。通信サービスの中では逆行安でした。",
+     "body": "16日の終値612.50ドルからの下落です。通信サービスの中では逆行安でした。",
+     "pl": "→ 向かい風。下落",
+     "dir": "down"
+    },
+    {
+     "t": "Trefis：S&P500の下落率上位にスポティファイが入る（英語）",
+     "title": "Trefis：S&P500の下落率上位にスポティファイが入る（英語）",
+     "u": "https://www.trefis.com/stock/spy/articles/635691/sp-500-movers-winners-jbl-cien-p-losers-lvs-cmg-coin/2026-12-17",
+     "url": "https://www.trefis.com/stock/spy/articles/635691/sp-500-movers-winners-jbl-cien-p-losers-lvs-cmg-coin/2026-12-17",
+     "s": "Trefis（英語）・12/17",
+     "src": "Trefis（英語）・12/17",
+     "sm": "ピルグリムズ・プライドなども下落率上位に並びました。",
+     "body": "ピルグリムズ・プライドなども下落率上位に並びました。",
+     "pl": "→ 向かい風。逆行安",
+     "dir": "down"
+    }
+   ]
+  }
+ ],
+ "kpiNews": {
+  "SPY": {
+   "label": "S&P500",
+   "items": [
+    {
+     "t": "実測：7,196.60（+3.19%・222.52高）",
+     "title": "実測：7,196.60（+3.19%・222.52高）",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値6,974.08からの急伸で、12月に入って最大の上げ幅です。",
+     "body": "16日の終値6,974.08からの急伸で、12月に入って最大の上げ幅です。",
+     "pl": "→ 追い風。急反発",
+     "dir": "up"
+    },
+    {
+     "t": "実測：11業種すべてが上昇 — 情報技術が5.71%高",
+     "title": "実測：11業種すべてが上昇 — 情報技術が5.71%高",
+     "u": "https://finance.yahoo.com/quote/XLK",
+     "url": "https://finance.yahoo.com/quote/XLK",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "最も小さい生活必需品でも0.34%高。全面高の一日でした。",
+     "body": "最も小さい生活必需品でも0.34%高。全面高の一日でした。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：恐怖指数VIXは20.38（−14.26%）",
+     "title": "実測：恐怖指数VIXは20.38（−14.26%）",
+     "u": "https://finance.yahoo.com/quote/%5EVIX",
+     "url": "https://finance.yahoo.com/quote/%5EVIX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "警戒感が大きく後退しました。ラッセル2000は2,667.86（+2.34%）です。",
+     "body": "警戒感が大きく後退しました。ラッセル2000は2,667.86（+2.34%）です。",
+     "pl": "→ 追い風。警戒感の後退",
+     "dir": "up"
+    },
+    {
+     "t": "ロイター：半導体の上昇が続き、商務長官の証言が焦点に（英語）",
+     "title": "ロイター：半導体の上昇が続き、商務長官の証言が焦点に（英語）",
+     "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-jump-2-as-chips-extend-rally-lutnick-testimony-in-focus-ce7850ddda89f22c",
+     "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-jump-2-as-chips-extend-rally-lutnick-testimony-in-focus-ce7850ddda89f22c",
+     "s": "ロイター／MarketScreener（英語）・12/17",
+     "src": "ロイター／MarketScreener（英語）・12/17",
+     "sm": "証言で決定的な不正が示されず、引けにかけて上げ幅を広げました。",
+     "body": "証言で決定的な不正が示されず、引けにかけて上げ幅を広げました。",
+     "pl": "→ 追い風。買い戻し",
+     "dir": "up"
+    },
+    {
+     "t": "FXEmpire：過去最高値からはまだ8%程度低い水準（英語）",
+     "title": "FXEmpire：過去最高値からはまだ8%程度低い水準（英語）",
+     "u": "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-rallies-as-nvidia-soars-11-1653320",
+     "url": "https://www.fxempire.com/forecasts/article/nasdaq-index-sp500-dow-jones-forecasts-nasdaq-rallies-as-nvidia-soars-11-1653320",
+     "s": "FXEmpire（英語）・12/17",
+     "src": "FXEmpire（英語）・12/17",
+     "sm": "12月の下げが大きかったため、急反発でも戻りの途中にとどまります。",
+     "body": "12月の下げが大きかったため、急反発でも戻りの途中にとどまります。",
+     "pl": "→ 中立。戻りは途上",
+     "dir": "mix"
+    }
+   ]
+  },
+  "ORUKAN": {
+   "label": "オルカン（eMAXIS Slim 全世界株式）",
+   "items": [
+    {
+     "t": "みんかぶ：基準価額は3万5,284円（前日比+272円／+0.78%）",
+     "title": "みんかぶ：基準価額は3万5,284円（前日比+272円／+0.78%）",
+     "u": "https://itf.minkabu.jp/fund/0331418A",
+     "url": "https://itf.minkabu.jp/fund/0331418A",
+     "s": "みんかぶ・12/17",
+     "src": "みんかぶ・12/17",
+     "sm": "17日公表の値で、16日の米国株高までを反映しています。",
+     "body": "17日公表の値で、16日の米国株高までを反映しています。",
+     "pl": "→ 追い風。小幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：17日の米国株高は18日夕の公表値に反映",
+     "title": "実測：17日の米国株高は18日夕の公表値に反映",
+     "u": "https://finance.yahoo.com/quote/ACWI",
+     "url": "https://finance.yahoo.com/quote/ACWI",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "基準価額は日本の営業日の夕方に1日1回だけ公表されます。",
+     "body": "基準価額は日本の営業日の夕方に1日1回だけ公表されます。",
+     "pl": "→ 追い風。反映は翌営業日",
+     "dir": "up"
+    },
+    {
+     "t": "実測：S&P500は+3.19%、ナスダック総合は+4.14%",
+     "title": "実測：S&P500は+3.19%、ナスダック総合は+4.14%",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "全世界株の約6割は米国株なので、米国の急反発が次の公表値を押し上げます。",
+     "body": "全世界株の約6割は米国株なので、米国の急反発が次の公表値を押し上げます。",
+     "pl": "→ 追い風。米国株高",
+     "dir": "up"
+    }
+   ]
+  },
+  "DIA": {
+   "label": "NYダウ",
+   "items": [
+    {
+     "t": "実測：48,973.79ドル（+2.21%・1,057.37高）",
+     "title": "実測：48,973.79ドル（+2.21%・1,057.37高）",
+     "u": "https://finance.yahoo.com/quote/DIA",
+     "url": "https://finance.yahoo.com/quote/DIA",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値47,916.42ドルからの上昇で、4万9,000ドルに迫りました。",
+     "body": "16日の終値47,916.42ドルからの上昇で、4万9,000ドルに迫りました。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ハイテク比率が低く、上げ幅は3指数で最小",
+     "title": "実測：ハイテク比率が低く、上げ幅は3指数で最小",
+     "u": "https://finance.yahoo.com/quote/%5EDJI",
+     "url": "https://finance.yahoo.com/quote/%5EDJI",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "30社で構成されるため、半導体の急騰が指数に効きにくい構造です。",
+     "body": "30社で構成されるため、半導体の急騰が指数に効きにくい構造です。",
+     "pl": "→ 中立。構成の違い",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：ダウは700ドル超高で引けたと報道（英語）",
+     "title": "Yahoo Finance：ダウは700ドル超高で引けたと報道（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132355126.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "記事は取引時間中の数字で、終値では1,057ドル高まで伸びました。",
+     "body": "記事は取引時間中の数字で、終値では1,057ドル高まで伸びました。",
+     "pl": "→ 追い風。上げ幅拡大",
+     "dir": "up"
+    }
+   ]
+  },
+  "QQQ": {
+   "label": "ナスダック100",
+   "items": [
+    {
+     "t": "実測：ナスダック総合は24,420.18（+4.14%・971.68高）",
+     "title": "実測：ナスダック総合は24,420.18（+4.14%・971.68高）",
+     "u": "https://finance.yahoo.com/quote/QQQ",
+     "url": "https://finance.yahoo.com/quote/QQQ",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "16日の終値23,448.50からの急伸で、3指数で最大の上げ幅でした。",
+     "body": "16日の終値23,448.50からの急伸で、3指数で最大の上げ幅でした。",
+     "pl": "→ 追い風。ハイテク主導",
+     "dir": "up"
+    },
+    {
+     "t": "実測：半導体指数SOXは10,180.03（+8.65%）",
+     "title": "実測：半導体指数SOXは10,180.03（+8.65%）",
+     "u": "https://finance.yahoo.com/quote/%5ESOX",
+     "url": "https://finance.yahoo.com/quote/%5ESOX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "ETFのSMHは8.33%高、ソフトウエアのIGVは3.37%高でした。",
+     "body": "ETFのSMHは8.33%高、ソフトウエアのIGVは3.37%高でした。",
+     "pl": "→ 追い風。半導体が牽引",
+     "dir": "up"
+    },
+    {
+     "t": "Longbridge：半導体の時価総額が1日で約9,000億ドル増加（英語）",
+     "title": "Longbridge：半導体の時価総額が1日で約9,000億ドル増加（英語）",
+     "u": "https://longbridge.com/en/news/309098607",
+     "url": "https://longbridge.com/en/news/309098607",
+     "s": "Longbridge（英語）・12/17",
+     "src": "Longbridge（英語）・12/17",
+     "sm": "エヌビディア1社の増加分がインテルの時価総額に匹敵する規模でした。",
+     "body": "エヌビディア1社の増加分がインテルの時価総額に匹敵する規模でした。",
+     "pl": "→ 追い風。記録的な上げ",
+     "dir": "up"
+    }
+   ]
+  },
+  "JPY": {
+   "label": "ドル円",
+   "items": [
+    {
+     "t": "実測：161.53円（16日比−0.26円の円高）",
+     "title": "実測：161.53円（16日比−0.26円の円高）",
+     "u": "https://finance.yahoo.com/quote/JPY=X",
+     "url": "https://finance.yahoo.com/quote/JPY=X",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "あす18日の日銀を前に小動きでした。ドル指数は106.38近辺です。",
+     "body": "あす18日の日銀を前に小動きでした。ドル指数は106.38近辺です。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    },
+    {
+     "t": "Newsquawk：日銀は18日に1.50%への利上げの公算（英語）",
+     "title": "Newsquawk：日銀は18日に1.50%への利上げの公算（英語）",
+     "u": "https://www.newsquawk.com/headlines/preview-boj-rate-decision-scheduled-for-friday-18th-december-2026-anytime-after-0230gmt2130est",
+     "url": "https://www.newsquawk.com/headlines/preview-boj-rate-decision-scheduled-for-friday-18th-december-2026-anytime-after-0230gmt2130est",
+     "s": "Newsquawk（英語）・12/17",
+     "src": "Newsquawk（英語）・12/17",
+     "sm": "ロイター調査ではエコノミスト70人全員が利上げを予想しています。",
+     "body": "ロイター調査ではエコノミスト70人全員が利上げを予想しています。",
+     "pl": "→ 注目。あすの決定",
+     "dir": "mix"
+    },
+    {
+     "t": "FXStreet：介入警戒もあって円が強含み（英語）",
+     "title": "FXStreet：介入警戒もあって円が強含み（英語）",
+     "u": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+     "url": "https://www.fxstreet.com/news/japanese-yen-strengthens-as-intervention-fears-persist-ahead-of-boj-rate-decision-202612170249",
+     "s": "FXStreet（英語）・12/17",
+     "src": "FXStreet（英語）・12/17",
+     "sm": "160円前後は過去2年に介入が入った水準で、上値を抑える要因とされます。",
+     "body": "160円前後は過去2年に介入が入った水準で、上値を抑える要因とされます。",
+     "pl": "→ 中立。介入警戒",
+     "dir": "mix"
+    }
+   ]
+  },
+  "US10Y": {
+   "label": "米10年金利",
+   "items": [
+    {
+     "t": "実測：4.97%（+0.08pt）",
+     "title": "実測：4.97%（+0.08pt）",
+     "u": "https://finance.yahoo.com/quote/%5ETNX",
+     "url": "https://finance.yahoo.com/quote/%5ETNX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "雇用の強さと原油高が重なり、再び5%が視野に入る水準になりました。",
+     "body": "雇用の強さと原油高が重なり、再び5%が視野に入る水準になりました。",
+     "pl": "→ 向かい風。金利上昇",
+     "dir": "down"
+    },
+    {
+     "t": "StockAnalysis：新規失業保険申請は18.1万件で57年ぶりの低い4週平均（英語）",
+     "title": "StockAnalysis：新規失業保険申請は18.1万件で57年ぶりの低い4週平均（英語）",
+     "u": "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+     "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/",
+     "s": "StockAnalysis（英語）・12/17",
+     "src": "StockAnalysis（英語）・12/17",
+     "sm": "解雇が少ない労働市場は、利上げを止めにくくする材料でもあります。",
+     "body": "解雇が少ない労働市場は、利上げを止めにくくする材料でもあります。",
+     "pl": "→ 向かい風。利上げ圧力",
+     "dir": "down"
+    },
+    {
+     "t": "Yahoo Finance：1月の0.25%利上げの織り込みは約80%（英語）",
+     "title": "Yahoo Finance：1月の0.25%利上げの織り込みは約80%（英語）",
+     "u": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065909463.html",
+     "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065909463.html",
+     "s": "Yahoo Finance（英語）・12/17",
+     "src": "Yahoo Finance（英語）・12/17",
+     "sm": "CME FedWatchでの確率は80.4%と伝えられました。ドル指数は106.38です。",
+     "body": "CME FedWatchでの確率は80.4%と伝えられました。ドル指数は106.38です。",
+     "pl": "→ 向かい風。利上げ観測",
+     "dir": "down"
+    }
+   ]
+  },
+  "WTI": {
+   "label": "WTI原油",
+   "items": [
+    {
+     "t": "実測：1月限は81.17ドル（+3.61%）— 3日続伸",
+     "title": "実測：1月限は81.17ドル（+3.61%）— 3日続伸",
+     "u": "https://finance.yahoo.com/quote/CLF27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLF27.NYM",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "2月限は80.64ドル（+3.46%）。限月をそろえて比べた実測値です。",
+     "body": "2月限は80.64ドル（+3.46%）。限月をそろえて比べた実測値です。",
+     "pl": "→ 向かい風。原油高",
+     "dir": "down"
+    },
+    {
+     "t": "実測：15日の76.08ドルから3日で約7%の上昇",
+     "title": "実測：15日の76.08ドルから3日で約7%の上昇",
+     "u": "https://finance.yahoo.com/quote/CL=F",
+     "url": "https://finance.yahoo.com/quote/CL=F",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "ホルムズ海峡を巡る緊張と、16日の米在庫の取り崩しが重なっています。",
+     "body": "ホルムズ海峡を巡る緊張と、16日の米在庫の取り崩しが重なっています。",
+     "pl": "→ 向かい風。地政学",
+     "dir": "down"
+    },
+    {
+     "t": "ING：ECBはエネルギー高を理由に2.75%へ利上げ（英語）",
+     "title": "ING：ECBはエネルギー高を理由に2.75%へ利上げ（英語）",
+     "u": "https://think.ing.com/snaps/ecb-hikes-interest-rates-again-and-brings-deposit-rate-to-275",
+     "url": "https://think.ing.com/snaps/ecb-hikes-interest-rates-again-and-brings-deposit-rate-to-275",
+     "s": "ING（英語）・12/17",
+     "src": "ING（英語）・12/17",
+     "sm": "原油高が物価を押し上げ、中央銀行の判断に影響し始めています。",
+     "body": "原油高が物価を押し上げ、中央銀行の判断に影響し始めています。",
+     "pl": "→ 向かい風。物価への波及",
+     "dir": "down"
+    }
+   ]
+  },
+  "GOLD": {
+   "label": "金（1g・円換算）",
+   "items": [
+    {
+     "t": "実測：国際価格は3,714.90ドル/オンス（+2.09%）",
+     "title": "実測：国際価格は3,714.90ドル/オンス（+2.09%）",
+     "u": "https://finance.yahoo.com/quote/GC=F",
+     "url": "https://finance.yahoo.com/quote/GC=F",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "前日の急落から反発しました。1gの円換算は19,292円（+364円）です。",
+     "body": "前日の急落から反発しました。1gの円換算は19,292円（+364円）です。",
+     "pl": "→ 中立。反発",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：円換算はドル円161.53円で計算",
+     "title": "実測：円換算はドル円161.53円で計算",
+     "u": "https://finance.yahoo.com/quote/JPY=X",
+     "url": "https://finance.yahoo.com/quote/JPY=X",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "国際価格×ドル円÷31.1035の換算値で、国内の店頭小売価格とは差があります。",
+     "body": "国際価格×ドル円÷31.1035の換算値で、国内の店頭小売価格とは差があります。",
+     "pl": "→ 中立。換算値",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：株高でも金が上がる — 地政学の警戒は残存",
+     "title": "実測：株高でも金が上がる — 地政学の警戒は残存",
+     "u": "https://finance.yahoo.com/quote/%5EVIX",
+     "url": "https://finance.yahoo.com/quote/%5EVIX",
+     "s": "実測・12/17",
+     "src": "実測・12/17",
+     "sm": "VIXは20.38まで下がりましたが、原油と金は同時に上昇しました。",
+     "body": "VIXは20.38まで下がりましたが、原油と金は同時に上昇しました。",
+     "pl": "→ 中立。警戒は残る",
+     "dir": "mix"
+    }
+   ]
+  }
+ },
+ "prevIdx": {
+  "SPY": {
+   "label": "S&P500",
+   "prevIdx": 7197
+  },
+  "DIA": {
+   "label": "NYダウ",
+   "prevIdx": 48974
+  },
+  "QQQ": {
+   "label": "ナスダック",
+   "prevIdx": 24420
+  }
+ },
+ "footerAsOf": "カードの株価・指数・原油・金は、すべて2026年12月17日（木）の米国市場の終値（実測の確定値）です。S&P500は7,196.60（+3.19%・222.52高）、ダウ平均は48,973.79ドル（+2.21%・1,057.37高）、ナスダック総合は24,420.18（+4.14%・971.68高）。米10年金利は4.97%、ドル円は161.53円、WTI1月限は81.17ドル（+3.61%）、金は3,714.90ドル/オンス（1gの円換算19,292円・+364円）です。オルカンの基準価額は17日公表の3万5,284円（+272円）で、これは16日の米国株高までを反映した値です（17日分は18日夕に公表）。急反発の引き金は、ラトニック商務長官の上院銀行委員会での証言で決定的な不正が示されず、対中半導体規制への不安が後退したことです。ベッセント財務長官が「将来H200より先の製品が出れば対中販売を認めうる」と述べたことも重なりました。実測では11業種すべてが上昇し、情報技術+5.71%が牽引。エネルギー+2.62%、資本財+2.20%、通信サービス+2.13%、金融+2.03%と続き、最も小さい生活必需品でも+0.34%でした。半導体指数SOXは10,180.03（+8.65%）、ETFのSMHは+8.33%、ソフトウエアのIGVは+3.37%。恐怖指数VIXは20.38（−14.26%）、ラッセル2000は2,667.86（+2.34%）です。個別ではエヌビディアが+11.75%、AMDが+11.60%、マーベルが+11.02%、ブルーム・エナジーが+10.51%、モデルナが+9.61%（膀胱がん治療の試験データ）、インテルが+9.21%と大きく上げ、全面高の中でレナーが−5.49%（16日引け後の決算未達）、スポティファイが−4.96%と逆行安でした。マクロでは、12日までの週の新規失業保険申請件数が18.1万件（前週19.5万件）と予想を下回り、4週平均は18.7万件と1969年以来の低さになりました。ただし州の失業保険システムへのサイバー攻撃で申請が過少になった可能性も指摘されています。ECBは日本時間22時15分に預金金利を2.75%へ引き上げ（2026年で3回目）、ラガルド総裁は現水準を「ぎりぎり引き締め的」と表現しました。その3時間前にはイングランド銀行が5対4の僅差で4.00%据え置きを決めており、主要中銀の対応が割れています。一方で引き締めの前提は変わらず、1月の0.25%利上げの織り込みは約80%、米10年金利は4.97%、ドル指数は106.38近辺です。引け後にはマイクロンが2027年度第1四半期の決算を発表し、売上636.1億ドル・調整後EPS39.93ドルと会社計画・市場予想をともに上回る過去最高となりました。第2四半期は売上680億ドル±15億の見通しで、自社株買い枠を360億ドル追加しています。今後の予定は、18日に日銀の政策決定（1.25%→1.50%への利上げが前提）と今年最後のクアドラプル・ウィッチング（清算日）、24日に次の新規失業保険申請件数の発表です。",
+ "date": "2026-12-17",
+ "glossary": [
+  {
+   "q": "CPI（消費者物価指数）とは？",
+   "a": "私たちが買うモノ・サービスの値段がどれだけ上がったかを示す「物価の体温計」。物価の上がり方が強いと、中央銀行は金利を上げて経済を冷まそうとするため、株にはマイナスに働きやすい指標です。「コアCPI」は変動の激しい食品・エネルギーを除いた数字で、物価の基調を見るのに使われます。"
+  },
+  {
+   "q": "FRB・FOMC・利上げって？",
+   "a": "FRBは米国の中央銀行、FOMCはその金利を決める会合です。金利が上がるとお金を借りるコストが増え、企業活動や株式投資にブレーキがかかるため、「利上げ観測が強まる＝株安要因」となるのが基本です。"
+  },
+  {
+   "q": "なぜ原油が上がると株が下がるの？",
+   "a": "原油は輸送・製造・電力などあらゆる産業のコストに直結します。原油高→物価高→金利が下がりにくい→株に不利、という連鎖です。ただしエネルギー関連企業にとっては収益増となり、株価の追い風になります。"
+  },
+  {
+   "q": "S&P500・ダウ・ナスダックの違いは？",
+   "a": "S&P500は米国の主要500社の平均で「市場全体」を映す指数。ダウは有名な大企業30社だけの平均。ナスダックはAppleやNVIDIAなどハイテク企業の比率が高い指数で、金利やAI関連ニュースに敏感に動きます。"
+  },
+  {
+   "q": "「織り込み」「様子見」ってどういう意味？",
+   "a": "「織り込み」は、将来の出来事（利上げなど）を予想して、株価に先に反映させておくこと。予想どおりの結果なら株価はあまり動かず、予想と違うと大きく動きます。「様子見」は重要な発表の前に売買を控えること。"
+  },
+  {
+   "q": "PPI（卸売物価指数）とCPIの違いは？",
+   "a": "CPIが「消費者が買う値段」なら、PPIは「企業同士が取引する値段（卸値）」の物価指数です。卸値は数カ月遅れて消費者の値段に反映されることが多いため、PPIは「未来のCPIの先行ヒント」として注目されます。両方落ち着いていれば、インフレ鎮静の説得力が増します。"
+  },
+  {
+   "q": "決算・EPS・ガイダンスって？",
+   "a": "決算は企業の「成績発表」（3カ月ごと）。EPSは1株あたりの利益で、成績の代表的な数字です。ガイダンスは会社自身による「来期の見通し」。株価は過去の成績より未来を見るので、決算の数字が良くてもガイダンスが弱いと売られ、逆に数字が悪くてもガイダンスが強ければ買われることがよくあります。"
+  },
+  {
+   "q": "PER（株価収益率）って何？",
+   "a": "「株価が1株利益の何倍まで買われているか」を示す割高・割安の目安です。例えばPER 30倍なら「30年分の利益に相当する値段」。成長期待が高い企業ほどPERは高くなります（NVIDIAは30倍台、成熟企業は15倍前後が目安）。高PER株は期待で買われている分、期待が崩れたときの下げも大きくなりがちです。"
+  },
+  {
+   "q": "時価総額って何？",
+   "a": "「株価 × 発行株式数」＝会社全体の値段です。米国の巨大テックは数兆ドル規模（NVIDIAは約5兆ドル＝日本の国家予算の数倍）。時価総額が大きい企業ほど指数（S&P500など）への影響も大きいため、大型株の急落は市場全体を揺らします。"
+  },
+  {
+   "q": "ETF（上場投資信託）って何？",
+   "a": "たくさんの株を詰め合わせて1つの商品にした「株の福袋」です。例えばSPYはS&P500全体、QQQはナスダック100に連動します。1本買うだけで数百社に分散投資できるため、初心者の定番。このダッシュボードの指数概算もETFの値動きから計算しています。"
+  },
+  {
+   "q": "長期金利（10年債利回り）と株の関係は？",
+   "a": "米国債の利回り（金利）が上がると、「リスクのある株より安全な債券でいいや」という資金移動が起こり、株には逆風になります。特に将来の利益に期待して買われているハイテク株は金利上昇に弱め。逆に金利低下はハイテク株の追い風です。"
+  },
+  {
+   "q": "円高・円安は米国株投資にどう影響する？",
+   "a": "日本から米国株を買う場合、株価とは別に為替の損益が乗ります。円安（1ドル150円→160円）になると持っている米国株の円建て価値は増え、円高になると減ります。「株は上がったのに円高で利益が消えた」も起こり得るので、ドル円の動き（このページ上部に表示）もセットで見るのがおすすめです。"
+  },
+  {
+   "q": "時間外取引（プレ・アフター）って何？",
+   "a": "通常取引（日本時間 夜22:30〜朝5:00頃）の前後にも取引できる時間帯があります。前が「プレマーケット」（夕方17:00頃〜）、後が「アフターマーケット」（朝5:00〜9:00頃）。決算発表は引け後に出ることが多いため、アフターの急騰急落は翌日の相場の予告編になります。参加者が少なく値が飛びやすい点には注意。"
+  },
+  {
+   "q": "「利益確定売り」「押し目買い」って？",
+   "a": "利益確定売りは、値上がりした株を売って利益を現金にすること。最高値更新の後に小さく下げるのは大抵これで、悪材料とは限りません。押し目買いは、上昇トレンド中の一時的な下げ（押し目）を狙って買うこと。「上がったら売る人、下がったら買う人」が交錯して相場は動きます。"
+  },
+  {
+   "q": "ローソク足チャートの見方（超入門）",
+   "a": "チャートの1本1本が「1日の値動き」を表します。四角い部分（実体）は始値と終値の間で、上に伸びるヒゲはその日の高値、下のヒゲは安値。実体が長い陽線（上昇）は買いの勢いが強かった日、長い上ヒゲは「高値で売りに押された」サインです。まずは「実体が長いか短いか」だけ見るのでも十分役立ちます。"
+  },
+  {
+   "q": "利上げの「織り込み確率」って何？",
+   "a": "金利先物の値動きから逆算した、「市場が次の会合で利上げを何%の確率で見込んでいるか」という数字です（CMEのFedWatchが有名）。例えば9月の利上げ確率が73%→85%と動けば、それだけで金利やドルが先に反応します。実際の決定より「確率の変化」が相場を動かすことが多く、このダッシュボードでも頻繁に登場する指標です。"
+  },
+  {
+   "q": "ドットチャートって？",
+   "a": "FOMC参加者ひとりひとりが「今後の政策金利はこのくらい」と予想した点（ドット）を散らばせた図で、年4回（3・6・9・12月）の会合で公表されます。今回の利上げの有無より「来年はどこまで続くか」が読めるため、株式市場は声明文と同じくらいこの図を注視します。点の集まりが上に動けば「タカ派」、下なら「ハト派」と受け止められます。"
+  },
+  {
+   "q": "円キャリー取引と「巻き戻し」って？",
+   "a": "金利の低い円を借りて、金利の高いドル資産（米国株・米国債など）で運用する取引です。日米の金利差が大きいほど儲かるため、円安と米国株高を同時に支える力になります。逆に日銀が利上げして金利差が縮んだり、急な円高が来ると、一斉に手じまい（巻き戻し）が起きて米国株まで売られることがあります。"
+  },
+  {
+   "q": "PCE（個人消費支出物価指数）とCPIの違いは？",
+   "a": "どちらも物価の指標ですが、FRBが「2%目標」の判断に使うのはPCEです。CPIは家計の買い物かごを固定して測るのに対し、PCEは消費者が実際に買ったもの全体（医療費なども含む）で測るため、対象が広く、変動が少しなだらかになります。市場ではCPI（毎月中旬）が先に出て話題になり、PCE（月末）が答え合わせになる流れです。"
+  },
+  {
+   "q": "セクターローテーション（主役交代）って？",
+   "a": "相場全体の資金が、ある業種から別の業種へ移動することです。例えば「AI半導体が買われる → 利益確定してAIソフトへ → さらにAIサーバー企業へ」といった流れ。指数がほとんど動かない日でも中身では大きく主役が入れ替わっていることがあり、上昇の裾野が広がるなら相場の持続力にとっては健全なサインと見られます。"
+  },
+  {
+   "q": "為替介入って？",
+   "a": "政府・日銀が市場で直接ドルを売って円を買い、円安を止めようとする操作です。2026年夏には過去最大の15.4兆円規模で、米国も協調する異例の介入がありました。ただ効果は一時的になりがちで、根本は日米の金利差です。介入の前に当局が銀行に相場水準を問い合わせる「レートチェック」が観測されると、それだけで円が買われることもあります。"
+  },
+  {
+   "q": "ドル決済システムからの排除（二次制裁）って？",
+   "a": "国際的な取引の多くは米ドルで決済され、送金は最終的に米国の銀行網を通ります。米国が「この相手と取引したらドル決済をさせない」と決めると、その企業は世界中との商売が事実上できなくなります。制裁対象の国ではなく、その国と取引する第三国の企業を狙うので「二次制裁」と呼びます。9月22日にベッセント財務長官が、イラン機に燃料や着陸業務を提供した海外の空港・企業を排除すると警告したのがこの例です。原油や物流のコストに響きます。"
+  },
+  {
+   "q": "先物の「限月（げんげつ）」「期近」って？",
+   "a": "原油などの先物は「いつ受け渡すか」ごとに別の契約に分かれていて、その受け渡しの月を限月と呼びます。いちばん近い限月を「期近（きぢか）」といい、ニュースの「WTI原油の価格」はたいていこの期近の値段です。期近は満期になると次の限月に入れ替わるので、その日だけは違う契約どうしを比べることになり、値段が飛んで見えます。9月22日がまさにそれで、自動計算では−6%に見えましたが、同じ11月限どうしの本当の下げは−2.58%でした。"
+  },
+  {
+   "q": "イールドカーブ（長短金利差）って？",
+   "a": "同じ国債でも、返してもらうまでの期間が2年のものと10年のものでは金利が違います。この期間ごとの金利を並べた線をイールドカーブと呼び、ふつうは期間が長いほど金利が高くなります。銀行は短い期間で安く資金を集めて長い期間で高く貸すのが本業なので、この「差」が広いほど儲かります。9月22日に銀行株が3%前後そろって下げたのは、10年と2年の金利差が0.25%（2月は0.74%）まで縮んでいたためです。"
+  },
+  {
+   "q": "ホルムズ海峡を迂回するパイプラインって？",
+   "a": "湾岸の産油国から出る原油の多くは、ふつうホルムズ海峡を通る船で運ばれます。ただしサウジアラビアには、東部の油田から国土を横切って紅海側のヤンブー港まで原油を送る「東西パイプライン」があり、ここを使えば海峡を通らずに輸出できます。日量で最大400万バレルを運べる能力があり、海峡が使えないときの逃げ道になります。9月23日には、無人機攻撃で止まっていたこのパイプラインが再稼働したと報じられ、原油の下げ材料として意識されました。"
+  },
+  {
+   "q": "PMI（購買担当者景気指数）って？",
+   "a": "企業で仕入れを担当する人に「先月と比べて生産・受注・雇用は増えたか減ったか」と毎月アンケートを取り、指数にしたものです。50が「変わらない」の境目で、上なら拡大、下なら縮小です。政府の統計より早く出るので景気の先回りに使われ、同じ調査の「投入物価」の指数は物価の先行きを映します。9月23日に出た9月の米国の速報値は総合58.4と5年ぶりの高さでしたが、投入物価が66.4と2022年10月以来の高さになり、株は利上げ警戒で下げました。"
+  },
+  {
+   "q": "国債の入札って？ 不調だとなぜ金利が上がるの？",
+   "a": "国は国債を売ってお金を借ります。その売り出しは入札で、買いたい人が「この利回りなら買います」と札を入れ、国は低い利回りの札から順に売ります。買い手が少ないと、より高い利回りを提示しないと売り切れないので落札利回りが上がり、市場全体の金利の目安を押し上げます。9月23日の5年債入札では最高落札利回りが5.033%と直近6回の平均4.186%を大きく上回り、この「買い手が引いた」結果が同じ日の10年金利5.11%への上昇を後押ししました。"
+  },
+  {
+   "q": "関税の「一時休戦」って？",
+   "a": "国どうしが関税のかけ合いをいったん止め、期限を区切って「これ以上は上乗せしない」と約束することです。米国と中国は2025年10月に韓国・釜山で休戦を結び、双方が関税と輸出規制の上乗せを止め、中国が米国産品の購入を増やすことで合意しました。期限が近づくと「切れたら関税が上がるのでは」という不安で、輸入に頼る小売や中国で売る半導体の株が売られやすくなります。9月24日に期限は来年1月10日まで約2か月延長されました。"
+  },
+  {
+   "q": "フォワードガイダンス（先行き指針）って？",
+   "a": "中央銀行が「当面は金利を上げません」といった先々の方針をあらかじめ示して、市場の不安を和らげる手法です。先の道筋が分かると企業や投資家は計画を立てやすく、株価も落ち着きやすくなります。9月24日、ウィリアムズNY連銀総裁はロンドンでの講演で「明示的なフォワードガイダンスの時代は終わった」と述べました。これからは毎回の物価や雇用の数字しだいで判断するという宣言に近く、指標が出るたびに金利と株価が振れやすくなります。"
+  },
+  {
+   "q": "新規失業保険申請件数って？",
+   "a": "先週アメリカで新たに失業保険を申し込んだ人の数で、毎週木曜の日本時間21時30分に発表されます。雇用統計が月1回なのに対して週ごとに出るので、労働市場の温度をいち早く測れます。申請が少ないほど「企業が人を手放していない」ことを意味し、賃金が下がりにくいので物価も下がりにくい、とFRBは受け取ります。だから今の局面では、申請が少ない＝良い数字ほど金利が上がって株の重しになりやすいのです。"
+  }
+ ]
+}
