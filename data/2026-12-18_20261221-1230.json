@@ -1,0 +1,2599 @@
+{
+ "dateLabel": "2026年12月18日（金）米国市場の終値 ／ ニュースは2026年12月21日（月）12:30 JST時点",
+ "headerNote": "※カードの株価・指数・原油・金は、すべて2026年12月18日（金）の米国市場の終値（実測の確定値）です。ニュースと解説は21日（月）昼12時30分（日本時間）までの内容に更新しています。<b>米上院が20日未明、AI向け先端半導体の輸出規制を強める法案を全会一致で可決し、下院に送りました。</b>下院は21日にも採決する見通しです。ホルムズ海峡では週末も船への攻撃が続いています。",
+ "headline": {
+  "kicker": "きょうの結論（株価は12月18日・金の終値／ニュースは12月21日 12:30 JST時点）",
+  "lead": "米上院がAI半導体の輸出規制を可決 — 下院は21日にも採決",
+  "sub": "米上院が20日未明、AI向け先端半導体の輸出規制を強める法案を全会一致で可決し、下院に送りました。先端チップに不正転売を見つける仕組みの搭載を義務づける内容で、シューマー院内総務は「ファンCEOとエヌビディアへの巨大な止まれの標識だ」と述べています。下院は21日にも採決する見通しです。ホルムズ海峡では週末も船への攻撃が続きました。",
+  "summary": "まだ法律ではなく、下院の採決と大統領署名が残っています。成立すれば半導体の輸出に新しい手続きが加わるため、影響の大きさは条文の詰め方しだいです。相場の次の材料は23日の11月PCE物価指数です。",
+  "evidence": [
+   {
+    "tag": "規制",
+    "title": "米上院がAI半導体の輸出規制法案を全会一致で可決",
+    "body": "<b>米上院は20日未明、AI向け先端半導体の輸出規制を強める「輸出管理近代化法（S.6088）」を全会一致で可決し、下院に送りました。</b>AI OVERWATCH法・チップ安全保障法・MATCH法を1本にまとめた内容です。1兆ドル規模の国防予算法案が下院で否決されたため、半導体関連の条文だけを切り離して通した形です。",
+    "so": "下院の可決と大統領の署名が残っており、この時点ではまだ法律になっていません。",
+    "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "u": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "src": "ロイター／Investing.com（英語）・12/20",
+    "s": "ロイター／Investing.com（英語）・12/20"
+   },
+   {
+    "tag": "中身",
+    "title": "先端チップに「不正転売を見つける仕組み」の搭載を義務化",
+    "body": "<b>チップ安全保障法の部分では、輸出される先端チップに、不正に転売されていないかを確認する仕組みの搭載を施行から1年以内に義務づけます。</b>中国やイランなどへの最先端チップと製造装置の輸出を止め、企業に先端チップの所在を追跡させる内容も含みます。シューマー院内総務は下院に早期の採決を促しました。",
+    "so": "半導体メーカーには、売る前と売った後の両方で手間とコストが増える仕組みです。",
+    "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+    "u": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+    "src": "ザ・ヒル（英語）・12/20",
+    "s": "ザ・ヒル（英語）・12/20"
+   },
+   {
+    "tag": "中東",
+    "title": "ホルムズ海峡で週末も攻撃 — ばら積み船が被弾して火災",
+    "body": "<b>UKMTOは20日21時45分（GMT）、ホルムズ海峡でばら積み船の右舷後部が正体不明の飛翔体に被弾して火災が発生したと確認しました。</b>別にタンカーの船首への被弾も報告されています。革命防衛隊は「違反した」タンカー2隻が機雷で爆発・炎上したと主張していますが、AFPの検証では機雷の裏付けは得られていません。",
+    "so": "ルビオ国務長官の「8割回復」という説明とは裏腹に、攻撃そのものは止まっていません。",
+    "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+    "u": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+    "src": "ガルフニュース（英語）・12/21",
+    "s": "ガルフニュース（英語）・12/21"
+   },
+   {
+    "tag": "週明け",
+    "title": "アジア株は上昇、米先物は小動き — 日経平均は1.3%高",
+    "body": "<b>週明けのアジア市場は上昇し、日経平均は1.3%高の61,236.37、韓国総合は1.0%高、香港ハンセン指数は0.7%高で推移しました。</b>米株価指数先物は小動きで、実測では日本時間21日正午時点でS&P500先物（3月限）が18日終値比+0.05%、ナスダック100先物（3月限）が+0.22%です。18日のS&P500は7,301.33（+1.46%）でした。",
+    "so": "輸出規制の可決が株価にどう効くかは、21日の米国市場が開いてからの判断になります。",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+    "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+    "src": "Yahoo Finance（英語）・12/21",
+    "s": "Yahoo Finance（英語）・12/21"
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "key": "SPY",
+   "name": "S&P500（市場全体の平均像）",
+   "valAttr": " id=\"v-SPY\"",
+   "valueHtml": "7,301",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-SPY\"",
+   "delta": "▲ +1.46%（12/18終値・104.73高）",
+   "why": "18日は3日続伸。週明けの米先物は小動きです"
+  },
+  {
+   "key": "ORUKAN",
+   "name": "オルカン（全世界株の投資信託）",
+   "valAttr": " id=\"v-ORUKAN\"",
+   "valueHtml": "36,039<span style=\"font-size:13px\">円</span>",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-ORUKAN\"",
+   "delta": "▲ +755円（+2.14%）",
+   "why": "18日夕の公表値。18日分の反映は21日夕からです"
+  },
+  {
+   "key": "DIA",
+   "name": "NYダウ（代表的な30社）",
+   "valAttr": " id=\"v-DIA\"",
+   "valueHtml": "49,575",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-DIA\"",
+   "delta": "▲ +1.23%（12/18終値・600.84高）",
+   "why": "601ドル高。景気敏感株にも買いが広がりました"
+  },
+  {
+   "key": "QQQ",
+   "name": "ナスダック100（ハイテク中心）",
+   "valAttr": " id=\"v-QQQ\"",
+   "valueHtml": "24,888",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-QQQ\"",
+   "delta": "▲ +1.92%（12/18終値・468.00高）",
+   "why": "21日の寄り前にナスダック100の年次入れ替えです"
+  },
+  {
+   "key": "JPY",
+   "name": "ドル円（1ドル＝何円か）",
+   "valAttr": " id=\"v-JPY\"",
+   "valueHtml": "161.78",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-JPY\"",
+   "delta": "▲ 0.36円の円高（12/18終値）",
+   "why": "日銀利上げ後も161円台。21日正午は161.80円です"
+  },
+  {
+   "key": "US10Y",
+   "name": "米10年金利（長期金利）",
+   "valAttr": " id=\"v-US10Y\"",
+   "valueHtml": "4.98",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-US10Y\"",
+   "delta": "▲ +0.01pt（12/18・4.98%）",
+   "why": "ほぼ横ばい。1月の米利上げ観測が残っています"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI原油（1バレル＝何ドル）",
+   "valAttr": " id=\"v-WTI\"",
+   "valueHtml": "81.05",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-WTI\"",
+   "delta": "▲ +0.17%（12/18・2月限）",
+   "why": "海峡への攻撃が続き、ブレントは90ドル台のままです"
+  },
+  {
+   "key": "GOLD",
+   "name": "金 1g（円換算）",
+   "valAttr": " id=\"v-GOLD\"",
+   "valueHtml": "19,118<span style=\"font-size:13px\">円</span>",
+   "deltaClass": "d-down",
+   "deltaAttr": " id=\"d-GOLD\"",
+   "delta": "▼ −351円（−1.80%・円換算）",
+   "why": "国際価格が1.58%安。店頭小売価格とは差があります"
+  }
+ ],
+ "reasons": [
+  {
+   "mark": "▼",
+   "title": "米上院がAI半導体の輸出規制を可決",
+   "body": "<b>米上院は20日未明、AI向け先端半導体の輸出規制を強める法案（S.6088）を全会一致で可決しました。</b>先端チップに不正転売を確認する仕組みの搭載を1年以内に義務づけ、中国やイランへの最先端チップと製造装置の輸出を止める内容です。エヌビディアの密輸疑惑をめぐる公聴会のあとの可決で、下院は21日にも採決する見通しです。",
+   "tsumari": "つまり：半導体を売る側に新しい手続きと責任が増える方向です。まだ法律ではありません。",
+   "tags": [
+    "ロイター／Investing.com：上院が全会一致で可決（英語・12/20）",
+    "ザ・ヒル：先端チップに検知の仕組みを義務化（英語・12/20）",
+    "SiliconANGLE：密輸の公聴会を経ての可決（英語・12/20）"
+   ],
+   "dir": "down"
+  },
+  {
+   "mark": "⇄",
+   "title": "海峡は「8割回復」か — 週末も攻撃は続く",
+   "body": "<b>ルビオ国務長官は20日、海峡のエネルギー輸送は平時の約8割に戻ったと述べましたが、攻撃自体は止まっていません。</b>UKMTOは20日21時45分（GMT）にばら積み船の被弾と火災を確認し、革命防衛隊はタンカー2隻が機雷で爆発したと主張しています。ブレント2月限は実測で90.49ドルと、18日の90.02ドルから高止まりしています。",
+   "tsumari": "つまり：供給が戻ったという説明と、船が燃え続けている現実が、まだかみ合っていません。",
+   "tags": [
+    "ガルフニュース：UKMTOがばら積み船の被弾を確認（英語・12/21）",
+    "ANI：機雷でタンカー2隻が爆発・炎上とイラン発表（英語・12/21）",
+    "実測：ブレント2月限は90.49ドル（12/21正午）"
+   ],
+   "dir": "muted"
+  },
+  {
+   "mark": "▲",
+   "title": "18日はサイバー株主導で3指数とも3日続伸",
+   "body": "<b>バンク・オブ・アメリカがサイバーセキュリティ10銘柄の調査を強気判断で再開し、関連株が軒並み上昇しました。</b>実測でクラウドストライク+5.82%、ゼットスケーラー+5.78%、フォーティネット+5.76%、パロアルト+4.61%です。S&P500の3日間の上昇率5.9%は2025年4月以来の大きさで、12月に入ってからの下げをほぼ取り戻しました。",
+   "tsumari": "つまり：政府機関のサイト侵害が相次ぎ、防御の予算は削れないという理屈で買われました。",
+   "tags": [
+    "GuruFocus：BofAが10銘柄の調査を強気判断で再開（英語・12/18）",
+    "実測：ETFのBUGは+5.53%（12/18）",
+    "JBizNews：週間でS&P500は3.33%高（英語・12/18）"
+   ],
+   "dir": "up"
+  }
+ ],
+ "scenarios": [
+  {
+   "type": "base",
+   "label": "中立シナリオ",
+   "title": "最初の関門は21日の下院採決",
+   "body": "<b>上院を通っただけでは何も変わりません。下院が同じ条文で可決し、大統領が署名して初めて法律になります。</b>報道では、下院が上院案をそのまま採決するのか独自案を出すのかは固まっていません。条文がそのまま通れば、先端チップの輸出に所在確認の手続きが加わり、対象メーカーには1年の猶予が与えられます。",
+   "flow": "→ だから：21日の採決の結果と、修正が入るかどうかが半導体株の当面の見どころです。"
+  },
+  {
+   "type": "flat",
+   "label": "分かれ道",
+   "title": "「規制強化」は織り込み済みか、これからか",
+   "body": "<b>対中輸出の制限は2022年から段階的に続いており、各社は織り込み済みという見方もできます。</b>一方で、チップ1個ごとの所在確認までは前例がなく、追加のコストや出荷の遅れにつながる可能性も指摘されています。どちらに振れるかは、商務省が定める実務ルールが出るまで判断がつきません。",
+   "flow": "→ だから：半導体株は「材料出尽くし」と「新しい負担」のどちらで受け止めるかが割れやすい状態です。"
+  },
+  {
+   "type": "base",
+   "label": "今後の日程",
+   "title": "🗓 21日に入れ替え、23日にPCE、25日は休場",
+   "body": "<b>21日の取引開始前にナスダック100指数の年次入れ替えが実施され、Anthropicなど5社が採用、CoreWeaveなど5社が除外されます。</b>Anthropicの指数内の比率は約2.4%との試算で、連動ファンドの買いが見込まれます。最大の材料は23日午後10時30分（日本時間）の11月PCE物価指数です。24日は短縮取引、25日は休場となります。",
+   "flow": "→ だから：年末は参加者が減って値動きが荒くなりやすい時期です。指数連動の投信にも入れ替えの影響が及びます。"
+  }
+ ],
+ "news": [
+  {
+   "cat": "🌍 週明けまでのニュース（21日 12:30 JST時点）",
+   "items": [
+    {
+     "t": "Investing.com（ロイター）：米上院がAI半導体の輸出規制を可決（英語）",
+     "title": "Investing.com（ロイター）：米上院がAI半導体の輸出規制を可決（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+     "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+     "s": "ロイター／Investing.com（英語）・12/20",
+     "src": "ロイター／Investing.com（英語）・12/20",
+     "sm": "20日未明の発声投票で可決。国防予算法案が下院で否決されたため、半導体関連だけを切り離しました。",
+     "body": "20日未明の発声投票で可決。国防予算法案が下院で否決されたため、半導体関連だけを切り離しました。",
+     "pl": "→ 逆風。規制の強化",
+     "dir": "down"
+    },
+    {
+     "t": "ザ・ヒル：下院は21日にも採決 — 5本の法案（英語）",
+     "title": "ザ・ヒル：下院は21日にも採決 — 5本の法案（英語）",
+     "u": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+     "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+     "s": "ザ・ヒル（英語）・12/20",
+     "src": "ザ・ヒル（英語）・12/20",
+     "sm": "先端チップに不正転売を確認する仕組みの搭載を1年以内に義務づける条文が柱です。",
+     "body": "先端チップに不正転売を確認する仕組みの搭載を1年以内に義務づける条文が柱です。",
+     "pl": "→ 中立。採決待ち",
+     "dir": "mix"
+    },
+    {
+     "t": "アルジャジーラ：エヌビディア問題を受けた輸出規制の可決（英語）",
+     "title": "アルジャジーラ：エヌビディア問題を受けた輸出規制の可決（英語）",
+     "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "s": "アルジャジーラ（英語）・12/21",
+     "src": "アルジャジーラ（英語）・12/21",
+     "sm": "シューマー院内総務は「ファンCEOとエヌビディアへの止まれの標識」と述べました。",
+     "body": "シューマー院内総務は「ファンCEOとエヌビディアへの止まれの標識」と述べました。",
+     "pl": "→ 逆風。経営への圧力",
+     "dir": "down"
+    },
+    {
+     "t": "SiliconANGLE：密輸をめぐる公聴会を経ての可決（英語）",
+     "title": "SiliconANGLE：密輸をめぐる公聴会を経ての可決（英語）",
+     "u": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+     "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/",
+     "s": "SiliconANGLE（英語）・12/20",
+     "src": "SiliconANGLE（英語）・12/20",
+     "sm": "AI OVERWATCH法・チップ安全保障法・MATCH法を1本にまとめた法案です。",
+     "body": "AI OVERWATCH法・チップ安全保障法・MATCH法を1本にまとめた法案です。",
+     "pl": "→ 逆風。手続きの増加",
+     "dir": "down"
+    },
+    {
+     "t": "Yahoo News：中国向けの最先端チップと製造装置を遮断（英語）",
+     "title": "Yahoo News：中国向けの最先端チップと製造装置を遮断（英語）",
+     "u": "https://www.yahoo.com/news/politics/articles/senate-passes-sweeping-ai-chip-190319363.html",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-passes-sweeping-ai-chip-190319363.html",
+     "s": "Yahoo News（英語）・12/20",
+     "src": "Yahoo News（英語）・12/20",
+     "sm": "企業に先端チップの所在を追跡させる義務も盛り込まれています。成立にはなお下院の可決が必要です。",
+     "body": "企業に先端チップの所在を追跡させる義務も盛り込まれています。成立にはなお下院の可決が必要です。",
+     "pl": "→ 中立。中身は実務ルール次第",
+     "dir": "mix"
+    },
+    {
+     "t": "ガルフニュース：UKMTOがばら積み船への被弾を確認（英語）",
+     "title": "ガルフニュース：UKMTOがばら積み船への被弾を確認（英語）",
+     "u": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+     "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+     "s": "ガルフニュース（英語）・12/21",
+     "src": "ガルフニュース（英語）・12/21",
+     "sm": "20日21時45分（GMT）に右舷後部が被弾して火災。別にタンカーの船首被弾も報告されました。",
+     "body": "20日21時45分（GMT）に右舷後部が被弾して火災。別にタンカーの船首被弾も報告されました。",
+     "pl": "→ 逆風。攻撃は継続",
+     "dir": "down"
+    },
+    {
+     "t": "ANI：機雷でタンカー2隻が爆発・炎上とイラン発表（英語）",
+     "title": "ANI：機雷でタンカー2隻が爆発・炎上とイラン発表（英語）",
+     "u": "https://www.aninews.in/news/world/middle-east/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report20261221062901/",
+     "url": "https://www.aninews.in/news/world/middle-east/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report20261221062901/",
+     "s": "ANI（英語）・12/21",
+     "src": "ANI（英語）・12/21",
+     "sm": "革命防衛隊は「違反した」船だと主張。AFPの検証では機雷の裏付けは得られていません。",
+     "body": "革命防衛隊は「違反した」船だと主張。AFPの検証では機雷の裏付けは得られていません。",
+     "pl": "→ 逆風。供給不安",
+     "dir": "down"
+    },
+    {
+     "t": "アルジャジーラ：アラグチ外相「制裁には屈しない」（英語）",
+     "title": "アルジャジーラ：アラグチ外相「制裁には屈しない」（英語）",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+     "s": "アルジャジーラ（英語）・12/21",
+     "src": "アルジャジーラ（英語）・12/21",
+     "sm": "米国の制裁強化に対するイラン側の反応です。外交による出口はまだ見えていません。",
+     "body": "米国の制裁強化に対するイラン側の反応です。外交による出口はまだ見えていません。",
+     "pl": "→ 中立。緊張の長期化",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：週明けのアジア株は上昇（英語）",
+     "title": "Yahoo Finance：週明けのアジア株は上昇（英語）",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+     "s": "Yahoo Finance（英語）・12/21",
+     "src": "Yahoo Finance（英語）・12/21",
+     "sm": "日経平均は1.3%高の61,236.37、韓国総合1.0%高、香港ハンセン0.7%高で推移しました。",
+     "body": "日経平均は1.3%高の61,236.37、韓国総合1.0%高、香港ハンセン0.7%高で推移しました。",
+     "pl": "→ 追い風。米国株高を好感",
+     "dir": "up"
+    },
+    {
+     "t": "実測：S&P500先物（3月限）は7,375.5 — 18日終値比+0.05%",
+     "title": "実測：S&P500先物（3月限）は7,375.5 — 18日終値比+0.05%",
+     "u": "https://finance.yahoo.com/quote/ESH27.CME",
+     "url": "https://finance.yahoo.com/quote/ESH27.CME",
+     "s": "実測・12/21",
+     "src": "実測・12/21",
+     "sm": "日本時間21日正午時点。ナスダック100先物（3月限）は+0.22%、ダウ先物（3月限）は−0.08%です。",
+     "body": "日本時間21日正午時点。ナスダック100先物（3月限）は+0.22%、ダウ先物（3月限）は−0.08%です。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "🌍 週末のニュース（20日 22:30 JST時点）",
+   "items": [
+    {
+     "t": "アウトルック・インディア：ルビオ氏「ホルムズの輸送は8割回復」（英語）",
+     "u": "https://www.outlookindia.com/international/marco-rubio-says-strait-of-hormuz-flows-recovered-to-80-flags-iran-risk",
+     "s": "アウトルック・インディア（英語）・12/20",
+     "sm": "FOXニュースでの発言。止まっているのはイラン産原油だけで、毎晩20〜30隻が通航していると説明しました。",
+     "pl": "→ 追い風。供給不安の後退",
+     "dir": "up",
+     "title": "アウトルック・インディア：ルビオ氏「ホルムズの輸送は8割回復」（英語）",
+     "url": "https://www.outlookindia.com/international/marco-rubio-says-strait-of-hormuz-flows-recovered-to-80-flags-iran-risk",
+     "src": "アウトルック・インディア（英語）・12/20",
+     "body": "FOXニュースでの発言。止まっているのはイラン産原油だけで、毎晩20〜30隻が通航していると説明しました。"
+    },
+    {
+     "t": "ロヤ・ニュース：公式発表と海運データに開き（英語）",
+     "u": "https://en.royanews.tv/news/77434",
+     "s": "ロヤ・ニュース（英語）・12/20",
+     "sm": "ケプラーの集計では19日に海峡を通った貨物船は5隻。米政府の説明と独立集計に差があると指摘しています。",
+     "pl": "→ 逆風。実態は不透明",
+     "dir": "down",
+     "title": "ロヤ・ニュース：公式発表と海運データに開き（英語）",
+     "url": "https://en.royanews.tv/news/77434",
+     "src": "ロヤ・ニュース（英語）・12/20",
+     "body": "ケプラーの集計では19日に海峡を通った貨物船は5隻。米政府の説明と独立集計に差があると指摘しています。"
+    },
+    {
+     "t": "デイリー・プラバート：止まっているのはイラン産原油だけ（英語）",
+     "u": "https://www.dailyprabhat.com/strait-of-hormuz-energy-flows-restored-to-80-only-iranian-oil-blocked-from-leaving-middle-east-marco-rubio/",
+     "s": "デイリー・プラバート（英語）・12/20",
+     "sm": "トランプ大統領と米軍の成果だと強調する一方、イランの船への攻撃は続いているとも認めました。",
+     "pl": "→ 中立。緊張は継続",
+     "dir": "mix",
+     "title": "デイリー・プラバート：止まっているのはイラン産原油だけ（英語）",
+     "url": "https://www.dailyprabhat.com/strait-of-hormuz-energy-flows-restored-to-80-only-iranian-oil-blocked-from-leaving-middle-east-marco-rubio/",
+     "src": "デイリー・プラバート（英語）・12/20",
+     "body": "トランプ大統領と米軍の成果だと強調する一方、イランの船への攻撃は続いているとも認めました。"
+    },
+    {
+     "t": "inkl：ホルムズの流量が8割まで戻ったとルビオ氏（英語）",
+     "u": "https://www.inkl.com/news/only-iranian-oil-is-blocked-rubio-claims-hormuz-flows-restored-to-80-praises-trump",
+     "s": "inkl（英語）・12/20",
+     "sm": "海峡の流量が平時の8割まで回復したとする主張を伝え、政権の対応を評価する内容です。",
+     "pl": "→ 追い風。供給不安の後退",
+     "dir": "up",
+     "title": "inkl：ホルムズの流量が8割まで戻ったとルビオ氏（英語）",
+     "url": "https://www.inkl.com/news/only-iranian-oil-is-blocked-rubio-claims-hormuz-flows-restored-to-80-praises-trump",
+     "src": "inkl（英語）・12/20",
+     "body": "海峡の流量が平時の8割まで回復したとする主張を伝え、政権の対応を評価する内容です。"
+    },
+    {
+     "t": "CNBC：Anthropicのナスダック100採用で買い需要（英語）",
+     "u": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+     "s": "CNBC（英語）・12/18",
+     "sm": "21日の寄り付き前に採用。指数内の比率は約2.4%との試算で、連動ファンドの買いが見込まれます。",
+     "pl": "→ 追い風。指数買い",
+     "dir": "up",
+     "title": "CNBC：Anthropicのナスダック100採用で買い需要（英語）",
+     "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+     "src": "CNBC（英語）・12/18",
+     "body": "21日の寄り付き前に採用。指数内の比率は約2.4%との試算で、連動ファンドの買いが見込まれます。"
+    },
+    {
+     "t": "アルジャジーラ：イランが「船から船への積み替え」を標的に（英語）",
+     "title": "アルジャジーラ：イランが「船から船への積み替え」を標的に（英語）",
+     "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "s": "アルジャジーラ（英語）・12/19",
+     "src": "アルジャジーラ（英語）・12/19",
+     "sm": "海峡の外で行う積み替え作業を狙うと革命防衛隊が表明。17日には1日で8隻と、2月の開戦以来最多を攻撃しました。",
+     "body": "海峡の外で行う積み替え作業を狙うと革命防衛隊が表明。17日には1日で8隻と、2月の開戦以来最多を攻撃しました。",
+     "pl": "→ 逆風。供給不安",
+     "dir": "down"
+    },
+    {
+     "t": "アイリッシュ・タイムズ：ホルムズでタンカー4隻が炎上（英語）",
+     "title": "アイリッシュ・タイムズ：ホルムズでタンカー4隻が炎上（英語）",
+     "u": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/",
+     "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/",
+     "s": "アイリッシュ・タイムズ（英語）・12/19",
+     "src": "アイリッシュ・タイムズ（英語）・12/19",
+     "sm": "イラン国営メディアの報道。19日朝にオマーン沖などで2隻が新たに爆発したと革命防衛隊が発表しました。",
+     "body": "イラン国営メディアの報道。19日朝にオマーン沖などで2隻が新たに爆発したと革命防衛隊が発表しました。",
+     "pl": "→ 逆風。中東リスク",
+     "dir": "down"
+    },
+    {
+     "t": "ワシントン・ポスト：封鎖を破れないイランが攻撃を拡大（英語）",
+     "title": "ワシントン・ポスト：封鎖を破れないイランが攻撃を拡大（英語）",
+     "u": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+     "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+     "s": "ワシントン・ポスト（英語）・12/19",
+     "src": "ワシントン・ポスト（英語）・12/19",
+     "sm": "米国の海上封鎖を崩せないイランが、船舶への攻撃を強めているという分析です。",
+     "body": "米国の海上封鎖を崩せないイランが、船舶への攻撃を強めているという分析です。",
+     "pl": "→ 逆風。長期化",
+     "dir": "down"
+    },
+    {
+     "t": "イラン・インターナショナル：機雷ではなくミサイルと無人機（英語）",
+     "title": "イラン・インターナショナル：機雷ではなくミサイルと無人機（英語）",
+     "u": "https://www.iranintl.com/en/202612197211",
+     "url": "https://www.iranintl.com/en/202612197211",
+     "s": "イラン・インターナショナル（英語）・12/19",
+     "src": "イラン・インターナショナル（英語）・12/19",
+     "sm": "AFPは約200件の攻撃を検証しても機雷の裏付けは得られず、米中央軍も主要航路は除去済みとしています。",
+     "body": "AFPは約200件の攻撃を検証しても機雷の裏付けは得られず、米中央軍も主要航路は除去済みとしています。",
+     "pl": "→ 中立。主張には異論",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo News：攻撃は海峡の外へ拡大、石油供給の目詰まり懸念（英語）",
+     "title": "Yahoo News：攻撃は海峡の外へ拡大、石油供給の目詰まり懸念（英語）",
+     "u": "https://www.yahoo.com/news/world/articles/iran-expands-attacks-beyond-strait-050121222.html",
+     "url": "https://www.yahoo.com/news/world/articles/iran-expands-attacks-beyond-strait-050121222.html",
+     "s": "Yahoo News（英語）・12/19",
+     "src": "Yahoo News（英語）・12/19",
+     "sm": "タグボートや家畜運搬船まで標的になり、海峡の通航量は戦前より8割少ない水準が続いています。",
+     "body": "タグボートや家畜運搬船まで標的になり、海峡の通航量は戦前より8割少ない水準が続いています。",
+     "pl": "→ 逆風。物流の混乱",
+     "dir": "down"
+    },
+    {
+     "t": "ガルフニュース：米国が対イラン制裁を強化、サウジの施設も標的に（英語）",
+     "title": "ガルフニュース：米国が対イラン制裁を強化、サウジの施設も標的に（英語）",
+     "u": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300",
+     "s": "ガルフニュース（英語）・12/19",
+     "src": "ガルフニュース（英語）・12/19",
+     "sm": "フーシ派がサウジのエネルギー施設を狙い、海峡の安全確保に向けた協議も伝えられています。",
+     "body": "フーシ派がサウジのエネルギー施設を狙い、海峡の安全確保に向けた協議も伝えられています。",
+     "pl": "→ 逆風。地政学",
+     "dir": "down"
+    },
+    {
+     "t": "NBCニュース：エヌビディアが議会にファン氏復帰の経緯を説明（英語）",
+     "title": "NBCニュース：エヌビディアが議会にファン氏復帰の経緯を説明（英語）",
+     "u": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+     "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+     "s": "NBCニュース（英語）・12/19",
+     "src": "NBCニュース（英語）・12/19",
+     "sm": "16日付の書簡で、復帰決定の前日にバンス副大統領の安全保障担当補佐官と接触したと認めました。",
+     "body": "16日付の書簡で、復帰決定の前日にバンス副大統領の安全保障担当補佐官と接触したと認めました。",
+     "pl": "→ 中立。経営リスク",
+     "dir": "mix"
+    },
+    {
+     "t": "CBSニュース：ベセント財務長官らとも協議していた（英語）",
+     "title": "CBSニュース：ベセント財務長官らとも協議していた（英語）",
+     "u": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+     "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/",
+     "s": "CBSニュース（英語）・12/19",
+     "src": "CBSニュース（英語）・12/19",
+     "sm": "取締役会はSECのクレイトン委員長を含む政権高官と協議したうえで復帰を決めたと説明しています。",
+     "body": "取締役会はSECのクレイトン委員長を含む政権高官と協議したうえで復帰を決めたと説明しています。",
+     "pl": "→ 中立。説明責任",
+     "dir": "mix"
+    },
+    {
+     "t": "Quartz：後任に適任者がいなかったと議会に回答（英語）",
+     "title": "Quartz：後任に適任者がいなかったと議会に回答（英語）",
+     "u": "https://qz.com/nvidia-congress-jensen-huang-reinstatement-no-replacement-121826",
+     "url": "https://qz.com/nvidia-congress-jensen-huang-reinstatement-no-replacement-121826",
+     "s": "Quartz（英語）・12/19",
+     "src": "Quartz（英語）・12/19",
+     "sm": "ファン氏なしでは会社の先行きが危ういと判断したという内容。独立調査はなお継続中です。",
+     "body": "ファン氏なしでは会社の先行きが危ういと判断したという内容。独立調査はなお継続中です。",
+     "pl": "→ 中立。調査継続",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：決定の時期に疑問が残ると上院議員（英語）",
+     "title": "Yahoo Finance：決定の時期に疑問が残ると上院議員（英語）",
+     "u": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+     "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+     "s": "Yahoo Finance（英語）・12/19",
+     "src": "Yahoo Finance（英語）・12/19",
+     "sm": "ブッカー議員は、書簡がトランプ大統領の名前に触れておらず核心に答えていないと指摘しました。",
+     "body": "ブッカー議員は、書簡がトランプ大統領の名前に触れておらず核心に答えていないと指摘しました。",
+     "pl": "→ 中立。再追及の火種",
+     "dir": "mix"
+    },
+    {
+     "t": "みんかぶ：来週の注目材料は11月の米PCE価格指数",
+     "title": "みんかぶ：来週の注目材料は11月の米PCE価格指数",
+     "u": "https://fx.minkabu.jp/news/387676",
+     "url": "https://fx.minkabu.jp/news/387676",
+     "s": "みんかぶ・12/19",
+     "src": "みんかぶ・12/19",
+     "sm": "23日午後10時30分（日本時間）に発表。総合は鈍化の見込みで、年末で薄商いになると見られています。",
+     "body": "23日午後10時30分（日本時間）に発表。総合は鈍化の見込みで、年末で薄商いになると見られています。",
+     "pl": "→ 中立。次の材料",
+     "dir": "mix"
+    },
+    {
+     "t": "OANDA証券：週後半に急反発、来週は24日短縮・25日休場",
+     "title": "OANDA証券：週後半に急反発、来週は24日短縮・25日休場",
+     "u": "https://www.oanda.jp/lab-education/market_news/weekly-usstocks-20261219/",
+     "url": "https://www.oanda.jp/lab-education/market_news/weekly-usstocks-20261219/",
+     "s": "OANDA証券・12/19",
+     "src": "OANDA証券・12/19",
+     "sm": "ナスダック100は週間で5.76%高。21日の寄り付き前にナスダック100の年次入れ替えが実施されます。",
+     "body": "ナスダック100は週間で5.76%高。21日の寄り付き前にナスダック100の年次入れ替えが実施されます。",
+     "pl": "→ 追い風。週間で反発",
+     "dir": "up"
+    },
+    {
+     "t": "財経新聞：来週の焦点はコアPCE・植田総裁講演・東京CPI",
+     "title": "財経新聞：来週の焦点はコアPCE・植田総裁講演・東京CPI",
+     "u": "https://www.zaikei.co.jp/article/20261219/883274.html",
+     "url": "https://www.zaikei.co.jp/article/20261219/883274.html",
+     "s": "財経新聞・12/19",
+     "src": "財経新聞・12/19",
+     "sm": "日本側では植田総裁の講演と東京都区部の消費者物価指数が予定されています。",
+     "body": "日本側では植田総裁の講演と東京都区部の消費者物価指数が予定されています。",
+     "pl": "→ 中立。日程",
+     "dir": "mix"
+    },
+    {
+     "t": "外為どっとコム：日銀利上げ後もドル円は161円台",
+     "title": "外為どっとコム：日銀利上げ後もドル円は161円台",
+     "u": "https://www.gaitame.com/media/entry/2026/12/19/110000",
+     "url": "https://www.gaitame.com/media/entry/2026/12/19/110000",
+     "s": "外為どっとコム・12/19",
+     "src": "外為どっとコム・12/19",
+     "sm": "19日朝の時点で1ドル=161円85銭。円が弱いのかドルが強いのかという論点が残っています。",
+     "body": "19日朝の時点で1ドル=161円85銭。円が弱いのかドルが強いのかという論点が残っています。",
+     "pl": "→ 中立。円安継続",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "📌 12月18日（金）米国市場の終値（サイバー株主導で3日続伸）",
+   "items": [
+    {
+     "t": "実測：S&P500は7,301.33（+1.46%・104.73高）",
+     "title": "実測：S&P500は7,301.33（+1.46%・104.73高）",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値7,196.60からの続伸です。直近3日間では5.9%高となりました。",
+     "body": "17日の終値7,196.60からの続伸です。直近3日間では5.9%高となりました。",
+     "pl": "→ 追い風。3日続伸",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ダウ平均は49,574.63ドル（+1.23%・600.84高）",
+     "title": "実測：ダウ平均は49,574.63ドル（+1.23%・600.84高）",
+     "u": "https://finance.yahoo.com/quote/DIA",
+     "url": "https://finance.yahoo.com/quote/DIA",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "601ドル高です。景気敏感株にも買いが広がりました。",
+     "body": "601ドル高です。景気敏感株にも買いが広がりました。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ナスダック総合は24,888.18（+1.92%・468.00高）",
+     "title": "実測：ナスダック総合は24,888.18（+1.92%・468.00高）",
+     "u": "https://finance.yahoo.com/quote/QQQ",
+     "url": "https://finance.yahoo.com/quote/QQQ",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "ソフトウエア関連が強く、半導体の一服を補いました。",
+     "body": "ソフトウエア関連が強く、半導体の一服を補いました。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：11業種すべてが上昇 — 通信サービスが2.58%高",
+     "title": "実測：11業種すべてが上昇 — 通信サービスが2.58%高",
+     "u": "https://finance.yahoo.com/quote/XLC",
+     "url": "https://finance.yahoo.com/quote/XLC",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "エネルギー+2.32%、一般消費財+2.00%、情報技術+1.69%と続きました。",
+     "body": "エネルギー+2.32%、一般消費財+2.00%、情報技術+1.69%と続きました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：恐怖指数VIXは17.39（−14.67%）",
+     "title": "実測：恐怖指数VIXは17.39（−14.67%）",
+     "u": "https://finance.yahoo.com/quote/%5EVIX",
+     "url": "https://finance.yahoo.com/quote/%5EVIX",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "前日の20.38から低下し、警戒感がさらに後退しました。",
+     "body": "前日の20.38から低下し、警戒感がさらに後退しました。",
+     "pl": "→ 追い風。警戒感の後退",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ソフトウエアのIGVは+3.19%、半導体のSMHは+0.50%",
+     "title": "実測：ソフトウエアのIGVは+3.19%、半導体のSMHは+0.50%",
+     "u": "https://finance.yahoo.com/quote/IGV",
+     "url": "https://finance.yahoo.com/quote/IGV",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "お金の向かう先がハードからソフトへ移った一日でした。",
+     "body": "お金の向かう先がハードからソフトへ移った一日でした。",
+     "pl": "→ 中立。主役の交代",
+     "dir": "mix"
+    },
+    {
+     "t": "JBizNews：週間でS&P500は3.33%高、12月の下げをほぼ解消（英語）",
+     "title": "JBizNews：週間でS&P500は3.33%高、12月の下げをほぼ解消（英語）",
+     "u": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/",
+     "url": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/",
+     "s": "JBizNews（英語）・12/18",
+     "src": "JBizNews（英語）・12/18",
+     "sm": "ダウは週間1.19%高、ナスダック総合は約5.5%高でした。",
+     "body": "ダウは週間1.19%高、ナスダック総合は約5.5%高でした。",
+     "pl": "→ 追い風。週間でも上昇",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：3指数そろって上昇して取引を終了（英語）",
+     "title": "Investing.com：3指数そろって上昇して取引を終了（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679",
+     "url": "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679",
+     "s": "Investing.com（英語）・12/18",
+     "src": "Investing.com（英語）・12/18",
+     "sm": "ダウ+1.23%、S&P500+1.46%という終値の確定値を報じています。",
+     "body": "ダウ+1.23%、S&P500+1.46%という終値の確定値を報じています。",
+     "pl": "→ 追い風。3指数高",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "cat": "🛡 サイバーセキュリティ株が全面高（12/18）",
+   "items": [
+    {
+     "t": "GuruFocus：BofAが10銘柄の調査を強気判断で再開（英語）",
+     "title": "GuruFocus：BofAが10銘柄の調査を強気判断で再開（英語）",
+     "u": "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings",
+     "url": "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings",
+     "s": "GuruFocus（英語）・12/18",
+     "src": "GuruFocus（英語）・12/18",
+     "sm": "クラウドストライクは目標株価295ドル、パロアルトは560ドルとされました。",
+     "body": "クラウドストライクは目標株価295ドル、パロアルトは560ドルとされました。",
+     "pl": "→ 追い風。業種全体の見直し",
+     "dir": "up"
+    },
+    {
+     "t": "実測：クラウドストライクは255.14ドル（+5.82%）",
+     "title": "実測：クラウドストライクは255.14ドル（+5.82%）",
+     "u": "https://finance.yahoo.com/quote/CRWD",
+     "url": "https://finance.yahoo.com/quote/CRWD",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値241.10ドルからの上昇です。",
+     "body": "17日の終値241.10ドルからの上昇です。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：パロアルトネットワークスは487.45ドル（+4.61%）",
+     "title": "実測：パロアルトネットワークスは487.45ドル（+4.61%）",
+     "u": "https://finance.yahoo.com/quote/PANW",
+     "url": "https://finance.yahoo.com/quote/PANW",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "報道では取引時間中に最高値を更新しています。",
+     "body": "報道では取引時間中に最高値を更新しています。",
+     "pl": "→ 追い風。最高値を更新",
+     "dir": "up"
+    },
+    {
+     "t": "実測：フォーティネット+5.76%、ゼットスケーラー+5.78%、オクタ+5.22%",
+     "title": "実測：フォーティネット+5.76%、ゼットスケーラー+5.78%、オクタ+5.22%",
+     "u": "https://finance.yahoo.com/quote/FTNT",
+     "url": "https://finance.yahoo.com/quote/FTNT",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "主要銘柄がそろって5%超の上昇となりました。",
+     "body": "主要銘柄がそろって5%超の上昇となりました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：サイバー関連ETFのBUGは59.77ドル（+5.53%）",
+     "title": "実測：サイバー関連ETFのBUGは59.77ドル（+5.53%）",
+     "u": "https://finance.yahoo.com/quote/BUG",
+     "url": "https://finance.yahoo.com/quote/BUG",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "業種まるごとに資金が入ったことを示しています。",
+     "body": "業種まるごとに資金が入ったことを示しています。",
+     "pl": "→ 追い風。資金流入",
+     "dir": "up"
+    },
+    {
+     "t": "CNBC：ハッキング相次ぎ、フォーティネット・Zscalerが主導（英語）",
+     "title": "CNBC：ハッキング相次ぎ、フォーティネット・Zscalerが主導（英語）",
+     "u": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+     "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+     "s": "CNBC（英語）・12/18",
+     "src": "CNBC（英語）・12/18",
+     "sm": "米連邦・州政府のサイト侵害が続いていることが背景です。",
+     "body": "米連邦・州政府のサイト侵害が続いていることが背景です。",
+     "pl": "→ 追い風。需要の裏付け",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "cat": "💻 マイクロン決算後 — 半導体は一服（12/18）",
+   "items": [
+    {
+     "t": "実測：マイクロンは806.37ドル（−6.22%）",
+     "title": "実測：マイクロンは806.37ドル（−6.22%）",
+     "u": "https://finance.yahoo.com/quote/MU",
+     "url": "https://finance.yahoo.com/quote/MU",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値859.81ドルからの下落です。過去最高の決算でも売られました。",
+     "body": "17日の終値859.81ドルからの下落です。過去最高の決算でも売られました。",
+     "pl": "→ 向かい風。大幅安",
+     "dir": "down"
+    },
+    {
+     "t": "Benzinga：マイクロンが下げる一方でサイバー株が急騰（英語）",
+     "title": "Benzinga：マイクロンが下げる一方でサイバー株が急騰（英語）",
+     "u": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "設備投資の積み増しが嫌気されたと伝えています。",
+     "body": "設備投資の積み増しが嫌気されたと伝えています。",
+     "pl": "→ 向かい風。採算への警戒",
+     "dir": "down"
+    },
+    {
+     "t": "実測：半導体指数SOXは10,194.41（+0.14%）とほぼ横ばい",
+     "title": "実測：半導体指数SOXは10,194.41（+0.14%）とほぼ横ばい",
+     "u": "https://finance.yahoo.com/quote/%5ESOX",
+     "url": "https://finance.yahoo.com/quote/%5ESOX",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "前日の8.65%高から一服しました。SMHは+0.50%です。",
+     "body": "前日の8.65%高から一服しました。SMHは+0.50%です。",
+     "pl": "→ 中立。上昇一服",
+     "dir": "mix"
+    },
+    {
+     "t": "Motley Fool：アップルは85億ドルのメモリー供給契約で上昇（英語）",
+     "title": "Motley Fool：アップルは85億ドルのメモリー供給契約で上昇（英語）",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+     "s": "Motley Fool（英語）・12/18",
+     "src": "Motley Fool（英語）・12/18",
+     "sm": "マイクロンとの契約が伝えられ、アップルは337.76ドル（+2.75%）で引けました。",
+     "body": "マイクロンとの契約が伝えられ、アップルは337.76ドル（+2.75%）で引けました。",
+     "pl": "→ 追い風。供給の確保",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：取引開始前はAMD・ブロードコム・インテルも下落（英語）",
+     "title": "Yahoo Finance：取引開始前はAMD・ブロードコム・インテルも下落（英語）",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "s": "Yahoo Finance（英語）・12/18",
+     "src": "Yahoo Finance（英語）・12/18",
+     "sm": "引けにかけては買い戻され、3銘柄とも小幅高で終えています。",
+     "body": "引けにかけては買い戻され、3銘柄とも小幅高で終えています。",
+     "pl": "→ 中立。寄り後に戻す",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "📈 決算と個別銘柄（12/18）",
+   "items": [
+    {
+     "t": "GuruFocus：アップラビンがクリテオに15億ドルの買収提案（英語）",
+     "title": "GuruFocus：アップラビンがクリテオに15億ドルの買収提案（英語）",
+     "u": "https://www.gurufocus.com/news/9264322/why-applovin-app-stock-is-up-today-15-billion-criteo-deal",
+     "url": "https://www.gurufocus.com/news/9264322/why-applovin-app-stock-is-up-today-15-billion-criteo-deal",
+     "s": "GuruFocus（英語）・12/18",
+     "src": "GuruFocus（英語）・12/18",
+     "sm": "1株27.50ドルの現金による提案で、8-Kで正式に開示されました。",
+     "body": "1株27.50ドルの現金による提案で、8-Kで正式に開示されました。",
+     "pl": "→ 追い風。事業の拡大",
+     "dir": "up"
+    },
+    {
+     "t": "Benzinga：カーニバルが決算と33%増配で上昇（英語）",
+     "title": "Benzinga：カーニバルが決算と33%増配で上昇（英語）",
+     "u": "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally",
+     "url": "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "調整後EPSは24セントで予想22セントを上回り、配当を15→20セントへ引き上げました。",
+     "body": "調整後EPSは24セントで予想22セントを上回り、配当を15→20セントへ引き上げました。",
+     "pl": "→ 追い風。増配",
+     "dir": "up"
+    },
+    {
+     "t": "Benzinga：ダーデンが52週高値 — ウーバーイーツと独占提携（英語）",
+     "title": "Benzinga：ダーデンが52週高値 — ウーバーイーツと独占提携（英語）",
+     "u": "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal",
+     "url": "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "既存店売上高は3.0%増、オリーブガーデンは5.2%増。通期見通しも引き上げました。",
+     "body": "既存店売上高は3.0%増、オリーブガーデンは5.2%増。通期見通しも引き上げました。",
+     "pl": "→ 追い風。業績の上振れ",
+     "dir": "up"
+    },
+    {
+     "t": "CNBC：ナイキの決算は売上110.2億ドル・前年同期比11%減（英語）",
+     "title": "CNBC：ナイキの決算は売上110.2億ドル・前年同期比11%減（英語）",
+     "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+     "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+     "s": "CNBC（英語）・12/17",
+     "src": "CNBC（英語）・12/17",
+     "sm": "中国本土が32%減と不振で、18日の終値は31.75ドル（−6.65%）でした。",
+     "body": "中国本土が32%減と不振で、18日の終値は31.75ドル（−6.65%）でした。",
+     "pl": "→ 向かい風。減収",
+     "dir": "down"
+    },
+    {
+     "t": "CryptoBriefing：アイオンキューが約11%高 — 量子暗号が材料（英語）",
+     "title": "CryptoBriefing：アイオンキューが約11%高 — 量子暗号が材料（英語）",
+     "u": "https://cryptobriefing.com/ionq-stock-jumps-jpmorgan-post-quantum-encryption/",
+     "url": "https://cryptobriefing.com/ionq-stock-jumps-jpmorgan-post-quantum-encryption/",
+     "s": "CryptoBriefing（英語）・12/18",
+     "src": "CryptoBriefing（英語）・12/18",
+     "sm": "JPモルガンが2027年7月を目標にポスト量子暗号への移行を示したと伝えています。",
+     "body": "JPモルガンが2027年7月を目標にポスト量子暗号への移行を示したと伝えています。",
+     "pl": "→ 追い風。需要の期待",
+     "dir": "up"
+    },
+    {
+     "t": "実測：アップラビン+9.25%、アイオンキュー+11.10%、カーニバル+6.51%",
+     "title": "実測：アップラビン+9.25%、アイオンキュー+11.10%、カーニバル+6.51%",
+     "u": "https://finance.yahoo.com/quote/APP",
+     "url": "https://finance.yahoo.com/quote/APP",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "ダーデンは+5.99%、ナイキは−6.65%、マイクロンは−6.22%でした。",
+     "body": "ダーデンは+5.99%、ナイキは−6.65%、マイクロンは−6.22%でした。",
+     "pl": "→ 中立。材料ごとに明暗",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "🗓 需給 — 今年最大の清算日とナスダック100の入れ替え",
+   "items": [
+    {
+     "t": "Benzinga：約7.6兆ドルと過去最大の期限（シティ試算・英語）",
+     "title": "Benzinga：約7.6兆ドルと過去最大の期限（シティ試算・英語）",
+     "u": "https://www.benzinga.com/markets/equities/26/12/64248331/micron-earnings-quadruple-witching-volatility-friday-ackman",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64248331/micron-earnings-quadruple-witching-volatility-friday-ackman",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "株価指数・個別株・ETFのオプションが一斉に期限を迎えました。",
+     "body": "株価指数・個別株・ETFのオプションが一斉に期限を迎えました。",
+     "pl": "→ 中立。需給要因",
+     "dir": "mix"
+    },
+    {
+     "t": "Nasdaq：ナスダック100の年次入れ替えは21日の寄り付き前",
+     "title": "Nasdaq：ナスダック100の年次入れ替えは21日の寄り付き前",
+     "u": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "s": "Nasdaq・12/12",
+     "src": "Nasdaq・12/12",
+     "sm": "Anthropic・GM・ヒルトン・キンバリークラーク・メドラインが採用されます。",
+     "body": "Anthropic・GM・ヒルトン・キンバリークラーク・メドラインが採用されます。",
+     "pl": "→ 中立。指数の入れ替え",
+     "dir": "mix"
+    },
+    {
+     "t": "Nasdaq：CoreWeaveなど5社が指数から除外",
+     "title": "Nasdaq：CoreWeaveなど5社が指数から除外",
+     "u": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "s": "Nasdaq・12/12",
+     "src": "Nasdaq・12/12",
+     "sm": "Alnylam・デックスコム・マイクロチップ・オールドドミニオンも外れます。",
+     "body": "Alnylam・デックスコム・マイクロチップ・オールドドミニオンも外れます。",
+     "pl": "→ 中立。指数の入れ替え",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：ラッセル2000は2,687.17（+0.72%）",
+     "title": "実測：ラッセル2000は2,687.17（+0.72%）",
+     "u": "https://finance.yahoo.com/quote/%5ERUT",
+     "url": "https://finance.yahoo.com/quote/%5ERUT",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "中小型株の上昇は大型株に比べて小さめでした。",
+     "body": "中小型株の上昇は大型株に比べて小さめでした。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "📊 経済指標・金融政策（12/18）",
+   "items": [
+    {
+     "t": "Advisor Perspectives：消費者信頼感指数は56.4と10か月ぶり高水準（英語）",
+     "title": "Advisor Perspectives：消費者信頼感指数は56.4と10か月ぶり高水準（英語）",
+     "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report",
+     "s": "Advisor Perspectives（英語）・12/18",
+     "src": "Advisor Perspectives（英語）・12/18",
+     "sm": "速報55.7から上方修正、前月51.5から改善しました。2月以来の高さです。",
+     "body": "速報55.7から上方修正、前月51.5から改善しました。2月以来の高さです。",
+     "pl": "→ 追い風。景況感の改善",
+     "dir": "up"
+    },
+    {
+     "t": "The Intelligent：現況52.9・期待58.7といずれも改善（英語）",
+     "title": "The Intelligent：現況52.9・期待58.7といずれも改善（英語）",
+     "u": "https://theintelligent.us/economy/2026/consumer-sentiment-posts-modest-december-gain-amid-holiday-pricing",
+     "url": "https://theintelligent.us/economy/2026/consumer-sentiment-posts-modest-december-gain-amid-holiday-pricing",
+     "s": "The Intelligent（英語）・12/18",
+     "src": "The Intelligent（英語）・12/18",
+     "sm": "1年先の予想インフレ率は3.5%へ低下しました。調査期間は11/17〜12/14です。",
+     "body": "1年先の予想インフレ率は3.5%へ低下しました。調査期間は11/17〜12/14です。",
+     "pl": "→ 追い風。物価観の落ち着き",
+     "dir": "up"
+    },
+    {
+     "t": "ブルームバーグ：市場予想を上回る改善（英語）",
+     "title": "ブルームバーグ：市場予想を上回る改善（英語）",
+     "u": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
+     "s": "ブルームバーグ（英語）・12/18",
+     "src": "ブルームバーグ（英語）・12/18",
+     "sm": "エコノミスト予想の中心は55.7の据え置きでした。",
+     "body": "エコノミスト予想の中心は55.7の据え置きでした。",
+     "pl": "→ 追い風。予想を上回る",
+     "dir": "up"
+    },
+    {
+     "t": "Memesita：1月の米利上げ織り込みは85%程度（英語）",
+     "title": "Memesita：1月の米利上げ織り込みは85%程度（英語）",
+     "u": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "url": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "s": "Memesita（英語）・12/18",
+     "src": "Memesita（英語）・12/18",
+     "sm": "12月会合で4.00〜4.25%へ引き上げ済みで、追加利上げが意識されています。",
+     "body": "12月会合で4.00〜4.25%へ引き上げ済みで、追加利上げが意識されています。",
+     "pl": "→ 向かい風。引き締め継続",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "cat": "💴 為替・金利・資源（12/18）",
+   "items": [
+    {
+     "t": "実測：ドル円は161.78円（17日終値から0.36円の円高）",
+     "title": "実測：ドル円は161.78円（17日終値から0.36円の円高）",
+     "u": "https://finance.yahoo.com/quote/JPY=X",
+     "url": "https://finance.yahoo.com/quote/JPY=X",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "日銀の利上げ後も、日米の金利差を背景に大きくは動きませんでした。",
+     "body": "日銀の利上げ後も、日米の金利差を背景に大きくは動きませんでした。",
+     "pl": "→ 中立。小幅な円高",
+     "dir": "mix"
+    },
+    {
+     "t": "Investing.com：日銀利上げ後も円の上昇は限定的（英語）",
+     "title": "Investing.com：日銀利上げ後も円の上昇は限定的（英語）",
+     "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+     "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+     "s": "Investing.com（英語）・12/18",
+     "src": "Investing.com（英語）・12/18",
+     "sm": "一時160.92円まで買われたあと161円台へ戻しました。ドル指数は8週連続高です。",
+     "body": "一時160.92円まで買われたあと161円台へ戻しました。ドル指数は8週連続高です。",
+     "pl": "→ 中立。想定内の利上げ",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：米10年金利は4.98%（+0.01pt）",
+     "title": "実測：米10年金利は4.98%（+0.01pt）",
+     "u": "https://finance.yahoo.com/quote/%5ETNX",
+     "url": "https://finance.yahoo.com/quote/%5ETNX",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "ほぼ横ばいです。ドル指数は106.44（+0.37%）でした。",
+     "body": "ほぼ横ばいです。ドル指数は106.44（+0.37%）でした。",
+     "pl": "→ 中立。横ばい",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：WTI2月限は81.05ドル（+0.17%）",
+     "title": "実測：WTI2月限は81.05ドル（+0.17%）",
+     "u": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "期近が1月限から2月限へ交代しました。1月限は81.60ドル（+0.11%）です。",
+     "body": "期近が1月限から2月限へ交代しました。1月限は81.60ドル（+0.11%）です。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：金は3,675.60ドル/オンス（−1.58%）、1gの円換算19,118円",
+     "title": "実測：金は3,675.60ドル/オンス（−1.58%）、1gの円換算19,118円",
+     "u": "https://finance.yahoo.com/quote/GC=F",
+     "url": "https://finance.yahoo.com/quote/GC=F",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "円換算では351円の目減りです。国内の店頭小売価格とは差があります。",
+     "body": "円換算では351円の目減りです。国内の店頭小売価格とは差があります。",
+     "pl": "→ 向かい風。下落",
+     "dir": "down"
+    },
+    {
+     "t": "Memesita：ドル高と利上げ観測で2週連続の下落（英語）",
+     "title": "Memesita：ドル高と利上げ観測で2週連続の下落（英語）",
+     "u": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "url": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "s": "Memesita（英語）・12/18",
+     "src": "Memesita（英語）・12/18",
+     "sm": "9日の3,825ドル近辺から約4%下げています。",
+     "body": "9日の3,825ドル近辺から約4%下げています。",
+     "pl": "→ 向かい風。2週続落",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "cat": "🌍 世界の大きな動き",
+   "items": [
+    {
+     "t": "Investing.com：日銀が1.5%へ利上げ — 賛成7・反対2（英語）",
+     "title": "Investing.com：日銀が1.5%へ利上げ — 賛成7・反対2（英語）",
+     "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+     "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+     "s": "Investing.com（英語）・12/18",
+     "src": "Investing.com（英語）・12/18",
+     "sm": "1995年以来の高水準で、1年で3回の利上げは1989年以来です。適用は21日からです。",
+     "body": "1995年以来の高水準で、1年で3回の利上げは1989年以来です。適用は21日からです。",
+     "pl": "→ 中立。想定内",
+     "dir": "mix"
+    },
+    {
+     "t": "Digitimes：TSMCがテキサスに226億ドルの2nm工場（英語）",
+     "title": "Digitimes：TSMCがテキサスに226億ドルの2nm工場（英語）",
+     "u": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "s": "Digitimes（英語）・12/17",
+     "src": "Digitimes（英語）・12/17",
+     "sm": "アップル・AMD・ブロードコム・クアルコムが顧客として支持を表明しました。",
+     "body": "アップル・AMD・ブロードコム・クアルコムが顧客として支持を表明しました。",
+     "pl": "→ 追い風。供給網の分散",
+     "dir": "up"
+    },
+    {
+     "t": "Benzinga：マスク氏がSpaceXとブロードコムの提携報道を否定（英語）",
+     "title": "Benzinga：マスク氏がSpaceXとブロードコムの提携報道を否定（英語）",
+     "u": "https://www.benzinga.com/markets/tech/26/12/64285168/why-is-broadcom-stock-trading-lower-friday",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64285168/why-is-broadcom-stock-trading-lower-friday",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "ブロードコムは取引開始前に1%超下げましたが、終値は+0.51%でした。",
+     "body": "ブロードコムは取引開始前に1%超下げましたが、終値は+0.51%でした。",
+     "pl": "→ 中立。報道の否定",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：シーポートがテスラの目標株価を483ドルへ（英語）",
+     "title": "Yahoo Finance：シーポートがテスラの目標株価を483ドルへ（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html",
+     "s": "Yahoo Finance（英語）・12/18",
+     "src": "Yahoo Finance（英語）・12/18",
+     "sm": "買い推奨を維持しました。テスラは393.33ドル（+4.60%）で引けています。",
+     "body": "買い推奨を維持しました。テスラは393.33ドル（+4.60%）で引けています。",
+     "pl": "→ 追い風。評価の引き上げ",
+     "dir": "up"
+    },
+    {
+     "t": "Nasdaq：ナスダック100にAnthropicが採用（21日の寄り付き前）",
+     "title": "Nasdaq：ナスダック100にAnthropicが採用（21日の寄り付き前）",
+     "u": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "s": "Nasdaq・12/12",
+     "src": "Nasdaq・12/12",
+     "sm": "12月3日に「ファストエントリー」条項で先行して発表されていました。",
+     "body": "12月3日に「ファストエントリー」条項で先行して発表されていました。",
+     "pl": "→ 中立。指数の入れ替え",
+     "dir": "mix"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "when": "12/21（月）（米国）",
+   "what": "米上院がAI半導体の輸出規制法案を全会一致で可決 — 下院へ",
+   "note": "20日未明の発声投票。S.6088「輸出管理近代化法」で、下院は21日にも採決する見通しです（ロイター）"
+  },
+  {
+   "when": "12/21（月）（米国）",
+   "what": "先端チップに「不正転売を見つける仕組み」の搭載を義務化",
+   "note": "施行から1年以内。中国・イランへの最先端チップと製造装置の輸出も止める内容です（ザ・ヒル）"
+  },
+  {
+   "when": "12/21（月）（中東）",
+   "what": "ホルムズ海峡でばら積み船が被弾して火災 — UKMTO確認",
+   "note": "20日21時45分GMT。右舷後部に飛翔体。別にタンカーの船首被弾も報告されました（ガルフニュース）"
+  },
+  {
+   "when": "12/21（月）（中東）",
+   "what": "革命防衛隊「違反タンカー2隻が機雷で爆発・炎上」",
+   "note": "イラン側の主張で、AFPの検証では機雷の裏付けは得られていません（ANI）"
+  },
+  {
+   "when": "12/21（月）（日本時間正午）",
+   "what": "週明けのアジア株は上昇、米先物は小動き",
+   "note": "日経平均1.3%高。実測でS&P500先物（3月限）は18日終値比+0.05%、ダウ先物は−0.08%です（Yahoo Finance・実測）"
+  },
+  {
+   "when": "12/21（月）（取引開始前）",
+   "what": "ナスダック100指数の年次入れ替えが実施",
+   "note": "Anthropic・GM・ヒルトンなど5社が採用、CoreWeaveなど5社が除外されます（Nasdaq）"
+  },
+  {
+   "when": "12/20（日）（米国）",
+   "what": "ルビオ国務長官「ホルムズの輸送は8割回復」",
+   "note": "FOXニュースで発言。毎晩20〜30隻が通航し、止まっているのはイラン産原油だけだと説明（アウトルック・インディア）"
+  },
+  {
+   "when": "12/20（日）（中東）",
+   "what": "公式発表と海運データに開き — 19日の通航は5隻",
+   "note": "ケプラー集計。UKMTOも16日までの1週間で174隻、開戦前比で約8割減としています（ロヤ・ニュース）"
+  },
+  {
+   "when": "12/19（土）（中東）",
+   "what": "ホルムズ海峡でタンカーが新たに爆発・炎上",
+   "note": "革命防衛隊は機雷によるものと主張。イラン国営メディアは4隻が炎上中と伝えました（アイリッシュ・タイムズ）"
+  },
+  {
+   "when": "12/19（土）（中東）",
+   "what": "イランが「船から船への積み替え」作業を標的に",
+   "note": "海峡の外側での給油・積み替えを狙うと表明。17日には1日8隻と開戦以来最多でした（アルジャジーラ）"
+  },
+  {
+   "when": "12/19（土）（米国）",
+   "what": "エヌビディア取締役会の議会宛て書簡が明らかに",
+   "note": "ファン氏復帰の前日に政権高官と接触。後任に適任者がいなかったと説明しています（NBCニュース）"
+  },
+  {
+   "when": "12/18（金）（米国市場の終値）",
+   "what": "S&P500が1.46%高 — 3指数そろって3日続伸",
+   "note": "ダウは1.23%高の49,574.63ドル、ナスダック総合は1.92%高の24,888.18。11業種すべてが上昇しました（実測）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "サイバーセキュリティ株が全面高 — パロアルトは最高値",
+   "note": "大手証券が10銘柄の調査を強気判断で再開。ETFのBUGは5.53%高となりました（GuruFocus・実測）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "マイクロンが6.22%安 — 過去最高決算でも設備投資を嫌気",
+   "note": "終値806.37ドル。半導体指数SOXは0.14%高と、前日の8.65%高から一服しました（実測・Benzinga）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "アップルが2.75%高 — マイクロンと85億ドルのメモリー契約",
+   "note": "終値337.76ドル。出来高は1億3,000万株と平均を大きく上回りました（Motley Fool）"
+  },
+  {
+   "when": "12/18（金）（日本時間0時）",
+   "what": "消費者信頼感指数（確報）が56.4 — 10か月ぶりの高水準",
+   "note": "速報55.7から上方修正、前月51.5から改善。1年先の予想インフレ率は3.5%へ低下（ミシガン大学）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "今年最大のクアドラプル・ウィッチング（清算日）",
+   "note": "期限を迎えた契約は約7.6兆ドルと過去最大と報じられました（シティ試算・Benzinga）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "アップラビンがクリテオに15億ドルの買収提案 — 9.25%高",
+   "note": "1株27.50ドルの現金による提案です。複数の証券会社が目標株価を引き上げました（GuruFocus・実測）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "カーニバルが6.51%高、ダーデンが5.99%高 — 決算が好感",
+   "note": "カーニバルは33%の増配、ダーデンは通期見通しの引き上げとウーバーイーツとの独占提携（Benzinga）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "ナイキが6.65%安 — 売上11%減で中国本土が32%減",
+   "note": "17日引け後の決算を受けた下落です。通期見通しは据え置かれました（CNBC・実測）"
+  },
+  {
+   "when": "12/18（金）（日本時間11時台）",
+   "what": "日銀が政策金利を1.5%程度へ利上げ — 賛成7・反対2",
+   "note": "1995年以来の高水準。ドル円は一時160.92円まで円高が進んだあと161円台へ戻しました（Investing.com）"
+  },
+  {
+   "when": "12/18（金）（米国市場）",
+   "what": "金が1.58%安の3,675.60ドル — 2週連続の下落",
+   "note": "ドル高と1月の米利上げ観測が重しです。1gの円換算は19,118円（−351円）となりました（実測）"
+  },
+  {
+   "when": "12/23（水）（日本時間22:30）",
+   "what": "11月の米PCE物価指数 — 今週最大の材料",
+   "note": "総合は鈍化の見込み。先に出たCPI・PPIも伸びの鈍化を示していました（みんかぶ）"
+  },
+  {
+   "when": "12/24（木）・25（金）（米国市場）",
+   "what": "24日は短縮取引、25日はクリスマスで休場",
+   "note": "年末で参加者が減り、薄商いのなかで値動きが荒くなりやすい時期です（OANDA証券）"
+  }
+ ],
+ "watch": [
+  {
+   "nm": "エヌビディア",
+   "en": "NVIDIA / NVDA",
+   "px": "$141.22",
+   "chg": 2.5,
+   "t": "prev",
+   "note": "上院が輸出規制を可決。下院の採決が次の関門です",
+   "news": [
+    {
+     "t": "ロイター／Investing.com：上院が輸出規制を可決、下院へ（英語）",
+     "title": "ロイター／Investing.com：上院が輸出規制を可決、下院へ（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+     "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+     "s": "ロイター／Investing.com（英語）・12/20",
+     "src": "ロイター／Investing.com（英語）・12/20",
+     "sm": "シューマー院内総務は「ファンCEOとエヌビディアへの巨大な止まれの標識」と述べました。",
+     "body": "シューマー院内総務は「ファンCEOとエヌビディアへの巨大な止まれの標識」と述べました。",
+     "pl": "→ 逆風。規制と圧力",
+     "dir": "down"
+    },
+    {
+     "t": "ザ・ヒル：先端チップに所在確認の仕組みを義務化（英語）",
+     "title": "ザ・ヒル：先端チップに所在確認の仕組みを義務化（英語）",
+     "u": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+     "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+     "s": "ザ・ヒル（英語）・12/20",
+     "src": "ザ・ヒル（英語）・12/20",
+     "sm": "施行から1年以内。輸出した先端チップが不正に転売されていないか確認させる内容です。",
+     "body": "施行から1年以内。輸出した先端チップが不正に転売されていないか確認させる内容です。",
+     "pl": "→ 逆風。コスト増",
+     "dir": "down"
+    },
+    {
+     "t": "NBCニュース：取締役会が議会にファン氏復帰の経緯を説明（英語）",
+     "title": "NBCニュース：取締役会が議会にファン氏復帰の経緯を説明（英語）",
+     "u": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+     "url": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
+     "s": "NBCニュース（英語）・12/19",
+     "src": "NBCニュース（英語）・12/19",
+     "sm": "16日付の書簡で、復帰決定の前日に政権高官と接触したと認めました。独立調査は継続中です。",
+     "body": "16日付の書簡で、復帰決定の前日に政権高官と接触したと認めました。独立調査は継続中です。",
+     "pl": "→ 中立。経営リスク",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：141.22ドル（+2.50%）— 3日続伸",
+     "title": "実測：141.22ドル（+2.50%）— 3日続伸",
+     "u": "https://finance.yahoo.com/quote/NVDA",
+     "url": "https://finance.yahoo.com/quote/NVDA",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値137.77ドルからの続伸です。15日には52週安値を付けていました。",
+     "body": "17日の終値137.77ドルからの続伸です。15日には52週安値を付けていました。",
+     "pl": "→ 追い風。3日続伸",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：取引開始前は半導体がそろって下落（英語）",
+     "title": "Yahoo Finance：取引開始前は半導体がそろって下落（英語）",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "s": "Yahoo Finance（英語）・12/18",
+     "src": "Yahoo Finance（英語）・12/18",
+     "sm": "マイクロン決算を受けた軟調な寄り付きから、引けにかけて買い戻されました。",
+     "body": "マイクロン決算を受けた軟調な寄り付きから、引けにかけて買い戻されました。",
+     "pl": "→ 中立。寄り後に切り返す",
+     "dir": "mix"
+    },
+    {
+     "t": "Digitimes：TSMCの2nm新工場の顧客にエヌビディアは不参加（英語）",
+     "title": "Digitimes：TSMCの2nm新工場の顧客にエヌビディアは不参加（英語）",
+     "u": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "s": "Digitimes（英語）・12/17",
+     "src": "Digitimes（英語）・12/17",
+     "sm": "アップル・AMD・ブロードコム・クアルコムの4社が支持を表明しました。",
+     "body": "アップル・AMD・ブロードコム・クアルコムの4社が支持を表明しました。",
+     "pl": "→ 中立。供給網の選択",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "ブロードコム",
+   "en": "Broadcom / AVGO",
+   "px": "$391.05",
+   "chg": 0.51,
+   "t": "prev",
+   "note": "提携報道の否定で寄り前は安く、終値は小幅高です",
+   "news": [
+    {
+     "t": "アルジャジーラ：米上院が半導体の輸出規制を可決（英語）",
+     "title": "アルジャジーラ：米上院が半導体の輸出規制を可決（英語）",
+     "u": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+     "s": "アルジャジーラ（英語）・12/21",
+     "src": "アルジャジーラ（英語）・12/21",
+     "sm": "AI向け先端半導体と製造装置が対象。実務ルールは商務省が今後定めます。",
+     "body": "AI向け先端半導体と製造装置が対象。実務ルールは商務省が今後定めます。",
+     "pl": "→ 中立。影響は条文次第",
+     "dir": "mix"
+    },
+    {
+     "t": "Benzinga：マスク氏がSpaceXとの提携報道を否定（英語）",
+     "title": "Benzinga：マスク氏がSpaceXとの提携報道を否定（英語）",
+     "u": "https://www.benzinga.com/markets/tech/26/12/64285168/why-is-broadcom-stock-trading-lower-friday",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64285168/why-is-broadcom-stock-trading-lower-friday",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "AI半導体を共同開発するとの報道を「事実ではない」としました。寄り前は1%超安です。",
+     "body": "AI半導体を共同開発するとの報道を「事実ではない」としました。寄り前は1%超安です。",
+     "pl": "→ 向かい風。材料の消滅",
+     "dir": "down"
+    },
+    {
+     "t": "実測：391.05ドル（+0.51%）",
+     "title": "実測：391.05ドル（+0.51%）",
+     "u": "https://finance.yahoo.com/quote/AVGO",
+     "url": "https://finance.yahoo.com/quote/AVGO",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値389.05ドルからの小幅高です。寄り前の下げを取り戻しました。",
+     "body": "17日の終値389.05ドルからの小幅高です。寄り前の下げを取り戻しました。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "TSMC",
+   "en": "TSMC / TSM",
+   "px": "$355.06",
+   "chg": -0.56,
+   "t": "prev",
+   "note": "11銘柄で唯一の下落。テキサスに2nm新工場を発表",
+   "news": [
+    {
+     "t": "実測：355.06ドル（−0.56%）",
+     "title": "実測：355.06ドル（−0.56%）",
+     "u": "https://finance.yahoo.com/quote/TSM",
+     "url": "https://finance.yahoo.com/quote/TSM",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値357.07ドルからの小幅安です。ウォッチリストで唯一下げました。",
+     "body": "17日の終値357.07ドルからの小幅安です。ウォッチリストで唯一下げました。",
+     "pl": "→ 向かい風。小幅安",
+     "dir": "down"
+    },
+    {
+     "t": "Digitimes：テキサス州に226億ドルの2nm工場を建設（英語）",
+     "title": "Digitimes：テキサス州に226億ドルの2nm工場を建設（英語）",
+     "u": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+     "s": "Digitimes（英語）・12/17",
+     "src": "Digitimes（英語）・12/17",
+     "sm": "アップル・AMD・ブロードコム・クアルコムが顧客として支持を表明しました。",
+     "body": "アップル・AMD・ブロードコム・クアルコムが顧客として支持を表明しました。",
+     "pl": "→ 追い風。米国内生産の拡大",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "AMD",
+   "en": "AMD / AMD",
+   "px": "$512.84",
+   "chg": 1.12,
+   "t": "prev",
+   "note": "輸出規制の対象に含まれる見通しと報じられています",
+   "news": [
+    {
+     "t": "Yahoo News：中国向けの最先端チップ輸出を遮断する法案（英語）",
+     "title": "Yahoo News：中国向けの最先端チップ輸出を遮断する法案（英語）",
+     "u": "https://www.yahoo.com/news/politics/articles/senate-passes-sweeping-ai-chip-190319363.html",
+     "url": "https://www.yahoo.com/news/politics/articles/senate-passes-sweeping-ai-chip-190319363.html",
+     "s": "Yahoo News（英語）・12/20",
+     "src": "Yahoo News（英語）・12/20",
+     "sm": "AI向け先端半導体を扱うメーカー全般が対象です。成立にはなお下院の可決が必要です。",
+     "body": "AI向け先端半導体を扱うメーカー全般が対象です。成立にはなお下院の可決が必要です。",
+     "pl": "→ 逆風。市場の縮小",
+     "dir": "down"
+    },
+    {
+     "t": "実測：512.84ドル（+1.12%）",
+     "title": "実測：512.84ドル（+1.12%）",
+     "u": "https://finance.yahoo.com/quote/AMD",
+     "url": "https://finance.yahoo.com/quote/AMD",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値507.18ドルからの続伸です。前日は11.60%高でした。",
+     "body": "17日の終値507.18ドルからの続伸です。前日は11.60%高でした。",
+     "pl": "→ 追い風。小幅続伸",
+     "dir": "up"
+    },
+    {
+     "t": "Yahoo Finance：取引開始前はAMD・ブロードコム・インテルが下落（英語）",
+     "title": "Yahoo Finance：取引開始前はAMD・ブロードコム・インテルが下落（英語）",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "s": "Yahoo Finance（英語）・12/18",
+     "src": "Yahoo Finance（英語）・12/18",
+     "sm": "マイクロン決算を受けた連れ安でしたが、引けにかけて戻しています。",
+     "body": "マイクロン決算を受けた連れ安でしたが、引けにかけて戻しています。",
+     "pl": "→ 中立。寄り後に切り返す",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "インテル",
+   "en": "Intel / INTC",
+   "px": "$58.80",
+   "chg": 0.36,
+   "t": "prev",
+   "note": "寄り前の3%安を取り戻し、小幅高で引けました",
+   "news": [
+    {
+     "t": "実測：58.80ドル（+0.36%）",
+     "title": "実測：58.80ドル（+0.36%）",
+     "u": "https://finance.yahoo.com/quote/INTC",
+     "url": "https://finance.yahoo.com/quote/INTC",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値58.59ドルからの小幅高です。前日は9.21%高でした。",
+     "body": "17日の終値58.59ドルからの小幅高です。前日は9.21%高でした。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "Yahoo Finance：取引開始前は半導体が総じて軟調（英語）",
+     "title": "Yahoo Finance：取引開始前は半導体が総じて軟調（英語）",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+     "s": "Yahoo Finance（英語）・12/18",
+     "src": "Yahoo Finance（英語）・12/18",
+     "sm": "マイクロンの設備投資計画を嫌気した売りが波及していました。",
+     "body": "マイクロンの設備投資計画を嫌気した売りが波及していました。",
+     "pl": "→ 中立。寄り後に切り返す",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "マイクロソフト",
+   "en": "Microsoft / MSFT",
+   "px": "$452.15",
+   "chg": 2.95,
+   "t": "prev",
+   "note": "大手証券が2027年の大型ソフト株の一押しに選定",
+   "news": [
+    {
+     "t": "実測：452.15ドル（+2.95%）",
+     "title": "実測：452.15ドル（+2.95%）",
+     "u": "https://finance.yahoo.com/quote/MSFT",
+     "url": "https://finance.yahoo.com/quote/MSFT",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値439.20ドルからの上昇です。11月の最高値からはなお約19%低い水準です。",
+     "body": "17日の終値439.20ドルからの上昇です。11月の最高値からはなお約19%低い水準です。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：モルガン・スタンレーが2027年の一押しに（英語）",
+     "title": "Investing.com：モルガン・スタンレーが2027年の一押しに（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5092997",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-rallying-today-93CH-5092997",
+     "s": "Investing.com（英語）・12/18",
+     "src": "Investing.com（英語）・12/18",
+     "sm": "大型ソフトウエア株の中での最優先銘柄としました。ソフト株全体の買いにつながっています。",
+     "body": "大型ソフトウエア株の中での最優先銘柄としました。ソフト株全体の買いにつながっています。",
+     "pl": "→ 追い風。評価の引き上げ",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ソフトウエアETFのIGVは+3.19%",
+     "title": "実測：ソフトウエアETFのIGVは+3.19%",
+     "u": "https://finance.yahoo.com/quote/IGV",
+     "url": "https://finance.yahoo.com/quote/IGV",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "半導体（SMH+0.50%）より強く、資金の移動がうかがえます。",
+     "body": "半導体（SMH+0.50%）より強く、資金の移動がうかがえます。",
+     "pl": "→ 追い風。業種の主役交代",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アップル",
+   "en": "Apple / AAPL",
+   "px": "$337.76",
+   "chg": 2.75,
+   "t": "prev",
+   "note": "マイクロンと85億ドルのメモリー供給契約が材料に",
+   "news": [
+    {
+     "t": "Motley Fool：85億ドルのメモリー供給契約を消化（英語）",
+     "title": "Motley Fool：85億ドルのメモリー供給契約を消化（英語）",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+     "s": "Motley Fool（英語）・12/18",
+     "src": "Motley Fool（英語）・12/18",
+     "sm": "メモリー不足が続くなかで供給を確保した点が好感されました。出来高は1.3億株です。",
+     "body": "メモリー不足が続くなかで供給を確保した点が好感されました。出来高は1.3億株です。",
+     "pl": "→ 追い風。供給の確保",
+     "dir": "up"
+    },
+    {
+     "t": "実測：337.76ドル（+2.75%）",
+     "title": "実測：337.76ドル（+2.75%）",
+     "u": "https://finance.yahoo.com/quote/AAPL",
+     "url": "https://finance.yahoo.com/quote/AAPL",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値328.73ドルからの上昇です。ダウの上げにも貢献しました。",
+     "body": "17日の終値328.73ドルからの上昇です。ダウの上げにも貢献しました。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アルファベット",
+   "en": "Alphabet / GOOGL",
+   "px": "$282.49",
+   "chg": 0.92,
+   "t": "prev",
+   "note": "前日の急反発のあと、小幅に続伸しました",
+   "news": [
+    {
+     "t": "実測：282.49ドル（+0.92%）",
+     "title": "実測：282.49ドル（+0.92%）",
+     "u": "https://finance.yahoo.com/quote/GOOGL",
+     "url": "https://finance.yahoo.com/quote/GOOGL",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値279.92ドルからの続伸です。前日は6日続落のあとの急反発でした。",
+     "body": "17日の終値279.92ドルからの続伸です。前日は6日続落のあとの急反発でした。",
+     "pl": "→ 追い風。小幅続伸",
+     "dir": "up"
+    },
+    {
+     "t": "Invezz：Gemini関連の発表でAI投資減速の懸念を相殺（英語）",
+     "title": "Invezz：Gemini関連の発表でAI投資減速の懸念を相殺（英語）",
+     "u": "https://invezz.com/ca/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/",
+     "url": "https://invezz.com/ca/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/",
+     "s": "Invezz（英語）・12/17",
+     "src": "Invezz（英語）・12/17",
+     "sm": "AIセキュリティ向けの新モデル発表も買い材料になったと伝えています。",
+     "body": "AIセキュリティ向けの新モデル発表も買い材料になったと伝えています。",
+     "pl": "→ 追い風。製品の投入",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アマゾン",
+   "en": "Amazon / AMZN",
+   "px": "$264.38",
+   "chg": 1.91,
+   "t": "prev",
+   "note": "一般消費財の買い戻しとともに上昇しました",
+   "news": [
+    {
+     "t": "実測：264.38ドル（+1.91%）",
+     "title": "実測：264.38ドル（+1.91%）",
+     "u": "https://finance.yahoo.com/quote/AMZN",
+     "url": "https://finance.yahoo.com/quote/AMZN",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値259.43ドルからの続伸です。3日続伸となりました。",
+     "body": "17日の終値259.43ドルからの続伸です。3日続伸となりました。",
+     "pl": "→ 追い風。続伸",
+     "dir": "up"
+    },
+    {
+     "t": "実測：一般消費財ETFのXLYは+2.00%",
+     "title": "実測：一般消費財ETFのXLYは+2.00%",
+     "u": "https://finance.yahoo.com/quote/XLY",
+     "url": "https://finance.yahoo.com/quote/XLY",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "消費者心理の改善を受け、消費関連に買いが広がりました。",
+     "body": "消費者心理の改善を受け、消費関連に買いが広がりました。",
+     "pl": "→ 追い風。業種の上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "メタ",
+   "en": "Meta / META",
+   "px": "$712.46",
+   "chg": 1.23,
+   "t": "prev",
+   "note": "1月に無議決権株を分配予定（実質2分割）です",
+   "news": [
+    {
+     "t": "実測：712.46ドル（+1.23%）",
+     "title": "実測：712.46ドル（+1.23%）",
+     "u": "https://finance.yahoo.com/quote/META",
+     "url": "https://finance.yahoo.com/quote/META",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値703.80ドルからの続伸です。通信サービスは業種で最も強い+2.58%でした。",
+     "body": "17日の終値703.80ドルからの続伸です。通信サービスは業種で最も強い+2.58%でした。",
+     "pl": "→ 追い風。続伸",
+     "dir": "up"
+    },
+    {
+     "t": "Seeking Alpha：無議決権のクラスC株を2027年1月に分配（英語）",
+     "title": "Seeking Alpha：無議決権のクラスC株を2027年1月に分配（英語）",
+     "u": "https://seekingalpha.com/symbol/META/news",
+     "url": "https://seekingalpha.com/symbol/META/news",
+     "s": "Seeking Alpha（英語）・12/17",
+     "src": "Seeking Alpha（英語）・12/17",
+     "sm": "配当の形で割り当てるもので、実質的に1株を2株にする効果があります。",
+     "body": "配当の形で割り当てるもので、実質的に1株を2株にする効果があります。",
+     "pl": "→ 中立。株式の分割",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "テスラ",
+   "en": "Tesla / TSLA",
+   "px": "$393.33",
+   "chg": 4.6,
+   "t": "prev",
+   "note": "証券会社が目標株価を483ドルへ引き上げました",
+   "news": [
+    {
+     "t": "Yahoo Finance：シーポートが目標株価を483ドルへ（英語）",
+     "title": "Yahoo Finance：シーポートが目標株価を483ドルへ（英語）",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html",
+     "s": "Yahoo Finance（英語）・12/18",
+     "src": "Yahoo Finance（英語）・12/18",
+     "sm": "従来の475ドルから引き上げ、買い推奨を維持しました。自動運転の事業機会を評価しています。",
+     "body": "従来の475ドルから引き上げ、買い推奨を維持しました。自動運転の事業機会を評価しています。",
+     "pl": "→ 追い風。評価の引き上げ",
+     "dir": "up"
+    },
+    {
+     "t": "実測：393.33ドル（+4.60%）",
+     "title": "実測：393.33ドル（+4.60%）",
+     "u": "https://finance.yahoo.com/quote/TSLA",
+     "url": "https://finance.yahoo.com/quote/TSLA",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値376.03ドルからの続伸で、ウォッチリストで最大の上昇率です。",
+     "body": "17日の終値376.03ドルからの続伸で、ウォッチリストで最大の上昇率です。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    }
+   ]
+  }
+ ],
+ "movers": [
+  {
+   "nm": "アイオンキュー",
+   "en": "IonQ / IONQ",
+   "pct": 11.1,
+   "why": "ポスト量子暗号への移行期待",
+   "desc": "イオントラップ方式の量子コンピューターを開発する会社です。",
+   "news": [
+    {
+     "t": "実測：36.72ドル（+11.10%）",
+     "title": "実測：36.72ドル（+11.10%）",
+     "u": "https://finance.yahoo.com/quote/IONQ",
+     "url": "https://finance.yahoo.com/quote/IONQ",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値33.05ドルからの急騰です。この日の上昇率上位に入りました。",
+     "body": "17日の終値33.05ドルからの急騰です。この日の上昇率上位に入りました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    },
+    {
+     "t": "CryptoBriefing：JPモルガンが2027年7月を移行目標に（英語）",
+     "title": "CryptoBriefing：JPモルガンが2027年7月を移行目標に（英語）",
+     "u": "https://cryptobriefing.com/ionq-stock-jumps-jpmorgan-post-quantum-encryption/",
+     "url": "https://cryptobriefing.com/ionq-stock-jumps-jpmorgan-post-quantum-encryption/",
+     "s": "CryptoBriefing（英語）・12/18",
+     "src": "CryptoBriefing（英語）・12/18",
+     "sm": "量子計算に耐える暗号への移行計画が材料視されました。会社独自の発表はありません。",
+     "body": "量子計算に耐える暗号への移行計画が材料視されました。会社独自の発表はありません。",
+     "pl": "→ 追い風。需要の期待",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アップラビン",
+   "en": "AppLovin / APP",
+   "pct": 9.25,
+   "why": "クリテオへの15億ドル買収提案",
+   "desc": "アプリ向けの広告配信プラットフォームを手がける会社です。",
+   "news": [
+    {
+     "t": "GuruFocus：クリテオに1株27.50ドルの現金買収提案（英語）",
+     "title": "GuruFocus：クリテオに1株27.50ドルの現金買収提案（英語）",
+     "u": "https://www.gurufocus.com/news/9264322/why-applovin-app-stock-is-up-today-15-billion-criteo-deal",
+     "url": "https://www.gurufocus.com/news/9264322/why-applovin-app-stock-is-up-today-15-billion-criteo-deal",
+     "s": "GuruFocus（英語）・12/18",
+     "src": "GuruFocus（英語）・12/18",
+     "sm": "約15億ドルの全額現金による提案で、8-Kで正式に開示されました。",
+     "body": "約15億ドルの全額現金による提案で、8-Kで正式に開示されました。",
+     "pl": "→ 追い風。事業の拡大",
+     "dir": "up"
+    },
+    {
+     "t": "実測：491.71ドル（+9.25%）",
+     "title": "実測：491.71ドル（+9.25%）",
+     "u": "https://finance.yahoo.com/quote/APP",
+     "url": "https://finance.yahoo.com/quote/APP",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値450.08ドルからの急騰です。52週高値738.01ドルにはなお距離があります。",
+     "body": "17日の終値450.08ドルからの急騰です。52週高値738.01ドルにはなお距離があります。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "カーニバル",
+   "en": "Carnival / CCL",
+   "pct": 6.51,
+   "why": "決算の上振れと33%の増配",
+   "desc": "世界最大のクルーズ船運航会社です。旅行需要の目安にもなります。",
+   "news": [
+    {
+     "t": "Benzinga：決算と増配で上昇、2027年見通しの弱さは影響せず（英語）",
+     "title": "Benzinga：決算と増配で上昇、2027年見通しの弱さは影響せず（英語）",
+     "u": "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally",
+     "url": "https://www.benzinga.com/markets/earnings/26/12/64307216/carnival-stock-jumps-after-earnings-why-a-weak-2027-outlook-isnt-spoiling-the-rally",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "調整後EPS24セントが予想22セントを上回り、四半期配当を15→20セントへ引き上げました。",
+     "body": "調整後EPS24セントが予想22セントを上回り、四半期配当を15→20セントへ引き上げました。",
+     "pl": "→ 追い風。増配",
+     "dir": "up"
+    },
+    {
+     "t": "実測：31.25ドル（+6.51%）",
+     "title": "実測：31.25ドル（+6.51%）",
+     "u": "https://finance.yahoo.com/quote/CCL",
+     "url": "https://finance.yahoo.com/quote/CCL",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値29.34ドルからの急騰です。同業のクルーズ各社も上昇しました。",
+     "body": "17日の終値29.34ドルからの急騰です。同業のクルーズ各社も上昇しました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "ダーデン・レストランツ",
+   "en": "Darden / DRI",
+   "pct": 5.99,
+   "why": "通期見通しの引き上げと独占提携",
+   "desc": "オリーブガーデンなどを運営する米国の外食大手です。",
+   "news": [
+    {
+     "t": "Benzinga：52週高値 — ウーバーイーツと独占提携（英語）",
+     "title": "Benzinga：52週高値 — ウーバーイーツと独占提携（英語）",
+     "u": "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal",
+     "url": "https://www.benzinga.com/markets/earnings/26/12/64302353/darden-stock-hits-52-week-high-with-olive-garden-momentum-and-exclusive-uber-deal",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "既存店売上高は3.0%増、オリーブガーデンは5.2%増。通期見通しを約3.5%増へ引き上げました。",
+     "body": "既存店売上高は3.0%増、オリーブガーデンは5.2%増。通期見通しを約3.5%増へ引き上げました。",
+     "pl": "→ 追い風。業績の上振れ",
+     "dir": "up"
+    },
+    {
+     "t": "実測：245.37ドル（+5.99%）",
+     "title": "実測：245.37ドル（+5.99%）",
+     "u": "https://finance.yahoo.com/quote/DRI",
+     "url": "https://finance.yahoo.com/quote/DRI",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値231.51ドルからの急騰です。調整後EPSは2.21ドルで予想をやや下回りました。",
+     "body": "17日の終値231.51ドルからの急騰です。調整後EPSは2.21ドルで予想をやや下回りました。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "フォーティネット",
+   "en": "Fortinet / FTNT",
+   "pct": 5.76,
+   "why": "大手証券が強気判断を再開",
+   "desc": "企業向けのネットワーク防御機器・サービスを提供する会社です。",
+   "news": [
+    {
+     "t": "GuruFocus：BofAがサイバー10銘柄の調査を強気判断で再開（英語）",
+     "title": "GuruFocus：BofAがサイバー10銘柄の調査を強気判断で再開（英語）",
+     "u": "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings",
+     "url": "https://www.gurufocus.com/news/9264314/why-fortinet-ftnt-stock-is-up-today-cybersecurity-rally-on-bofa-buy-ratings",
+     "s": "GuruFocus（英語）・12/18",
+     "src": "GuruFocus（英語）・12/18",
+     "sm": "個別の発表はなく、業種まるごとの見直しによる上昇です。",
+     "body": "個別の発表はなく、業種まるごとの見直しによる上昇です。",
+     "pl": "→ 追い風。評価の引き上げ",
+     "dir": "up"
+    },
+    {
+     "t": "実測：189.82ドル（+5.76%）",
+     "title": "実測：189.82ドル（+5.76%）",
+     "u": "https://finance.yahoo.com/quote/FTNT",
+     "url": "https://finance.yahoo.com/quote/FTNT",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値179.48ドルからの急騰です。ゼットスケーラーも+5.78%でした。",
+     "body": "17日の終値179.48ドルからの急騰です。ゼットスケーラーも+5.78%でした。",
+     "pl": "→ 追い風。急騰",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "マイクロン・テクノロジー",
+   "en": "Micron / MU",
+   "pct": -6.22,
+   "why": "過去最高決算でも設備投資を嫌気",
+   "desc": "DRAM・NANDなどメモリー半導体の大手です。AI需要の恩恵を受けます。",
+   "news": [
+    {
+     "t": "Benzinga：マイクロンが下落する一方でサイバー株が急騰（英語）",
+     "title": "Benzinga：マイクロンが下落する一方でサイバー株が急騰（英語）",
+     "u": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64306808/stock-market-today-micron-cybersecurity-sp500-best-two-days",
+     "s": "Benzinga（英語）・12/18",
+     "src": "Benzinga（英語）・12/18",
+     "sm": "売上636.1億ドル・調整後EPS39.93ドルと過去最高でしたが、設備投資の増額が重しです。",
+     "body": "売上636.1億ドル・調整後EPS39.93ドルと過去最高でしたが、設備投資の増額が重しです。",
+     "pl": "→ 向かい風。採算への警戒",
+     "dir": "down"
+    },
+    {
+     "t": "実測：806.37ドル（−6.22%）",
+     "title": "実測：806.37ドル（−6.22%）",
+     "u": "https://finance.yahoo.com/quote/MU",
+     "url": "https://finance.yahoo.com/quote/MU",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値859.81ドルからの下落です。アップルとは85億ドルの供給契約が伝えられました。",
+     "body": "17日の終値859.81ドルからの下落です。アップルとは85億ドルの供給契約が伝えられました。",
+     "pl": "→ 向かい風。大幅安",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "nm": "ナイキ",
+   "en": "Nike / NKE",
+   "pct": -6.65,
+   "why": "売上11%減、中国本土は32%減",
+   "desc": "スポーツ用品の世界最大手です。中国事業の比率が高い銘柄です。",
+   "news": [
+    {
+     "t": "CNBC：第2四半期の売上は110.2億ドルで11%減（英語）",
+     "title": "CNBC：第2四半期の売上は110.2億ドルで11%減（英語）",
+     "u": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+     "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+     "s": "CNBC（英語）・12/17",
+     "src": "CNBC（英語）・12/17",
+     "sm": "北米8%減、欧州中東アフリカ11%減、中国本土32%減。通期見通しは据え置きです。",
+     "body": "北米8%減、欧州中東アフリカ11%減、中国本土32%減。通期見通しは据え置きです。",
+     "pl": "→ 向かい風。減収",
+     "dir": "down"
+    },
+    {
+     "t": "実測：31.75ドル（−6.65%）— この日の下落率上位",
+     "title": "実測：31.75ドル（−6.65%）— この日の下落率上位",
+     "u": "https://finance.yahoo.com/quote/NKE",
+     "url": "https://finance.yahoo.com/quote/NKE",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値34.01ドルからの下落です。年初来では約5割下げています。",
+     "body": "17日の終値34.01ドルからの下落です。年初来では約5割下げています。",
+     "pl": "→ 向かい風。大幅安",
+     "dir": "down"
+    }
+   ]
+  }
+ ],
+ "kpiNews": {
+  "SPY": {
+   "label": "S&P500",
+   "items": [
+    {
+     "t": "実測：S&P500先物（3月限）は7,375.5 — 18日終値比+0.05%",
+     "title": "実測：S&P500先物（3月限）は7,375.5 — 18日終値比+0.05%",
+     "u": "https://finance.yahoo.com/quote/ESH27.CME",
+     "url": "https://finance.yahoo.com/quote/ESH27.CME",
+     "s": "実測・12/21",
+     "src": "実測・12/21",
+     "sm": "日本時間21日正午時点の小動きです。同じ限月どうしで比べています。",
+     "body": "日本時間21日正午時点の小動きです。同じ限月どうしで比べています。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：7,301.33（+1.46%・104.73高）",
+     "title": "実測：7,301.33（+1.46%・104.73高）",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値7,196.60からの続伸です。3日間では5.9%高となりました。",
+     "body": "17日の終値7,196.60からの続伸です。3日間では5.9%高となりました。",
+     "pl": "→ 追い風。3日続伸",
+     "dir": "up"
+    },
+    {
+     "t": "実測：11業種すべてが上昇 — 通信サービスが2.58%高",
+     "title": "実測：11業種すべてが上昇 — 通信サービスが2.58%高",
+     "u": "https://finance.yahoo.com/quote/XLC",
+     "url": "https://finance.yahoo.com/quote/XLC",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "エネルギー+2.32%、一般消費財+2.00%、情報技術+1.69%と続きました。",
+     "body": "エネルギー+2.32%、一般消費財+2.00%、情報技術+1.69%と続きました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：恐怖指数VIXは17.39（−14.67%）",
+     "title": "実測：恐怖指数VIXは17.39（−14.67%）",
+     "u": "https://finance.yahoo.com/quote/%5EVIX",
+     "url": "https://finance.yahoo.com/quote/%5EVIX",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "前日の20.38から低下し、警戒感がさらに後退しました。",
+     "body": "前日の20.38から低下し、警戒感がさらに後退しました。",
+     "pl": "→ 追い風。警戒感の後退",
+     "dir": "up"
+    },
+    {
+     "t": "JBizNews：週間で3.33%高、12月の下げをほぼ解消（英語）",
+     "title": "JBizNews：週間で3.33%高、12月の下げをほぼ解消（英語）",
+     "u": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/",
+     "url": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/",
+     "s": "JBizNews（英語）・12/18",
+     "src": "JBizNews（英語）・12/18",
+     "sm": "3日間の上昇率5.9%は2025年4月以来の大きさと報じられています。",
+     "body": "3日間の上昇率5.9%は2025年4月以来の大きさと報じられています。",
+     "pl": "→ 追い風。週間でも上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  "ORUKAN": {
+   "label": "オルカン（eMAXIS Slim 全世界株式）",
+   "items": [
+    {
+     "t": "実測：18日の米国株高の反映は21日夕の公表値から",
+     "title": "実測：18日の米国株高の反映は21日夕の公表値から",
+     "u": "https://itf.minkabu.jp/fund/0331418A",
+     "url": "https://itf.minkabu.jp/fund/0331418A",
+     "s": "実測・12/21",
+     "src": "実測・12/21",
+     "sm": "基準価額は日本の営業日の夕方に1日1回だけ公表されます。21日夕の公表値が18日分を映します。",
+     "body": "基準価額は日本の営業日の夕方に1日1回だけ公表されます。21日夕の公表値が18日分を映します。",
+     "pl": "→ 中立。反映は当日夕",
+     "dir": "mix"
+    },
+    {
+     "t": "みんかぶ：基準価額は3万6,039円（+755円・+2.14%）",
+     "title": "みんかぶ：基準価額は3万6,039円（+755円・+2.14%）",
+     "u": "https://itf.minkabu.jp/fund/0331418A",
+     "url": "https://itf.minkabu.jp/fund/0331418A",
+     "s": "みんかぶ・12/18",
+     "src": "みんかぶ・12/18",
+     "sm": "18日夕の公表値です。17日の米国株急反発までを反映しています。",
+     "body": "18日夕の公表値です。17日の米国株急反発までを反映しています。",
+     "pl": "→ 追い風。大きく上昇",
+     "dir": "up"
+    },
+    {
+     "t": "実測：18日の米国株高の反映は21日夕の公表値から",
+     "title": "実測：18日の米国株高の反映は21日夕の公表値から",
+     "u": "https://finance.yahoo.com/quote/ACWI",
+     "url": "https://finance.yahoo.com/quote/ACWI",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "基準価額は日本の営業日の夕方に1日1回だけ公表されます。19・20日は休みです。",
+     "body": "基準価額は日本の営業日の夕方に1日1回だけ公表されます。19・20日は休みです。",
+     "pl": "→ 中立。反映は翌営業日",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：全世界株ETFのACWIも米国株とともに上昇",
+     "title": "実測：全世界株ETFのACWIも米国株とともに上昇",
+     "u": "https://finance.yahoo.com/quote/ACWI",
+     "url": "https://finance.yahoo.com/quote/ACWI",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "オルカンの約6割は米国株なので、米国市場の影響を強く受けます。",
+     "body": "オルカンの約6割は米国株なので、米国市場の影響を強く受けます。",
+     "pl": "→ 追い風。連動して上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  "DIA": {
+   "label": "NYダウ",
+   "items": [
+    {
+     "t": "実測：ダウ先物（3月限）は49,961 — 18日終値比−0.08%",
+     "title": "実測：ダウ先物（3月限）は49,961 — 18日終値比−0.08%",
+     "u": "https://finance.yahoo.com/quote/YMH27.CBT",
+     "url": "https://finance.yahoo.com/quote/YMH27.CBT",
+     "s": "実測・12/21",
+     "src": "実測・12/21",
+     "sm": "日本時間21日正午時点。3指数の先物のなかでは唯一の小幅安です。",
+     "body": "日本時間21日正午時点。3指数の先物のなかでは唯一の小幅安です。",
+     "pl": "→ 中立。小幅安",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：49,574.63ドル（+1.23%・600.84高）",
+     "title": "実測：49,574.63ドル（+1.23%・600.84高）",
+     "u": "https://finance.yahoo.com/quote/DIA",
+     "url": "https://finance.yahoo.com/quote/DIA",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値48,973.79ドルからの続伸で、601ドル高となりました。",
+     "body": "17日の終値48,973.79ドルからの続伸で、601ドル高となりました。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "Motley Fool：アップルが2.75%高でダウを押し上げ（英語）",
+     "title": "Motley Fool：アップルが2.75%高でダウを押し上げ（英語）",
+     "u": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/",
+     "s": "Motley Fool（英語）・12/18",
+     "src": "Motley Fool（英語）・12/18",
+     "sm": "マイクロンとの85億ドルのメモリー供給契約が材料になりました。",
+     "body": "マイクロンとの85億ドルのメモリー供給契約が材料になりました。",
+     "pl": "→ 追い風。構成銘柄の上昇",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ナイキは−6.65%とダウの重し",
+     "title": "実測：ナイキは−6.65%とダウの重し",
+     "u": "https://finance.yahoo.com/quote/NKE",
+     "url": "https://finance.yahoo.com/quote/NKE",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "売上11%減の決算を受けた下落です。中国本土は32%減でした。",
+     "body": "売上11%減の決算を受けた下落です。中国本土は32%減でした。",
+     "pl": "→ 向かい風。構成銘柄の下落",
+     "dir": "down"
+    },
+    {
+     "t": "JBizNews：週間でダウは1.19%高（英語）",
+     "title": "JBizNews：週間でダウは1.19%高（英語）",
+     "u": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/",
+     "url": "https://jbiznews.com/dow-gains-601-points-as-wall-street-erases-weekly-losses/",
+     "s": "JBizNews（英語）・12/18",
+     "src": "JBizNews（英語）・12/18",
+     "sm": "601ポイント高で週間の下げを解消したと報じています。",
+     "body": "601ポイント高で週間の下げを解消したと報じています。",
+     "pl": "→ 追い風。週間でも上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  "QQQ": {
+   "label": "ナスダック100",
+   "items": [
+    {
+     "t": "Nasdaq：21日の寄り前にナスダック100の年次入れ替え",
+     "title": "Nasdaq：21日の寄り前にナスダック100の年次入れ替え",
+     "u": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "s": "Nasdaq・12/21",
+     "src": "Nasdaq・12/21",
+     "sm": "Anthropicなど5社が採用、CoreWeaveなど5社が除外されます。先物（3月限）は+0.22%（実測）。",
+     "body": "Anthropicなど5社が採用、CoreWeaveなど5社が除外されます。先物（3月限）は+0.22%（実測）。",
+     "pl": "→ 中立。需給の入れ替え",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：ナスダック総合は24,888.18（+1.92%・468.00高）",
+     "title": "実測：ナスダック総合は24,888.18（+1.92%・468.00高）",
+     "u": "https://finance.yahoo.com/quote/QQQ",
+     "url": "https://finance.yahoo.com/quote/QQQ",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の終値24,420.18からの続伸です。週間では約5.5%高となりました。",
+     "body": "17日の終値24,420.18からの続伸です。週間では約5.5%高となりました。",
+     "pl": "→ 追い風。大幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ソフトウエアのIGVは+3.19%、半導体のSMHは+0.50%",
+     "title": "実測：ソフトウエアのIGVは+3.19%、半導体のSMHは+0.50%",
+     "u": "https://finance.yahoo.com/quote/IGV",
+     "url": "https://finance.yahoo.com/quote/IGV",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "資金がハードからソフトへ移った一日でした。",
+     "body": "資金がハードからソフトへ移った一日でした。",
+     "pl": "→ 中立。主役の交代",
+     "dir": "mix"
+    },
+    {
+     "t": "Nasdaq：21日の寄り付き前に年次入れ替え",
+     "title": "Nasdaq：21日の寄り付き前に年次入れ替え",
+     "u": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+     "s": "Nasdaq・12/12",
+     "src": "Nasdaq・12/12",
+     "sm": "Anthropic・GM・ヒルトンなど5社が採用、CoreWeaveなど5社が除外されます。",
+     "body": "Anthropic・GM・ヒルトンなど5社が採用、CoreWeaveなど5社が除外されます。",
+     "pl": "→ 中立。指数の入れ替え",
+     "dir": "mix"
+    },
+    {
+     "t": "CNBC：マイクロン安でも指数は上昇（英語）",
+     "title": "CNBC：マイクロン安でも指数は上昇（英語）",
+     "u": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+     "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+     "s": "CNBC（英語）・12/18",
+     "src": "CNBC（英語）・12/18",
+     "sm": "サイバー株とソフトウエアの上昇が半導体の一服を補いました。",
+     "body": "サイバー株とソフトウエアの上昇が半導体の一服を補いました。",
+     "pl": "→ 追い風。業種の広がり",
+     "dir": "up"
+    }
+   ]
+  },
+  "JPY": {
+   "label": "ドル円",
+   "items": [
+    {
+     "t": "実測：ドル円は161.80円（日本時間21日正午）",
+     "title": "実測：ドル円は161.80円（日本時間21日正午）",
+     "u": "https://finance.yahoo.com/quote/JPY=X",
+     "url": "https://finance.yahoo.com/quote/JPY=X",
+     "s": "実測・12/21",
+     "src": "実測・12/21",
+     "sm": "日銀の利上げ後も161円台での推移が続いています。週明けも大きな動きはありません。",
+     "body": "日銀の利上げ後も161円台での推移が続いています。週明けも大きな動きはありません。",
+     "pl": "→ 中立。横ばい",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：161.78円（17日終値から0.36円の円高）",
+     "title": "実測：161.78円（17日終値から0.36円の円高）",
+     "u": "https://finance.yahoo.com/quote/JPY=X",
+     "url": "https://finance.yahoo.com/quote/JPY=X",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "日銀の利上げ後も、日米の金利差を背景に大きくは動きませんでした。",
+     "body": "日銀の利上げ後も、日米の金利差を背景に大きくは動きませんでした。",
+     "pl": "→ 中立。小幅な円高",
+     "dir": "mix"
+    },
+    {
+     "t": "Investing.com：日銀が1.5%へ利上げも円の上昇は限定的（英語）",
+     "title": "Investing.com：日銀が1.5%へ利上げも円の上昇は限定的（英語）",
+     "u": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+     "url": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
+     "s": "Investing.com（英語）・12/18",
+     "src": "Investing.com（英語）・12/18",
+     "sm": "一時160.92円まで買われたあと161円台へ戻しました。ドル指数は8週連続高です。",
+     "body": "一時160.92円まで買われたあと161円台へ戻しました。ドル指数は8週連続高です。",
+     "pl": "→ 中立。想定内の利上げ",
+     "dir": "mix"
+    },
+    {
+     "t": "FXStreet：利上げは十分に織り込まれていた（英語）",
+     "title": "FXStreet：利上げは十分に織り込まれていた（英語）",
+     "u": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
+     "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
+     "s": "FXStreet（英語）・12/18",
+     "src": "FXStreet（英語）・12/18",
+     "sm": "発表後の値動きが63銭程度にとどまった理由を解説しています。",
+     "body": "発表後の値動きが63銭程度にとどまった理由を解説しています。",
+     "pl": "→ 中立。想定内",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：ドル指数は106.44（+0.37%）",
+     "title": "実測：ドル指数は106.44（+0.37%）",
+     "u": "https://finance.yahoo.com/quote/DX-Y.NYB",
+     "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "ドルは主要通貨に対して強い地合いが続いています。",
+     "body": "ドルは主要通貨に対して強い地合いが続いています。",
+     "pl": "→ 中立。ドル高",
+     "dir": "mix"
+    }
+   ]
+  },
+  "US10Y": {
+   "label": "米10年金利",
+   "items": [
+    {
+     "t": "Yahoo Finance：週明けのアジア株は上昇（英語）",
+     "title": "Yahoo Finance：週明けのアジア株は上昇（英語）",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+     "s": "Yahoo Finance（英語）・12/21",
+     "src": "Yahoo Finance（英語）・12/21",
+     "sm": "米金利は4.98%近辺。23日の11月PCE物価指数が今週最大の材料です。",
+     "body": "米金利は4.98%近辺。23日の11月PCE物価指数が今週最大の材料です。",
+     "pl": "→ 中立。指標待ち",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：4.98%（+0.01pt）",
+     "title": "実測：4.98%（+0.01pt）",
+     "u": "https://finance.yahoo.com/quote/%5ETNX",
+     "url": "https://finance.yahoo.com/quote/%5ETNX",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "17日の4.97%からほぼ横ばいです。5%が意識される水準が続いています。",
+     "body": "17日の4.97%からほぼ横ばいです。5%が意識される水準が続いています。",
+     "pl": "→ 中立。横ばい",
+     "dir": "mix"
+    },
+    {
+     "t": "Memesita：1月の米利上げ織り込みは85%程度（英語）",
+     "title": "Memesita：1月の米利上げ織り込みは85%程度（英語）",
+     "u": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "url": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "s": "Memesita（英語）・12/18",
+     "src": "Memesita（英語）・12/18",
+     "sm": "12月会合で政策金利は4.00〜4.25%へ引き上げ済みです。",
+     "body": "12月会合で政策金利は4.00〜4.25%へ引き上げ済みです。",
+     "pl": "→ 向かい風。引き締め継続",
+     "dir": "down"
+    },
+    {
+     "t": "Advisor Perspectives：1年先の予想インフレ率は3.5%へ低下（英語）",
+     "title": "Advisor Perspectives：1年先の予想インフレ率は3.5%へ低下（英語）",
+     "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/consumer-sentiment-university-michigan-december-2026-final-report",
+     "s": "Advisor Perspectives（英語）・12/18",
+     "src": "Advisor Perspectives（英語）・12/18",
+     "sm": "消費者の物価観が落ち着いてきたことを示します。金利の上振れを抑える材料です。",
+     "body": "消費者の物価観が落ち着いてきたことを示します。金利の上振れを抑える材料です。",
+     "pl": "→ 追い風。物価観の落ち着き",
+     "dir": "up"
+    }
+   ]
+  },
+  "WTI": {
+   "label": "WTI原油",
+   "items": [
+    {
+     "t": "ガルフニュース：UKMTOがばら積み船への被弾を確認（英語）",
+     "title": "ガルフニュース：UKMTOがばら積み船への被弾を確認（英語）",
+     "u": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+     "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865",
+     "s": "ガルフニュース（英語）・12/21",
+     "src": "ガルフニュース（英語）・12/21",
+     "sm": "週末も攻撃が続き、実測でブレント2月限90.49ドル・WTI2月限81.17ドル（21日正午）と高止まりです。",
+     "body": "週末も攻撃が続き、実測でブレント2月限90.49ドル・WTI2月限81.17ドル（21日正午）と高止まりです。",
+     "pl": "→ 中立。地政学の上乗せ継続",
+     "dir": "mix"
+    },
+    {
+     "t": "アウトルック・インディア：海峡の輸送は8割回復とルビオ氏（英語）",
+     "u": "https://www.outlookindia.com/international/marco-rubio-says-strait-of-hormuz-flows-recovered-to-80-flags-iran-risk",
+     "s": "アウトルック・インディア（英語）・12/20",
+     "sm": "止まっているのはイラン産原油だけで、毎晩20〜30隻が通航しているとFOXニュースで述べました。",
+     "pl": "→ 追い風。供給不安の後退",
+     "dir": "up",
+     "title": "アウトルック・インディア：海峡の輸送は8割回復とルビオ氏（英語）",
+     "url": "https://www.outlookindia.com/international/marco-rubio-says-strait-of-hormuz-flows-recovered-to-80-flags-iran-risk",
+     "src": "アウトルック・インディア（英語）・12/20",
+     "body": "止まっているのはイラン産原油だけで、毎晩20〜30隻が通航しているとFOXニュースで述べました。"
+    },
+    {
+     "t": "ロヤ・ニュース：ケプラー集計では19日の通航は5隻（英語）",
+     "u": "https://en.royanews.tv/news/77434",
+     "s": "ロヤ・ニュース（英語）・12/20",
+     "sm": "米政府の「8割回復」と独立の海運データに開きがあると指摘。UKMTOも戦前比8割減としています。",
+     "pl": "→ 逆風。実態は不透明",
+     "dir": "down",
+     "title": "ロヤ・ニュース：ケプラー集計では19日の通航は5隻（英語）",
+     "url": "https://en.royanews.tv/news/77434",
+     "src": "ロヤ・ニュース（英語）・12/20",
+     "body": "米政府の「8割回復」と独立の海運データに開きがあると指摘。UKMTOも戦前比8割減としています。"
+    },
+    {
+     "t": "実測：ブレント2月限は90.02ドル（+0.40%）",
+     "title": "実測：ブレント2月限は90.02ドル（+0.40%）",
+     "u": "https://finance.yahoo.com/quote/BZG27.NYM",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "北海ブレントの終値。年前半の120ドル近辺に比べれば低い水準にとどまっています。",
+     "body": "北海ブレントの終値。年前半の120ドル近辺に比べれば低い水準にとどまっています。",
+     "pl": "→ 中立。高止まり",
+     "dir": "mix"
+    },
+    {
+     "t": "アルジャジーラ：攻撃が積み替え作業にも拡大（英語）",
+     "title": "アルジャジーラ：攻撃が積み替え作業にも拡大（英語）",
+     "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "s": "アルジャジーラ（英語）・12/19",
+     "src": "アルジャジーラ（英語）・12/19",
+     "sm": "海峡の通航量は戦前より8割少ない状態が続いており、供給不安は解けていません。",
+     "body": "海峡の通航量は戦前より8割少ない状態が続いており、供給不安は解けていません。",
+     "pl": "→ 逆風。供給不安",
+     "dir": "down"
+    },
+    {
+     "t": "実測：2月限は81.05ドル（+0.17%）",
+     "title": "実測：2月限は81.05ドル（+0.17%）",
+     "u": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "期近が1月限から2月限へ切り替わりました。同じ限月どうしの比較です。",
+     "body": "期近が1月限から2月限へ切り替わりました。同じ限月どうしの比較です。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：1月限は81.60ドル（+0.11%）",
+     "title": "実測：1月限は81.60ドル（+0.11%）",
+     "u": "https://finance.yahoo.com/quote/CLF27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLF27.NYM",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "限月をまたいで比べると0.56%安に見えますが、実際はいずれも小幅高です。",
+     "body": "限月をまたいで比べると0.56%安に見えますが、実際はいずれも小幅高です。",
+     "pl": "→ 中立。見かけ上の下落",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：エネルギー株ETFのXLEは+2.32%",
+     "title": "実測：エネルギー株ETFのXLEは+2.32%",
+     "u": "https://finance.yahoo.com/quote/XLE",
+     "url": "https://finance.yahoo.com/quote/XLE",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "原油はほぼ横ばいでしたが、エネルギー株は業種で2番目に強い上昇でした。",
+     "body": "原油はほぼ横ばいでしたが、エネルギー株は業種で2番目に強い上昇でした。",
+     "pl": "→ 追い風。業種の上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  "GOLD": {
+   "label": "金 1g（円換算）",
+   "items": [
+    {
+     "t": "実測：金は3,668.40ドル/オンス（日本時間21日正午）",
+     "title": "実測：金は3,668.40ドル/オンス（日本時間21日正午）",
+     "u": "https://finance.yahoo.com/quote/GC=F",
+     "url": "https://finance.yahoo.com/quote/GC=F",
+     "s": "実測・12/21",
+     "src": "実測・12/21",
+     "sm": "18日終値の3,677.90ドルからほぼ横ばいです。1月の米利上げ観測が重しになっています。",
+     "body": "18日終値の3,677.90ドルからほぼ横ばいです。1月の米利上げ観測が重しになっています。",
+     "pl": "→ 中立。横ばい",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：3,675.60ドル/オンス（−1.58%）、1gの円換算19,118円",
+     "title": "実測：3,675.60ドル/オンス（−1.58%）、1gの円換算19,118円",
+     "u": "https://finance.yahoo.com/quote/GC=F",
+     "url": "https://finance.yahoo.com/quote/GC=F",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "円換算では351円の目減りです。国際価格をドル円で換算した値です。",
+     "body": "円換算では351円の目減りです。国際価格をドル円で換算した値です。",
+     "pl": "→ 向かい風。下落",
+     "dir": "down"
+    },
+    {
+     "t": "Memesita：ドル高と利上げ観測で2週連続の下落（英語）",
+     "title": "Memesita：ドル高と利上げ観測で2週連続の下落（英語）",
+     "u": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "url": "https://www.memesita.com/gold-falls-for-second-weekly-loss-on-hawkish-fed-dollar-strength/",
+     "s": "Memesita（英語）・12/18",
+     "src": "Memesita（英語）・12/18",
+     "sm": "9日の3,825ドル近辺から約4%下げています。",
+     "body": "9日の3,825ドル近辺から約4%下げています。",
+     "pl": "→ 向かい風。2週続落",
+     "dir": "down"
+    },
+    {
+     "t": "実測：換算は国際価格×ドル円÷31.1035で算出",
+     "title": "実測：換算は国際価格×ドル円÷31.1035で算出",
+     "u": "https://finance.yahoo.com/quote/GC=F",
+     "url": "https://finance.yahoo.com/quote/GC=F",
+     "s": "実測・12/18",
+     "src": "実測・12/18",
+     "sm": "国内の店頭小売価格には手数料などが乗るため、この値とは差があります。",
+     "body": "国内の店頭小売価格には手数料などが乗るため、この値とは差があります。",
+     "pl": "→ 中立。換算値の注意",
+     "dir": "mix"
+    }
+   ]
+  }
+ },
+ "prevIdx": {
+  "SPY": {
+   "label": "S&P500",
+   "prevIdx": 7301
+  },
+  "DIA": {
+   "label": "NYダウ",
+   "prevIdx": 49575
+  },
+  "QQQ": {
+   "label": "ナスダック",
+   "prevIdx": 24888
+  }
+ },
+ "footerAsOf": "カードの株価・指数・原油・金は、すべて2026年12月18日（金）の米国市場の終値（実測の確定値）です。ニュースと解説は2026年12月21日（月）昼12時30分（日本時間）までの内容に更新しています。週明けまでの最大の変化は、米上院が20日未明にAI向け先端半導体の輸出規制を強める「輸出管理近代化法（S.6088）」を全会一致で可決し、下院に送ったことです。AI OVERWATCH法・チップ安全保障法・MATCH法を1本にまとめた内容で、先端チップが不正に転売されていないかを確認する仕組みの搭載を、施行から1年以内に義務づけます。1兆ドル規模の国防予算法案が下院で205対216と否決されたため、半導体関連の条文だけを切り離して通した形です。シューマー院内総務は「下院があす可決すれば、ファンCEOとエヌビディアに『米国の安全より利益を優先するのはやめろ』という巨大な止まれの標識を掲げることになる」と述べました。下院は21日にも採決する見通しですが、上院案をそのまま通すのか独自案を出すのかは報道が分かれており、この時点ではまだ法律ではありません。中東では週末も船への攻撃が続きました。英海軍系のUKMTOは20日21時45分（GMT）にばら積み船の右舷後部が被弾して火災が発生したと確認し、別にタンカーの船首への被弾も報告しています。革命防衛隊は「違反した」タンカー2隻が機雷で爆発・炎上したと主張していますが、AFPの検証では機雷の裏付けは得られていません。週明けのアジア市場は上昇し、日経平均は1.3%高の61,236.37、韓国総合は1.0%高、香港ハンセン指数は0.7%高で推移しました。米株価指数先物は小動きで、実測では日本時間21日正午時点でS&P500先物（3月限）が7,375.5（18日終値比+0.05%）、ナスダック100先物（3月限）が28,180.25（+0.22%）、ダウ先物（3月限）が49,961（−0.08%）です。原油はブレント2月限が90.49ドル、WTI2月限が81.17ドル、ドル円は161.80円、金は3,668.40ドル/オンスでした（いずれも実測）。今週の予定は、21日の取引開始前のナスダック100指数の年次入れ替え、23日午後10時30分（日本時間）の11月PCE物価指数、24日の短縮取引と25日の休場です。以下は18日の終値時点の内容です。S&P500は7,301.33（+1.46%・104.73高）、ダウ平均は49,574.63ドル（+1.23%・600.84高）、ナスダック総合は24,888.18（+1.92%・468.00高）で、3指数そろって3日続伸しました。この日の主役はサイバーセキュリティ株で、バンク・オブ・アメリカが関連10銘柄の調査を強気判断で再開し、実測でクラウドストライク+5.82%、ゼットスケーラー+5.78%、フォーティネット+5.76%、パロアルトネットワークス+4.61%と全面高になりました。一方、引け後に過去最高の決算を出していたマイクロンは設備投資の積み増しが嫌気されて−6.22%、ナイキは売上11%減の決算で−6.65%と逆行安でした。マクロでは、ミシガン大学の消費者信頼感指数（確報）が56.4と10か月ぶりの高水準になり、日銀は政策金利を1.5%程度へ引き上げています。オルカンの基準価額は18日夕に公表された3万6,039円（+755円）で、18日の米国株高の反映は21日夕の公表値からになります。",
+ "date": "2026-12-18",
+ "glossary": [
+  {
+   "q": "CPI（消費者物価指数）とは？",
+   "a": "私たちが買うモノ・サービスの値段がどれだけ上がったかを示す「物価の体温計」。物価の上がり方が強いと、中央銀行は金利を上げて経済を冷まそうとするため、株にはマイナスに働きやすい指標です。「コアCPI」は変動の激しい食品・エネルギーを除いた数字で、物価の基調を見るのに使われます。"
+  },
+  {
+   "q": "FRB・FOMC・利上げって？",
+   "a": "FRBは米国の中央銀行、FOMCはその金利を決める会合です。金利が上がるとお金を借りるコストが増え、企業活動や株式投資にブレーキがかかるため、「利上げ観測が強まる＝株安要因」となるのが基本です。"
+  },
+  {
+   "q": "なぜ原油が上がると株が下がるの？",
+   "a": "原油は輸送・製造・電力などあらゆる産業のコストに直結します。原油高→物価高→金利が下がりにくい→株に不利、という連鎖です。ただしエネルギー関連企業にとっては収益増となり、株価の追い風になります。"
+  },
+  {
+   "q": "S&P500・ダウ・ナスダックの違いは？",
+   "a": "S&P500は米国の主要500社の平均で「市場全体」を映す指数。ダウは有名な大企業30社だけの平均。ナスダックはAppleやNVIDIAなどハイテク企業の比率が高い指数で、金利やAI関連ニュースに敏感に動きます。"
+  },
+  {
+   "q": "「織り込み」「様子見」ってどういう意味？",
+   "a": "「織り込み」は、将来の出来事（利上げなど）を予想して、株価に先に反映させておくこと。予想どおりの結果なら株価はあまり動かず、予想と違うと大きく動きます。「様子見」は重要な発表の前に売買を控えること。"
+  },
+  {
+   "q": "PPI（卸売物価指数）とCPIの違いは？",
+   "a": "CPIが「消費者が買う値段」なら、PPIは「企業同士が取引する値段（卸値）」の物価指数です。卸値は数カ月遅れて消費者の値段に反映されることが多いため、PPIは「未来のCPIの先行ヒント」として注目されます。両方落ち着いていれば、インフレ鎮静の説得力が増します。"
+  },
+  {
+   "q": "決算・EPS・ガイダンスって？",
+   "a": "決算は企業の「成績発表」（3カ月ごと）。EPSは1株あたりの利益で、成績の代表的な数字です。ガイダンスは会社自身による「来期の見通し」。株価は過去の成績より未来を見るので、決算の数字が良くてもガイダンスが弱いと売られ、逆に数字が悪くてもガイダンスが強ければ買われることがよくあります。"
+  },
+  {
+   "q": "PER（株価収益率）って何？",
+   "a": "「株価が1株利益の何倍まで買われているか」を示す割高・割安の目安です。例えばPER 30倍なら「30年分の利益に相当する値段」。成長期待が高い企業ほどPERは高くなります（NVIDIAは30倍台、成熟企業は15倍前後が目安）。高PER株は期待で買われている分、期待が崩れたときの下げも大きくなりがちです。"
+  },
+  {
+   "q": "時価総額って何？",
+   "a": "「株価 × 発行株式数」＝会社全体の値段です。米国の巨大テックは数兆ドル規模（NVIDIAは約5兆ドル＝日本の国家予算の数倍）。時価総額が大きい企業ほど指数（S&P500など）への影響も大きいため、大型株の急落は市場全体を揺らします。"
+  },
+  {
+   "q": "ETF（上場投資信託）って何？",
+   "a": "たくさんの株を詰め合わせて1つの商品にした「株の福袋」です。例えばSPYはS&P500全体、QQQはナスダック100に連動します。1本買うだけで数百社に分散投資できるため、初心者の定番。このダッシュボードの指数概算もETFの値動きから計算しています。"
+  },
+  {
+   "q": "長期金利（10年債利回り）と株の関係は？",
+   "a": "米国債の利回り（金利）が上がると、「リスクのある株より安全な債券でいいや」という資金移動が起こり、株には逆風になります。特に将来の利益に期待して買われているハイテク株は金利上昇に弱め。逆に金利低下はハイテク株の追い風です。"
+  },
+  {
+   "q": "円高・円安は米国株投資にどう影響する？",
+   "a": "日本から米国株を買う場合、株価とは別に為替の損益が乗ります。円安（1ドル150円→160円）になると持っている米国株の円建て価値は増え、円高になると減ります。「株は上がったのに円高で利益が消えた」も起こり得るので、ドル円の動き（このページ上部に表示）もセットで見るのがおすすめです。"
+  },
+  {
+   "q": "時間外取引（プレ・アフター）って何？",
+   "a": "通常取引（日本時間 夜22:30〜朝5:00頃）の前後にも取引できる時間帯があります。前が「プレマーケット」（夕方17:00頃〜）、後が「アフターマーケット」（朝5:00〜9:00頃）。決算発表は引け後に出ることが多いため、アフターの急騰急落は翌日の相場の予告編になります。参加者が少なく値が飛びやすい点には注意。"
+  },
+  {
+   "q": "「利益確定売り」「押し目買い」って？",
+   "a": "利益確定売りは、値上がりした株を売って利益を現金にすること。最高値更新の後に小さく下げるのは大抵これで、悪材料とは限りません。押し目買いは、上昇トレンド中の一時的な下げ（押し目）を狙って買うこと。「上がったら売る人、下がったら買う人」が交錯して相場は動きます。"
+  },
+  {
+   "q": "ローソク足チャートの見方（超入門）",
+   "a": "チャートの1本1本が「1日の値動き」を表します。四角い部分（実体）は始値と終値の間で、上に伸びるヒゲはその日の高値、下のヒゲは安値。実体が長い陽線（上昇）は買いの勢いが強かった日、長い上ヒゲは「高値で売りに押された」サインです。まずは「実体が長いか短いか」だけ見るのでも十分役立ちます。"
+  },
+  {
+   "q": "利上げの「織り込み確率」って何？",
+   "a": "金利先物の値動きから逆算した、「市場が次の会合で利上げを何%の確率で見込んでいるか」という数字です（CMEのFedWatchが有名）。例えば9月の利上げ確率が73%→85%と動けば、それだけで金利やドルが先に反応します。実際の決定より「確率の変化」が相場を動かすことが多く、このダッシュボードでも頻繁に登場する指標です。"
+  },
+  {
+   "q": "ドットチャートって？",
+   "a": "FOMC参加者ひとりひとりが「今後の政策金利はこのくらい」と予想した点（ドット）を散らばせた図で、年4回（3・6・9・12月）の会合で公表されます。今回の利上げの有無より「来年はどこまで続くか」が読めるため、株式市場は声明文と同じくらいこの図を注視します。点の集まりが上に動けば「タカ派」、下なら「ハト派」と受け止められます。"
+  },
+  {
+   "q": "円キャリー取引と「巻き戻し」って？",
+   "a": "金利の低い円を借りて、金利の高いドル資産（米国株・米国債など）で運用する取引です。日米の金利差が大きいほど儲かるため、円安と米国株高を同時に支える力になります。逆に日銀が利上げして金利差が縮んだり、急な円高が来ると、一斉に手じまい（巻き戻し）が起きて米国株まで売られることがあります。"
+  },
+  {
+   "q": "PCE（個人消費支出物価指数）とCPIの違いは？",
+   "a": "どちらも物価の指標ですが、FRBが「2%目標」の判断に使うのはPCEです。CPIは家計の買い物かごを固定して測るのに対し、PCEは消費者が実際に買ったもの全体（医療費なども含む）で測るため、対象が広く、変動が少しなだらかになります。市場ではCPI（毎月中旬）が先に出て話題になり、PCE（月末）が答え合わせになる流れです。"
+  },
+  {
+   "q": "セクターローテーション（主役交代）って？",
+   "a": "相場全体の資金が、ある業種から別の業種へ移動することです。例えば「AI半導体が買われる → 利益確定してAIソフトへ → さらにAIサーバー企業へ」といった流れ。指数がほとんど動かない日でも中身では大きく主役が入れ替わっていることがあり、上昇の裾野が広がるなら相場の持続力にとっては健全なサインと見られます。"
+  },
+  {
+   "q": "為替介入って？",
+   "a": "政府・日銀が市場で直接ドルを売って円を買い、円安を止めようとする操作です。2026年夏には過去最大の15.4兆円規模で、米国も協調する異例の介入がありました。ただ効果は一時的になりがちで、根本は日米の金利差です。介入の前に当局が銀行に相場水準を問い合わせる「レートチェック」が観測されると、それだけで円が買われることもあります。"
+  },
+  {
+   "q": "ドル決済システムからの排除（二次制裁）って？",
+   "a": "国際的な取引の多くは米ドルで決済され、送金は最終的に米国の銀行網を通ります。米国が「この相手と取引したらドル決済をさせない」と決めると、その企業は世界中との商売が事実上できなくなります。制裁対象の国ではなく、その国と取引する第三国の企業を狙うので「二次制裁」と呼びます。9月22日にベッセント財務長官が、イラン機に燃料や着陸業務を提供した海外の空港・企業を排除すると警告したのがこの例です。原油や物流のコストに響きます。"
+  },
+  {
+   "q": "先物の「限月（げんげつ）」「期近」って？",
+   "a": "原油などの先物は「いつ受け渡すか」ごとに別の契約に分かれていて、その受け渡しの月を限月と呼びます。いちばん近い限月を「期近（きぢか）」といい、ニュースの「WTI原油の価格」はたいていこの期近の値段です。期近は満期になると次の限月に入れ替わるので、その日だけは違う契約どうしを比べることになり、値段が飛んで見えます。9月22日がまさにそれで、自動計算では−6%に見えましたが、同じ11月限どうしの本当の下げは−2.58%でした。"
+  },
+  {
+   "q": "イールドカーブ（長短金利差）って？",
+   "a": "同じ国債でも、返してもらうまでの期間が2年のものと10年のものでは金利が違います。この期間ごとの金利を並べた線をイールドカーブと呼び、ふつうは期間が長いほど金利が高くなります。銀行は短い期間で安く資金を集めて長い期間で高く貸すのが本業なので、この「差」が広いほど儲かります。9月22日に銀行株が3%前後そろって下げたのは、10年と2年の金利差が0.25%（2月は0.74%）まで縮んでいたためです。"
+  },
+  {
+   "q": "ホルムズ海峡を迂回するパイプラインって？",
+   "a": "湾岸の産油国から出る原油の多くは、ふつうホルムズ海峡を通る船で運ばれます。ただしサウジアラビアには、東部の油田から国土を横切って紅海側のヤンブー港まで原油を送る「東西パイプライン」があり、ここを使えば海峡を通らずに輸出できます。日量で最大400万バレルを運べる能力があり、海峡が使えないときの逃げ道になります。9月23日には、無人機攻撃で止まっていたこのパイプラインが再稼働したと報じられ、原油の下げ材料として意識されました。"
+  },
+  {
+   "q": "PMI（購買担当者景気指数）って？",
+   "a": "企業で仕入れを担当する人に「先月と比べて生産・受注・雇用は増えたか減ったか」と毎月アンケートを取り、指数にしたものです。50が「変わらない」の境目で、上なら拡大、下なら縮小です。政府の統計より早く出るので景気の先回りに使われ、同じ調査の「投入物価」の指数は物価の先行きを映します。9月23日に出た9月の米国の速報値は総合58.4と5年ぶりの高さでしたが、投入物価が66.4と2022年10月以来の高さになり、株は利上げ警戒で下げました。"
+  },
+  {
+   "q": "国債の入札って？ 不調だとなぜ金利が上がるの？",
+   "a": "国は国債を売ってお金を借ります。その売り出しは入札で、買いたい人が「この利回りなら買います」と札を入れ、国は低い利回りの札から順に売ります。買い手が少ないと、より高い利回りを提示しないと売り切れないので落札利回りが上がり、市場全体の金利の目安を押し上げます。9月23日の5年債入札では最高落札利回りが5.033%と直近6回の平均4.186%を大きく上回り、この「買い手が引いた」結果が同じ日の10年金利5.11%への上昇を後押ししました。"
+  },
+  {
+   "q": "関税の「一時休戦」って？",
+   "a": "国どうしが関税のかけ合いをいったん止め、期限を区切って「これ以上は上乗せしない」と約束することです。米国と中国は2025年10月に韓国・釜山で休戦を結び、双方が関税と輸出規制の上乗せを止め、中国が米国産品の購入を増やすことで合意しました。期限が近づくと「切れたら関税が上がるのでは」という不安で、輸入に頼る小売や中国で売る半導体の株が売られやすくなります。9月24日に期限は来年1月10日まで約2か月延長されました。"
+  },
+  {
+   "q": "フォワードガイダンス（先行き指針）って？",
+   "a": "中央銀行が「当面は金利を上げません」といった先々の方針をあらかじめ示して、市場の不安を和らげる手法です。先の道筋が分かると企業や投資家は計画を立てやすく、株価も落ち着きやすくなります。9月24日、ウィリアムズNY連銀総裁はロンドンでの講演で「明示的なフォワードガイダンスの時代は終わった」と述べました。これからは毎回の物価や雇用の数字しだいで判断するという宣言に近く、指標が出るたびに金利と株価が振れやすくなります。"
+  },
+  {
+   "q": "新規失業保険申請件数って？",
+   "a": "先週アメリカで新たに失業保険を申し込んだ人の数で、毎週木曜の日本時間21時30分に発表されます。雇用統計が月1回なのに対して週ごとに出るので、労働市場の温度をいち早く測れます。申請が少ないほど「企業が人を手放していない」ことを意味し、賃金が下がりにくいので物価も下がりにくい、とFRBは受け取ります。だから今の局面では、申請が少ない＝良い数字ほど金利が上がって株の重しになりやすいのです。"
+  }
+ ],
+ "newsAsOf": "2026-12-21 12:30"
+}
