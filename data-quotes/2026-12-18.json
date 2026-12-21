@@ -90,9 +90,9 @@
     },
     "CL=F": {
       "label": "WTI原油",
-      "close": 80.69,
+      "close": 81.25,
       "prevClose": 81.51,
-      "chg": -1.01
+      "chg": -0.32
     },
     "GC=F": {
       "label": "金(ドル/oz)",
