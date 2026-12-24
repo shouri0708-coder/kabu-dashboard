@@ -78,36 +78,36 @@
     },
     "JPY=X": {
       "label": "ドル円",
-      "close": 161.69,
+      "close": 161.61,
       "prevClose": 161.69,
-      "chg": 0
+      "chg": -0.05
     },
     "^TNX": {
       "label": "米10年金利",
       "close": 5.03,
       "prevClose": 5.01,
-      "chg": 0.36
+      "chg": 0.34
     },
     "CL=F": {
       "label": "WTI原油",
-      "close": 81.19,
+      "close": 81.29,
       "prevClose": 84.34,
-      "chg": -3.73
+      "chg": -3.62
     },
     "GC=F": {
       "label": "金(ドル/oz)",
-      "close": 3641.4,
+      "close": 3618.6,
       "prevClose": 3607.3,
-      "chg": 0.95
+      "chg": 0.31
     },
     "GOLD_JPY_G": {
       "label": "金1g(円換算)",
-      "close": 18929,
+      "close": 18802,
       "prevClose": 18753,
-      "chg": 0.94,
+      "chg": 0.26,
       "asOf": "2026-12-23",
-      "goldUsdOz": 3641.4,
-      "usdJpy": 161.69
+      "goldUsdOz": 3618.6,
+      "usdJpy": 161.61
     }
   },
   "fund": {
