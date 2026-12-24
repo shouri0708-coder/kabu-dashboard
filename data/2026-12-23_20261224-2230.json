@@ -1,0 +1,1614 @@
+{
+ "date": "2026-12-23",
+ "dateLabel": "2026年12月23日（水）米国市場の終値 ＋ 2026年12月24日22:30（日本時間）までのニュース",
+ "headerNote": "※カードの株価・指数・原油・金は、すべて2026年12月23日（水）の米国市場の終値（実測の確定値）です。<b>24日は中国商務省も関税休戦の6カ月延長を確認し、アジア株が全面高になりました。</b>日経平均は0.70%高の60,615.39、台湾加権指数は2.06%高です。米国株先物（3月限）も日本時間22時時点で0.26〜0.30%高ですが、24日の米国市場は短縮取引（米東部13時終了）、25日はクリスマスで休場です。一方でドル円は161円95銭と162円が目前に迫り、介入への警戒が強まっています。",
+ "headline": {
+  "kicker": "きょうの結論（2026年12月23日・水の終値 ＋ 2026年12月24日22:30 JSTまでのニュース）",
+  "lead": "中国も休戦延長を確認 — アジア株高、円は162円目前",
+  "sub": "24日、中国商務省も米国との関税休戦を6カ月延ばすと確認しました。これを受けてアジア株は全面高で、日経平均は0.70%高、台湾加権指数は2.06%高です。米国株先物も小幅高で、24日の米国市場は短縮取引に入ります。一方でドル円は161円95銭と162円が目前に迫り、介入への警戒が強まっています。",
+  "summary": "輸出規制法案はまだ署名も拒否もされていません。トランプ大統領は「ブラックウェルだけ規制し、あとは売るべきだ」と述べ、規制を狭めたい意向をにじませています。オルカンの基準価額は36,976円に上がりました。",
+  "evidence": [
+   {
+    "tag": "政策",
+    "title": "中国商務省も休戦延長を確認 — 7月上旬まで",
+    "body": "<b>24日、中国商務省が米国との関税一時休戦の6カ月延長を確認しました。</b>前日に米国側（ベッセント財務長官とグリア通商代表）が発表した内容を、中国政府があらためて認めた形です。期限は2027年1月10日から7月10日へ延びます。両国は経済・貿易の協議の枠組みを通じて意思疎通を続けるとしています。",
+    "so": "年明けに関税が跳ね上がる心配が、両国の確認を経ていったん消えました。",
+    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "src": "NPR（AP・英語）・12/24",
+    "s": "NPR（AP・英語）・12/24"
+   },
+   {
+    "tag": "アジア",
+    "title": "アジア株が全面高 — 日経平均は0.70%高",
+    "body": "<b>日経平均は418.76円高の60,615.39円、台湾加権指数は2.06%高の38,040.02でした。</b>香港ハンセン指数は0.46%高の22,697.41、韓国KOSPIは0.44%高の5,246.43、上海総合は0.14%高の3,583.72です。休戦延長の確認と、前日の米国の半導体株の反発が追い風になりました。",
+    "so": "米中の関税リスク後退は、輸出の比重が大きいアジアの株ほど効きやすい材料です。",
+    "url": "https://www.tradingkey.com/analysis/stocks/more/262360311-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-match-tradingkey",
+    "u": "https://www.tradingkey.com/analysis/stocks/more/262360311-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-match-tradingkey",
+    "src": "TradingKey（英語）・12/24",
+    "s": "TradingKey（英語）・12/24"
+   },
+   {
+    "tag": "為替",
+    "title": "ドル円が162円目前 — 介入警戒が強まる",
+    "body": "<b>日本時間24日22時のドル円は161円95銭で、23日の終値161円61銭から円安が進みました。</b>米国の物価が高止まりし1月の追加利上げ観測が残る一方、日銀の利上げペースは読み切れません。年末で売買が細るなか、日本の通貨当局による介入への警戒が語られています。",
+    "so": "円安は輸出企業には追い風ですが、輸入物価を通じて家計の負担にはなります。",
+    "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132",
+    "u": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132",
+    "src": "FXStreet（英語）・12/24",
+    "s": "FXStreet（英語）・12/24"
+   },
+   {
+    "tag": "半導体",
+    "title": "輸出規制法案はまだ判断待ち",
+    "body": "<b>トランプ大統領は輸出規制法案に、24日時点でも署名も拒否もしていません。</b>ウォール・ストリート・ジャーナルには「ブラックウェルと将来の最上位チップだけ規制し、あとは中国に売るべきだ」と述べたと伝わります。法案は中国向けの最上位品の許可を禁じ、H200などは議会への15日前通知で認める内容です。",
+    "so": "規制の範囲が狭まるなら、半導体株にとっての最悪の想定は和らぎます。",
+    "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+    "u": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+    "src": "TechTimes（英語）・12/24",
+    "s": "TechTimes（英語）・12/24"
+   }
+  ]
+ },
+ "kpis": [
+  {
+   "key": "SPY",
+   "name": "S&P500（市場全体の平均像）",
+   "valAttr": " id=\"v-SPY\"",
+   "valueHtml": "7,378",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-SPY\"",
+   "delta": "▲ +0.82%（12/23終値・60.37高）",
+   "why": "先物（3月限）は24日22時時点で0.26%高。短縮取引です"
+  },
+  {
+   "key": "ORUKAN",
+   "name": "オルカン（全世界株の投資信託）",
+   "valAttr": " id=\"v-ORUKAN\"",
+   "valueHtml": "36,976<span style=\"font-size:13px\">円</span>",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-ORUKAN\"",
+   "delta": "▲ +291円（+0.79%）",
+   "why": "24日公表値。23日の米国株高を映して上がりました"
+  },
+  {
+   "key": "DIA",
+   "name": "NYダウ（代表的な30社）",
+   "valAttr": " id=\"v-DIA\"",
+   "valueHtml": "50,106",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-DIA\"",
+   "delta": "▲ +0.65%（12/23終値・325.23高）",
+   "why": "ダウ先物（3月限）は24日22時時点で0.30%高です"
+  },
+  {
+   "key": "QQQ",
+   "name": "ナスダック100（ハイテク中心）",
+   "valAttr": " id=\"v-QQQ\"",
+   "valueHtml": "25,029",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-QQQ\"",
+   "delta": "▲ +1.14%（12/23終値・282.98高）",
+   "why": "ナスダック100先物（3月限）も0.26%高で落ち着いています"
+  },
+  {
+   "key": "JPY",
+   "name": "ドル円（1ドル＝何円か）",
+   "valAttr": " id=\"v-JPY\"",
+   "valueHtml": "161.61",
+   "deltaClass": "d-down",
+   "deltaAttr": " id=\"d-JPY\"",
+   "delta": "▼ 0.08円の円高（12/23終値）",
+   "why": "24日は161円95銭。162円が目前で介入警戒が出ています"
+  },
+  {
+   "key": "US10Y",
+   "name": "米10年金利（長期金利）",
+   "valAttr": " id=\"v-US10Y\"",
+   "valueHtml": "5.03",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-US10Y\"",
+   "delta": "▲ 5.03%へ上昇（12/23終値）",
+   "why": "24日は5.01%へ小幅低下。高い水準は続いています"
+  },
+  {
+   "key": "WTI",
+   "name": "WTI原油（1バレル＝何ドル）",
+   "valAttr": " id=\"v-WTI\"",
+   "valueHtml": "81.29",
+   "deltaClass": "d-down",
+   "deltaAttr": " id=\"d-WTI\"",
+   "delta": "▼ −3.62%（12/23・2月限）",
+   "why": "24日は80.66ドルへ続落。2月限どうしの実測です"
+  },
+  {
+   "key": "GOLD",
+   "name": "金 1g（円換算）",
+   "valAttr": " id=\"v-GOLD\"",
+   "valueHtml": "18,802<span style=\"font-size:13px\">円</span>",
+   "deltaClass": "d-up",
+   "deltaAttr": " id=\"d-GOLD\"",
+   "delta": "▲ +49円（+0.26%・円換算）",
+   "why": "国際価格×ドル円の換算値。店頭小売価格とは差があります"
+  }
+ ],
+ "reasons": [
+  {
+   "mark": "▲",
+   "dir": "up",
+   "title": "中国も休戦延長を確認 — アジア株は全面高",
+   "body": "<b>24日、中国商務省が関税一時休戦の6カ月延長を確認しました。</b>期限は2027年1月10日から7月10日へ延びます。これを受けてアジア株は広く買われ、日経平均は0.70%高、台湾加権指数は2.06%高、香港ハンセン指数は0.46%高で終えました。米国株先物（3月限）も22時時点で0.26〜0.30%高です。",
+   "tsumari": "つまり：米国側の発表を中国も認め、関税リスクの先送りが確かなものになりました。",
+   "tags": [
+    "NPR：中国商務省が延長を確認（AP・英語・12/24）",
+    "TradingKey：日経0.70%高・KOSPI0.44%高（英語・12/24）",
+    "実測：台湾加権指数は38,040.02（+2.06%）（12/24）"
+   ]
+  },
+  {
+   "mark": "▼",
+   "dir": "down",
+   "title": "ドル円が162円目前 — 介入への警戒",
+   "body": "<b>日本時間24日22時のドル円は161円95銭で、23日終値の161円61銭からさらに円安です。</b>米国のコアPCEが3.4%と高止まりし、1月の追加利上げ観測が残っていることが背景です。市場では日銀の1月利上げも8割台で織り込まれていますが、円安は止まっていません。年末の薄商いのなか、通貨当局の介入が警戒されています。",
+   "tsumari": "つまり：日米の金利差が縮まらない限り、円安の地合いは変わりにくい状況です。",
+   "tags": [
+    "FXStreet：円は162円に接近、介入リスクが高まる（英語・12/24）",
+    "economies.com：日銀1月利上げの織り込みは約85%（英語・12/24）",
+    "実測：ドル円は161.95円（12/24・22時）"
+   ]
+  },
+  {
+   "mark": "◆",
+   "dir": "mix",
+   "title": "輸出規制法案は24日もまだ判断待ち",
+   "body": "<b>全会一致で可決された輸出規制法案に、トランプ大統領は24日時点でも署名も拒否もしていません。</b>WSJには「ブラックウェルと将来の最上位チップだけ規制し、あとは売るべきだ」と述べたと伝わります。法案は中国向け最上位品の許可を禁じ、位置追跡も義務づける内容です。拒否権の期限は10日以内とされています。",
+   "tsumari": "つまり：半導体株の当面のいちばん大きな材料は、大統領の判断そのものです。",
+   "tags": [
+    "TechTimes：ブラックウェルだけ規制すべきと発言（英語・12/24）",
+    "The Korea Times：WSJに「最上位だけ規制」と説明（英語・12/23）",
+    "実測：23日のSOX指数は9,831.26（+1.75%）（12/23）"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "type": "base",
+   "label": "中立シナリオ",
+   "title": "休戦の確認で落ち着き、年末は薄商いが続く場合",
+   "body": "<b>関税の休戦が7月まで続き、企業の利益見通しが保たれるなら、金利が高いままでも株価は持ちこたえてきました。</b>ただ輸出規制法案の行方は未定のままです。24日は短縮取引、25日は休場で参加者が減るため、小さな売買でも値が動いて見えやすい点には注意が要ります。",
+   "flow": "→ だから：当面は「金利は下がらない前提」で、材料ごとに振れる相場が続きそうです。"
+  },
+  {
+   "type": "bull",
+   "label": "強気シナリオ",
+   "title": "規制の範囲が狭まり、休戦が実際に機能する場合",
+   "body": "<b>大統領の言うとおり最上位チップだけに規制がとどまれば、中国向けの販売が広く止まるという前提は崩れます。</b>売られていた設計ソフトや光部品にも買い戻しが入りやすくなります。米中の対立激化が避けられれば、中国が検討しているとされるレアアースの輸出規制も和らぐ可能性があります。",
+   "flow": "→ だから：AI関連の設備投資の前提が維持され、業績見通しの引き下げが避けられます。"
+  },
+  {
+   "type": "bear",
+   "label": "弱気シナリオ",
+   "title": "法案が成立し、円安と高金利が重なる場合",
+   "body": "<b>法案が原案のまま成立すれば、中国向けの先端半導体の販売には許可が必要になります。</b>中国側がレアアースの輸出を絞れば、半導体や自動車、防衛の生産に幅広く影響します。物価が3%台で高止まりし、米10年金利が5%台のままなので、FRBが株安を理由に利下げで助ける余地は小さい状況です。",
+   "flow": "→ だから：半導体の売りが他のセクターに広がると、指数全体が押し下げられます。"
+  }
+ ],
+ "news": [
+  {
+   "cat": "📌 12月24日（木）日本時間22時時点の市場（先物・為替・商品）",
+   "items": [
+    {
+     "t": "実測：S&P500先物（3月限）は7,461（+0.26%）",
+     "title": "実測：S&P500先物（3月限）は7,461（+0.26%）",
+     "u": "https://finance.yahoo.com/quote/ESH27.CME",
+     "url": "https://finance.yahoo.com/quote/ESH27.CME",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日の終値7,441.50からの上げ幅です。限月を明示したESH27で同じ限月どうしを比べています。",
+     "body": "23日の終値7,441.50からの上げ幅です。限月を明示したESH27で同じ限月どうしを比べています。",
+     "pl": "→ 追い風。小幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ダウ先物（3月限）は50,634（+0.30%）",
+     "title": "実測：ダウ先物（3月限）は50,634（+0.30%）",
+     "u": "https://finance.yahoo.com/quote/YMH27.CBT",
+     "url": "https://finance.yahoo.com/quote/YMH27.CBT",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "ナスダック100先物（3月限）も28,215.75で0.26%高です。3指数の先物がそろって小幅高です。",
+     "body": "ナスダック100先物（3月限）も28,215.75で0.26%高です。3指数の先物がそろって小幅高です。",
+     "pl": "→ 追い風。小幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ドル円は161.95円 — 23日終値は161.61円",
+     "title": "実測：ドル円は161.95円 — 23日終値は161.61円",
+     "u": "https://finance.yahoo.com/quote/JPY%3DX",
+     "url": "https://finance.yahoo.com/quote/JPY%3DX",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "0.34円の円安です。162円の節目が目の前に迫っています。",
+     "body": "0.34円の円安です。162円の節目が目の前に迫っています。",
+     "pl": "→ 逆風。円安が進行",
+     "dir": "down"
+    },
+    {
+     "t": "実測：WTI2月限は80.66ドル（−0.78%）",
+     "title": "実測：WTI2月限は80.66ドル（−0.78%）",
+     "u": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "ブレント2月限も90.12ドルで0.58%安です。23日の大幅安のあとも戻りは鈍いままです。",
+     "body": "ブレント2月限も90.12ドルで0.58%安です。23日の大幅安のあとも戻りは鈍いままです。",
+     "pl": "→ 追い風。物価には好材料",
+     "dir": "up"
+    },
+    {
+     "t": "実測：金は3,654.80ドル/oz（+1.00%）",
+     "title": "実測：金は3,654.80ドル/oz（+1.00%）",
+     "u": "https://finance.yahoo.com/quote/GCG27.CMX",
+     "url": "https://finance.yahoo.com/quote/GCG27.CMX",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日終値3,618.60ドルからの上昇です。円安も重なり円換算の1gは上がりやすい地合いです。",
+     "body": "23日終値3,618.60ドルからの上昇です。円安も重なり円換算の1gは上がりやすい地合いです。",
+     "pl": "→ 中立。資産の逃げ先",
+     "dir": "mix"
+    },
+    {
+     "t": "financefeeds：24日は米東部13時で早期終了、25日は休場（英語）",
+     "title": "financefeeds：24日は米東部13時で早期終了、25日は休場（英語）",
+     "u": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "s": "financefeeds（英語）・12/24",
+     "src": "financefeeds（英語）・12/24",
+     "sm": "債券市場は米東部14時まで、株価指数先物は13時15分までです。通常取引の再開は28日（月）です。",
+     "body": "債券市場は米東部14時まで、株価指数先物は13時15分までです。通常取引の再開は28日（月）です。",
+     "pl": "→ 中立。薄商いに注意",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "🇨🇳 中国も関税休戦の6カ月延長を確認（12/24）",
+   "items": [
+    {
+     "t": "NPR：中国商務省が延長を確認、期限は7月10日へ（AP・英語）",
+     "title": "NPR：中国商務省が延長を確認、期限は7月10日へ（AP・英語）",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "s": "NPR（AP・英語）・12/24",
+     "src": "NPR（AP・英語）・12/24",
+     "sm": "前日の米国側の発表を中国政府が認めました。2027年1月10日の期限が半年先に延びます。",
+     "body": "前日の米国側の発表を中国政府が認めました。2027年1月10日の期限が半年先に延びます。",
+     "pl": "→ 追い風。関税リスク後退",
+     "dir": "up"
+    },
+    {
+     "t": "NPR：両国は協議の枠組みで意思疎通を続ける（AP・英語）",
+     "title": "NPR：両国は協議の枠組みで意思疎通を続ける（AP・英語）",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "s": "NPR（AP・英語）・12/24",
+     "src": "NPR（AP・英語）・12/24",
+     "sm": "中国商務省は「建設的な意思疎通を保つ」としています。半導体をめぐる緊張は残ったままです。",
+     "body": "中国商務省は「建設的な意思疎通を保つ」としています。半導体をめぐる緊張は残ったままです。",
+     "pl": "→ 中立。対話は継続",
+     "dir": "mix"
+    },
+    {
+     "t": "CNBC：米国側は23日に休戦延長を発表（英語）",
+     "title": "CNBC：米国側は23日に休戦延長を発表（英語）",
+     "u": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+     "s": "CNBC（英語）・12/23",
+     "src": "CNBC（英語）・12/23",
+     "sm": "ベッセント財務長官とグリア通商代表の共同声明でした。市場には引け間際のサプライズでした。",
+     "body": "ベッセント財務長官とグリア通商代表の共同声明でした。市場には引け間際のサプライズでした。",
+     "pl": "→ 追い風。前日の上昇要因",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "cat": "🌏 アジア株が全面高（12/24）",
+   "items": [
+    {
+     "t": "実測：日経平均は60,615.39（+0.70%・418.76円高）",
+     "title": "実測：日経平均は60,615.39（+0.70%・418.76円高）",
+     "u": "https://finance.yahoo.com/quote/%5EN225",
+     "url": "https://finance.yahoo.com/quote/%5EN225",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "一時61,036.02まで上げましたが、年末で買いの勢いは引けにかけて細りました。",
+     "body": "一時61,036.02まで上げましたが、年末で買いの勢いは引けにかけて細りました。",
+     "pl": "→ 追い風。全面高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：台湾加権指数は38,040.02（+2.06%）",
+     "title": "実測：台湾加権指数は38,040.02（+2.06%）",
+     "u": "https://finance.yahoo.com/quote/%5ETWII",
+     "url": "https://finance.yahoo.com/quote/%5ETWII",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "半導体の比重が大きい台湾市場が、アジアで最も大きく上げました。",
+     "body": "半導体の比重が大きい台湾市場が、アジアで最も大きく上げました。",
+     "pl": "→ 追い風。半導体に安心感",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ハンセン0.46%高、KOSPI0.44%高、上海0.14%高",
+     "title": "実測：ハンセン0.46%高、KOSPI0.44%高、上海0.14%高",
+     "u": "https://finance.yahoo.com/quote/%5EHSI",
+     "url": "https://finance.yahoo.com/quote/%5EHSI",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "ハンセンは22,697.41、KOSPIは5,246.43、上海総合は3,583.72です。香港は短縮取引でした。",
+     "body": "ハンセンは22,697.41、KOSPIは5,246.43、上海総合は3,583.72です。香港は短縮取引でした。",
+     "pl": "→ 追い風。広く上昇",
+     "dir": "up"
+    },
+    {
+     "t": "TradingKey：ソフトバンクGが約2%高、サムスンは1.6%高（英語）",
+     "title": "TradingKey：ソフトバンクGが約2%高、サムスンは1.6%高（英語）",
+     "u": "https://www.tradingkey.com/analysis/stocks/more/262360311-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-match-tradingkey",
+     "url": "https://www.tradingkey.com/analysis/stocks/more/262360311-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-match-tradingkey",
+     "s": "TradingKey（英語）・12/24",
+     "src": "TradingKey（英語）・12/24",
+     "sm": "一方でキオクシアは3%近く下げました。半導体のなかでも明暗が分かれています。",
+     "body": "一方でキオクシアは3%近く下げました。半導体のなかでも明暗が分かれています。",
+     "pl": "→ 中立。銘柄で明暗",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "💴 ドル円が162円に接近、介入警戒（12/24）",
+   "items": [
+    {
+     "t": "FXStreet：円は162円に接近、薄商いで介入リスクが高まる（英語）",
+     "title": "FXStreet：円は162円に接近、薄商いで介入リスクが高まる（英語）",
+     "u": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132",
+     "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132",
+     "s": "FXStreet（英語）・12/24",
+     "src": "FXStreet（英語）・12/24",
+     "sm": "日本の当局は沈黙していますが、売買が細る時期を選んで動く傾向があると指摘しています。",
+     "body": "日本の当局は沈黙していますが、売買が細る時期を選んで動く傾向があると指摘しています。",
+     "pl": "→ 逆風。円安が進行",
+     "dir": "down"
+    },
+    {
+     "t": "economies.com：日銀1月利上げの織り込みは約85%（英語）",
+     "title": "economies.com：日銀1月利上げの織り込みは約85%（英語）",
+     "u": "https://www.economies.com/forex/usd-jpy-news/yen-slips-against-dollar-despite-expectations-of-further-bank-of-japan-rate-hikes-51340",
+     "url": "https://www.economies.com/forex/usd-jpy-news/yen-slips-against-dollar-despite-expectations-of-further-bank-of-japan-rate-hikes-51340",
+     "s": "economies.com（英語）・12/24",
+     "src": "economies.com（英語）・12/24",
+     "sm": "日銀が利上げしても円安が止まらないのは、米国の金利がなお高いためと説明しています。",
+     "body": "日銀が利上げしても円安が止まらないのは、米国の金利がなお高いためと説明しています。",
+     "pl": "→ 中立。金利差が主因",
+     "dir": "mix"
+    },
+    {
+     "t": "CNBC：米10年金利は5.011%へ小幅低下（英語）",
+     "title": "CNBC：米10年金利は5.011%へ小幅低下（英語）",
+     "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+     "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+     "s": "CNBC（英語）・12/24",
+     "src": "CNBC（英語）・12/24",
+     "sm": "30年債も5.412%と1bp低下しました。コアPCEの上振れを消化した動きです。",
+     "body": "30年債も5.412%と1bp低下しました。コアPCEの上振れを消化した動きです。",
+     "pl": "→ 追い風。金利はやや低下",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "cat": "🏭 輸出規制法案と半導体（12/23〜24）",
+   "items": [
+    {
+     "t": "TechTimes：トランプ氏「ブラックウェルだけ規制すべき」（英語）",
+     "title": "TechTimes：トランプ氏「ブラックウェルだけ規制すべき」（英語）",
+     "u": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "s": "TechTimes（英語）・12/24",
+     "src": "TechTimes（英語）・12/24",
+     "sm": "法案は中国向け最上位品の許可を禁じ、H200などは議会への15日前通知で認める内容です。",
+     "body": "法案は中国向け最上位品の許可を禁じ、H200などは議会への15日前通知で認める内容です。",
+     "pl": "→ 追い風。規制が狭まる可能性",
+     "dir": "up"
+    },
+    {
+     "t": "The Korea Times：WSJに「最上位以外は売るべきだ」（英語）",
+     "title": "The Korea Times：WSJに「最上位以外は売るべきだ」（英語）",
+     "u": "https://www.koreatimes.co.kr/world/20261223/trump-says-us-should-only-curb-sales-of-top-ai-chips-to-china",
+     "url": "https://www.koreatimes.co.kr/world/20261223/trump-says-us-should-only-curb-sales-of-top-ai-chips-to-china",
+     "s": "The Korea Times（英語）・12/23",
+     "src": "The Korea Times（英語）・12/23",
+     "sm": "規制は厳しくしつつ中国には敬意を持って接するべきだとも述べたと伝わります。",
+     "body": "規制は厳しくしつつ中国には敬意を持って接するべきだとも述べたと伝わります。",
+     "pl": "→ 中立。方針は未確定",
+     "dir": "mix"
+    },
+    {
+     "t": "Investing.com：拒否権示唆で23日にエヌビディアが反発（英語）",
+     "title": "Investing.com：拒否権示唆で23日にエヌビディアが反発（英語）",
+     "u": "https://investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825",
+     "url": "https://investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825",
+     "s": "Investing.com（英語）・12/23",
+     "src": "Investing.com（英語）・12/23",
+     "sm": "23日は4.36%高の140.81ドルでした。法案への署名を渋っていることが買い戻しを誘いました。",
+     "body": "23日は4.36%高の140.81ドルでした。法案への署名を渋っていることが買い戻しを誘いました。",
+     "pl": "→ 追い風。買い戻し",
+     "dir": "up"
+    },
+    {
+     "t": "実測：23日のSOX指数は9,831.26（+1.75%）",
+     "title": "実測：23日のSOX指数は9,831.26（+1.75%）",
+     "u": "https://finance.yahoo.com/quote/%5ESOX",
+     "url": "https://finance.yahoo.com/quote/%5ESOX",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "前日の4.57%安から反発しました。設計ソフトのケイデンス・シノプシスはほとんど戻っていません。",
+     "body": "前日の4.57%安から反発しました。設計ソフトのケイデンス・シノプシスはほとんど戻っていません。",
+     "pl": "→ 中立。戻りは不均一",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "🤝 大型買収：XPLRインフラをAresが買収（12/24）",
+   "items": [
+    {
+     "t": "PR Newswire：Aresが1口11ドルで買収、前日終値の約2倍（英語）",
+     "title": "PR Newswire：Aresが1口11ドルで買収、前日終値の約2倍（英語）",
+     "u": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+     "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+     "s": "PR Newswire（英語）・12/24",
+     "src": "PR Newswire（英語）・12/24",
+     "sm": "再生可能エネルギーのXPLRインフラを現金で非公開化します。23日終値5.51ドルに約100%のプレミアムです。",
+     "body": "再生可能エネルギーのXPLRインフラを現金で非公開化します。23日終値5.51ドルに約100%のプレミアムです。",
+     "pl": "→ 追い風。M&Aの再開",
+     "dir": "up"
+    },
+    {
+     "t": "PR Newswire：Aresが約15億ドルを出資、NextEraが3割残す（英語）",
+     "title": "PR Newswire：Aresが約15億ドルを出資、NextEraが3割残す（英語）",
+     "u": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+     "url": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+     "s": "PR Newswire（英語）・12/24",
+     "src": "PR Newswire（英語）・12/24",
+     "sm": "完了は2027年4〜6月期の見込みで、少数株主と当局の承認が条件です。分配金は完了まで見送ります。",
+     "body": "完了は2027年4〜6月期の見込みで、少数株主と当局の承認が条件です。分配金は完了まで見送ります。",
+     "pl": "→ 中立。完了は来年",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "cat": "📅 これからの予定",
+   "items": [
+    {
+     "t": "12/24（木）：米国市場は短縮取引（米東部13時終了）",
+     "title": "12/24（木）：米国市場は短縮取引（米東部13時終了）",
+     "u": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "s": "予定・12/24",
+     "src": "予定・12/24",
+     "sm": "日本時間では25日3時に終了します。債券は4時まで、株価指数先物は3時15分までです。",
+     "body": "日本時間では25日3時に終了します。債券は4時まで、株価指数先物は3時15分までです。",
+     "pl": "→ 中立。薄商い",
+     "dir": "mix"
+    },
+    {
+     "t": "12/25（金）：クリスマスで米国市場は休場",
+     "title": "12/25（金）：クリスマスで米国市場は休場",
+     "u": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "s": "予定・12/24",
+     "src": "予定・12/24",
+     "sm": "通常取引の再開は28日（月）です。サンタクロース・ラリーの期間は23日終値を起点に数えます。",
+     "body": "通常取引の再開は28日（月）です。サンタクロース・ラリーの期間は23日終値を起点に数えます。",
+     "pl": "→ 中立。休場",
+     "dir": "mix"
+    },
+    {
+     "t": "輸出規制法案：トランプ大統領の判断",
+     "title": "輸出規制法案：トランプ大統領の判断",
+     "u": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "s": "TechTimes（英語）・12/24",
+     "src": "TechTimes（英語）・12/24",
+     "sm": "署名・拒否のどちらでも半導体株の前提が変わります。拒否権の期限は10日以内とされています。",
+     "body": "署名・拒否のどちらでも半導体株の前提が変わります。拒否権の期限は10日以内とされています。",
+     "pl": "→ 注目。最大の材料",
+     "dir": "mix"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "when": "12/23（水）（米国市場の終値）",
+   "what": "S&P500が0.82%高の7,378.44 — 約3週間ぶりの高値",
+   "note": "ダウは325.23ドル高の50,106.46ドルで5万ドル台を回復。ナスダック総合は1.14%高の25,028.96です（実測・CNBC）"
+  },
+  {
+   "when": "12/24（木）（日本時間の午前）",
+   "what": "中国商務省が関税休戦の6カ月延長を確認",
+   "note": "期限は2027年1月10日から7月10日へ。前日の米国側の発表を中国政府も認めました（NPR・AP）"
+  },
+  {
+   "when": "12/24（木）（アジア市場の終値）",
+   "what": "アジア株が全面高 — 台湾は2.06%高",
+   "note": "日経平均は0.70%高の60,615.39、ハンセンは0.46%高、KOSPIは0.44%高で終えました（実測・TradingKey）"
+  },
+  {
+   "when": "12/24（木）22時（日本時間）",
+   "what": "ドル円が161円95銭 — 162円が目前に",
+   "note": "23日終値の161円61銭から円安。薄商いのなか通貨当局の介入が警戒されています（実測・FXStreet）"
+  },
+  {
+   "when": "12/24（木）（米国の朝）",
+   "what": "AresがXPLRインフラを1口11ドルで買収と発表",
+   "note": "23日終値5.51ドルの約2倍。再生可能エネルギー会社の非公開化で、完了は2027年4〜6月期の見込みです（PR Newswire）"
+  },
+  {
+   "when": "12/24（木）（判断待ち）",
+   "what": "輸出規制法案は署名も拒否もされず",
+   "note": "トランプ氏は「ブラックウェルだけ規制し、あとは売るべきだ」とWSJに述べたと伝わります（TechTimes）"
+  },
+  {
+   "when": "12/24（木）〜12/25（金）",
+   "what": "短縮取引とクリスマス休場",
+   "note": "24日は米東部13時で終了、25日は休場。参加者が減るため小さな注文でも値が動いて見えやすい時期です"
+  }
+ ],
+ "watch": [
+  {
+   "nm": "エヌビディア",
+   "en": "NVIDIA / NVDA",
+   "px": "$140.81",
+   "chg": 4.36,
+   "t": "prev",
+   "note": "23日は4.4%高。法案はまだ署名も拒否もされていません",
+   "news": [
+    {
+     "t": "実測：12/23終値は140.81ドル（+4.36%）",
+     "title": "実測：12/23終値は140.81ドル（+4.36%）",
+     "u": "https://finance.yahoo.com/quote/NVDA",
+     "url": "https://finance.yahoo.com/quote/NVDA",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "前日の4.60%安から反発しました。法案への拒否権示唆が買い戻しを誘っています。",
+     "body": "前日の4.60%安から反発しました。法案への拒否権示唆が買い戻しを誘っています。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "TechTimes：トランプ氏「ブラックウェルだけ規制すべき」（英語）",
+     "title": "TechTimes：トランプ氏「ブラックウェルだけ規制すべき」（英語）",
+     "u": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "s": "TechTimes（英語）・12/24",
+     "src": "TechTimes（英語）・12/24",
+     "sm": "法案は中国向け最上位品の許可を禁じ、H200などは議会への15日前通知で認める内容です。",
+     "body": "法案は中国向け最上位品の許可を禁じ、H200などは議会への15日前通知で認める内容です。",
+     "pl": "→ 追い風。規制が狭まる可能性",
+     "dir": "up"
+    },
+    {
+     "t": "The Korea Times：WSJに「最上位以外は中国に売るべきだ」（英語）",
+     "title": "The Korea Times：WSJに「最上位以外は中国に売るべきだ」（英語）",
+     "u": "https://www.koreatimes.co.kr/world/20261223/trump-says-us-should-only-curb-sales-of-top-ai-chips-to-china",
+     "url": "https://www.koreatimes.co.kr/world/20261223/trump-says-us-should-only-curb-sales-of-top-ai-chips-to-china",
+     "s": "The Korea Times（英語）・12/23",
+     "src": "The Korea Times（英語）・12/23",
+     "sm": "規制は厳しくしつつ中国には敬意を持って接するべきだとも述べたと伝わります。",
+     "body": "規制は厳しくしつつ中国には敬意を持って接するべきだとも述べたと伝わります。",
+     "pl": "→ 中立。方針は未確定",
+     "dir": "mix"
+    },
+    {
+     "t": "stockanalysis：S&Pが格付けをAA−へ1段階引き下げ（英語）",
+     "title": "stockanalysis：S&Pが格付けをAA−へ1段階引き下げ（英語）",
+     "u": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+     "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/",
+     "s": "stockanalysis（英語）・12/22",
+     "src": "stockanalysis（英語）・12/22",
+     "sm": "22日の発表です。内部統制の不備と調査継続が理由で、事業の強さは変わらないとしています。",
+     "body": "22日の発表です。内部統制の不備と調査継続が理由で、事業の強さは変わらないとしています。",
+     "pl": "→ 逆風。統治への懸念",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "nm": "ブロードコム",
+   "en": "Broadcom / AVGO",
+   "px": "$399.65",
+   "chg": 2.75,
+   "t": "prev",
+   "note": "23日は2.8%高。半導体の買い戻しに乗りました",
+   "news": [
+    {
+     "t": "実測：399.65ドル（+2.75%）",
+     "title": "実測：399.65ドル（+2.75%）",
+     "u": "https://finance.yahoo.com/quote/AVGO",
+     "url": "https://finance.yahoo.com/quote/AVGO",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値388.94ドルからの反発。400ドル台に迫る水準まで戻しました。",
+     "body": "22日終値388.94ドルからの反発。400ドル台に迫る水準まで戻しました。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "実測：SOX指数は9,831.26（+1.75%）",
+     "title": "実測：SOX指数は9,831.26（+1.75%）",
+     "u": "https://finance.yahoo.com/quote/%5ESOX",
+     "url": "https://finance.yahoo.com/quote/%5ESOX",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "前日の4.57%安から反発。指数より個別の戻りが大きい銘柄が目立ちました。",
+     "body": "前日の4.57%安から反発。指数より個別の戻りが大きい銘柄が目立ちました。",
+     "pl": "→ 追い風。セクター反発",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "TSMC",
+   "en": "TSMC / TSM",
+   "px": "$349.85",
+   "chg": 0.8,
+   "t": "prev",
+   "note": "米国上場株は23日0.8%高。24日の台湾市場は2.1%高",
+   "news": [
+    {
+     "t": "実測：12/23終値は349.85ドル（+0.80%）",
+     "title": "実測：12/23終値は349.85ドル（+0.80%）",
+     "u": "https://finance.yahoo.com/quote/TSM",
+     "url": "https://finance.yahoo.com/quote/TSM",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "米国上場株の値です。戻りは限定的でした。",
+     "body": "米国上場株の値です。戻りは限定的でした。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：24日の台湾加権指数は38,040.02（+2.06%）",
+     "title": "実測：24日の台湾加権指数は38,040.02（+2.06%）",
+     "u": "https://finance.yahoo.com/quote/%5ETWII",
+     "url": "https://finance.yahoo.com/quote/%5ETWII",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "半導体の比重が大きい台湾市場が、アジアで最も大きく上げました。",
+     "body": "半導体の比重が大きい台湾市場が、アジアで最も大きく上げました。",
+     "pl": "→ 追い風。地元市場は上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "AMD",
+   "en": "AMD / AMD",
+   "px": "$487.62",
+   "chg": 2.52,
+   "t": "prev",
+   "note": "23日は2.5%高。前日の5.8%安を一部取り戻しました",
+   "news": [
+    {
+     "t": "実測：487.62ドル（+2.52%）",
+     "title": "実測：487.62ドル（+2.52%）",
+     "u": "https://finance.yahoo.com/quote/AMD",
+     "url": "https://finance.yahoo.com/quote/AMD",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値475.64ドルからの反発。前日の下げ幅の半分弱を戻した計算です。",
+     "body": "22日終値475.64ドルからの反発。前日の下げ幅の半分弱を戻した計算です。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：法案は中国比率の高い企業ほど重い（英語）",
+     "title": "Investing.com：法案は中国比率の高い企業ほど重い（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785",
+     "url": "https://www.investing.com/news/stock-market-news/whats-in-the-chip-export-bill-who-stands-to-lose-and-will-trump-sign-it-5100785",
+     "s": "Investing.com（英語）・12/22",
+     "src": "Investing.com（英語）・12/22",
+     "sm": "中国向け売上の比率が高い企業ほど影響が大きいと整理されています。",
+     "body": "中国向け売上の比率が高い企業ほど影響が大きいと整理されています。",
+     "pl": "→ 逆風。規制リスク",
+     "dir": "down"
+    }
+   ]
+  },
+  {
+   "nm": "インテル",
+   "en": "Intel / INTC",
+   "px": "$58.00",
+   "chg": 1.99,
+   "t": "prev",
+   "note": "23日は2.0%高。58ドルちょうどで終えました",
+   "news": [
+    {
+     "t": "実測：58.00ドル（+1.99%）",
+     "title": "実測：58.00ドル（+1.99%）",
+     "u": "https://finance.yahoo.com/quote/INTC",
+     "url": "https://finance.yahoo.com/quote/INTC",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値56.87ドルからの反発。半導体の買い戻しに連れた動きです。",
+     "body": "22日終値56.87ドルからの反発。半導体の買い戻しに連れた動きです。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "マイクロソフト",
+   "en": "Microsoft / MSFT",
+   "px": "$460.21",
+   "chg": 0.28,
+   "t": "prev",
+   "note": "ほぼ変わらず。460ドル台で小動きでした",
+   "news": [
+    {
+     "t": "実測：460.21ドル（+0.28%）",
+     "title": "実測：460.21ドル（+0.28%）",
+     "u": "https://finance.yahoo.com/quote/MSFT",
+     "url": "https://finance.yahoo.com/quote/MSFT",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値458.91ドルからの小幅高。指数ほどは上がりませんでした。",
+     "body": "22日終値458.91ドルからの小幅高。指数ほどは上がりませんでした。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "アップル",
+   "en": "Apple / AAPL",
+   "px": "$342.43",
+   "chg": 0.26,
+   "t": "prev",
+   "note": "小幅高。2026年はマグニフィセント7で最も強い年に",
+   "news": [
+    {
+     "t": "実測：12/23終値は342.43ドル（+0.26%）",
+     "title": "実測：12/23終値は342.43ドル（+0.26%）",
+     "u": "https://finance.yahoo.com/quote/AAPL",
+     "url": "https://finance.yahoo.com/quote/AAPL",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "半導体株とは別の、落ち着いた値動きが続いています。",
+     "body": "半導体株とは別の、落ち着いた値動きが続いています。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    },
+    {
+     "t": "moneymorning：年初来で約26%高、マグ7で首位（英語）",
+     "title": "moneymorning：年初来で約26%高、マグ7で首位（英語）",
+     "u": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "url": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "s": "moneymorning（英語）・12/24",
+     "src": "moneymorning（英語）・12/24",
+     "sm": "2位のアマゾンに7ポイントほど差をつけているとしています。",
+     "body": "2位のアマゾンに7ポイントほど差をつけているとしています。",
+     "pl": "→ 追い風。年間で優位",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "アルファベット",
+   "en": "Alphabet / GOOGL",
+   "px": "$289.42",
+   "chg": -0.17,
+   "t": "prev",
+   "note": "小幅安。ウォッチリストで数少ない下落です",
+   "news": [
+    {
+     "t": "実測：289.42ドル（−0.17%）",
+     "title": "実測：289.42ドル（−0.17%）",
+     "u": "https://finance.yahoo.com/quote/GOOGL",
+     "url": "https://finance.yahoo.com/quote/GOOGL",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値289.92ドルからの小幅安。Gemini関連の買いは一服しています。",
+     "body": "22日終値289.92ドルからの小幅安。Gemini関連の買いは一服しています。",
+     "pl": "→ 中立。小幅安",
+     "dir": "mix"
+    }
+   ]
+  },
+  {
+   "nm": "アマゾン",
+   "en": "Amazon / AMZN",
+   "px": "$273.24",
+   "chg": 0.15,
+   "t": "prev",
+   "note": "ほぼ変わらず。10〜12月期は9.7%高と堅調です",
+   "news": [
+    {
+     "t": "実測：12/23終値は273.24ドル（+0.15%）",
+     "title": "実測：12/23終値は273.24ドル（+0.15%）",
+     "u": "https://finance.yahoo.com/quote/AMZN",
+     "url": "https://finance.yahoo.com/quote/AMZN",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "273ドル台で小動きでした。",
+     "body": "273ドル台で小動きでした。",
+     "pl": "→ 中立。小動き",
+     "dir": "mix"
+    },
+    {
+     "t": "moneymorning：10〜12月期は9.7%高（英語）",
+     "title": "moneymorning：10〜12月期は9.7%高（英語）",
+     "u": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "url": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "s": "moneymorning（英語）・12/24",
+     "src": "moneymorning（英語）・12/24",
+     "sm": "マグニフィセント7のなかでも上位の上昇率です。",
+     "body": "マグニフィセント7のなかでも上位の上昇率です。",
+     "pl": "→ 追い風。四半期で堅調",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "メタ",
+   "en": "Meta / META",
+   "px": "$730.22",
+   "chg": -0.25,
+   "t": "prev",
+   "note": "小幅安。直近1カ月は約30%高と戻りが目立ちます",
+   "news": [
+    {
+     "t": "実測：12/23終値は730.22ドル（−0.25%）",
+     "title": "実測：12/23終値は730.22ドル（−0.25%）",
+     "u": "https://finance.yahoo.com/quote/META",
+     "url": "https://finance.yahoo.com/quote/META",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "前日の1.3%高から一服しました。",
+     "body": "前日の1.3%高から一服しました。",
+     "pl": "→ 中立。小幅安",
+     "dir": "mix"
+    },
+    {
+     "t": "moneymorning：直近1カ月は約30%高（英語）",
+     "title": "moneymorning：直近1カ月は約30%高（英語）",
+     "u": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "url": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "s": "moneymorning（英語）・12/24",
+     "src": "moneymorning（英語）・12/24",
+     "sm": "10〜12月期の下げから戻した、マグ7で最も強い銘柄のひとつとしています。",
+     "body": "10〜12月期の下げから戻した、マグ7で最も強い銘柄のひとつとしています。",
+     "pl": "→ 追い風。戻りが鮮明",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "テスラ",
+   "en": "Tesla / TSLA",
+   "px": "$394.02",
+   "chg": 0.47,
+   "t": "prev",
+   "note": "小幅高。10〜12月期はマグ7で最も強い11.1%高",
+   "news": [
+    {
+     "t": "実測：12/23終値は394.02ドル（+0.47%）",
+     "title": "実測：12/23終値は394.02ドル（+0.47%）",
+     "u": "https://finance.yahoo.com/quote/TSLA",
+     "url": "https://finance.yahoo.com/quote/TSLA",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "394ドル台まで戻しました。",
+     "body": "394ドル台まで戻しました。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "moneymorning：10〜12月期は11.1%高、サイバーキャブを初納車（英語）",
+     "title": "moneymorning：10〜12月期は11.1%高、サイバーキャブを初納車（英語）",
+     "u": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "url": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026",
+     "s": "moneymorning（英語）・12/24",
+     "src": "moneymorning（英語）・12/24",
+     "sm": "個人の顧客に自動運転タクシー「サイバーキャブ」を初めて引き渡したと伝えています。",
+     "body": "個人の顧客に自動運転タクシー「サイバーキャブ」を初めて引き渡したと伝えています。",
+     "pl": "→ 追い風。四半期で首位",
+     "dir": "up"
+    }
+   ]
+  }
+ ],
+ "movers": [
+  {
+   "nm": "アンソロピック",
+   "en": "Anthropic / ANT",
+   "pct": 10.92,
+   "why": "強気の投資判断が相次ぐ",
+   "desc": "AI「Claude」を開発する会社です。2026年11月に上場したばかりの大型銘柄です。",
+   "news": [
+    {
+     "t": "実測：152.90ドル（+10.92%）",
+     "title": "実測：152.90ドル（+10.92%）",
+     "u": "https://finance.yahoo.com/quote/ANT",
+     "url": "https://finance.yahoo.com/quote/ANT",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値137.85ドルからの急反発。上場後で最悪だった2日続落を取り戻しました。",
+     "body": "22日終値137.85ドルからの急反発。上場後で最悪だった2日続落を取り戻しました。",
+     "pl": "→ 追い風。急反発",
+     "dir": "up"
+    },
+    {
+     "t": "stockanalysis：時価総額2兆ドルを回復（英語）",
+     "title": "stockanalysis：時価総額2兆ドルを回復（英語）",
+     "u": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/",
+     "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/",
+     "s": "stockanalysis（英語）・12/23",
+     "src": "stockanalysis（英語）・12/23",
+     "sm": "11月のIPO以降で最も大きかった2日間の下げから、水準を戻した形です。",
+     "body": "11月のIPO以降で最も大きかった2日間の下げから、水準を戻した形です。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：ジェフリーズとシティが強気判断を維持（英語）",
+     "title": "Investing.com：ジェフリーズとシティが強気判断を維持（英語）",
+     "u": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5102590",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5102590",
+     "s": "Investing.com（英語）・12/23",
+     "src": "Investing.com（英語）・12/23",
+     "sm": "新モデルの投入を評価。一方でマイケル・バーリ氏は割高だと警告しています。",
+     "body": "新モデルの投入を評価。一方でマイケル・バーリ氏は割高だと警告しています。",
+     "pl": "→ 追い風。評価の支え",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "スーパー・マイクロ",
+   "en": "Super Micro / SMCI",
+   "pct": 5.47,
+   "why": "AIサーバー株に買い戻し",
+   "desc": "AI向けサーバーを組み立てるメーカーです。エヌビディアの半導体を多く使います。",
+   "news": [
+    {
+     "t": "実測：27.40ドル（+5.47%）",
+     "title": "実測：27.40ドル（+5.47%）",
+     "u": "https://finance.yahoo.com/quote/SMCI",
+     "url": "https://finance.yahoo.com/quote/SMCI",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値25.98ドルからの反発。半導体の買い戻しに合わせた動きです。",
+     "body": "22日終値25.98ドルからの反発。半導体の買い戻しに合わせた動きです。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "実測：デルは360.70ドル（+3.44%）",
+     "title": "実測：デルは360.70ドル（+3.44%）",
+     "u": "https://finance.yahoo.com/quote/DELL",
+     "url": "https://finance.yahoo.com/quote/DELL",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "同じAIサーバー関連のデルも上昇。前日の下げから戻しています。",
+     "body": "同じAIサーバー関連のデルも上昇。前日の下げから戻しています。",
+     "pl": "→ 追い風。同業も上昇",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "コヒーレント",
+   "en": "Coherent / COHR",
+   "pct": 5.31,
+   "why": "AI向け光部品が急落から反発",
+   "desc": "データセンターでAI半導体どうしをつなぐ光通信部品を作る会社です。",
+   "news": [
+    {
+     "t": "実測：261.82ドル（+5.31%）",
+     "title": "実測：261.82ドル（+5.31%）",
+     "u": "https://finance.yahoo.com/quote/COHR",
+     "url": "https://finance.yahoo.com/quote/COHR",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値248.63ドルからの反発。前日は12.62%安と大きく売られていました。",
+     "body": "22日終値248.63ドルからの反発。前日は12.62%安と大きく売られていました。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ルメンタムは643.99ドル（+1.76%）",
+     "title": "実測：ルメンタムは643.99ドル（+1.76%）",
+     "u": "https://finance.yahoo.com/quote/LITE",
+     "url": "https://finance.yahoo.com/quote/LITE",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "同じ光部品のルメンタムも上昇。前日の8.12%安から一部を戻しました。",
+     "body": "同じ光部品のルメンタムも上昇。前日の8.12%安から一部を戻しました。",
+     "pl": "→ 追い風。同業も反発",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "エヌビディア",
+   "en": "NVIDIA / NVDA",
+   "pct": 4.36,
+   "why": "法案への拒否権示唆で買い戻し",
+   "desc": "AI向け半導体で世界最大の会社です。データセンター向けGPUを手がけます。",
+   "news": [
+    {
+     "t": "実測：140.81ドル（+4.36%）",
+     "title": "実測：140.81ドル（+4.36%）",
+     "u": "https://finance.yahoo.com/quote/NVDA",
+     "url": "https://finance.yahoo.com/quote/NVDA",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値134.93ドルからの反発。前日の下げの大半を取り戻しました。",
+     "body": "22日終値134.93ドルからの反発。前日の下げの大半を取り戻しました。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "Investing.com：売られすぎからの買い戻しとの見方（英語）",
+     "title": "Investing.com：売られすぎからの買い戻しとの見方（英語）",
+     "u": "https://investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825",
+     "url": "https://investing.com/news/stock-market-news/why-is-nvidia-stock-rallying-today-93CH-5102825",
+     "s": "Investing.com（英語）・12/23",
+     "src": "Investing.com（英語）・12/23",
+     "sm": "トランプ大統領が法案に難色を示したことで、中国向け販売の懸念が薄れました。",
+     "body": "トランプ大統領が法案に難色を示したことで、中国向け販売の懸念が薄れました。",
+     "pl": "→ 追い風。規制が不透明に",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "デル・テクノロジーズ",
+   "en": "Dell / DELL",
+   "pct": 3.44,
+   "why": "AIサーバー関連として連れ高",
+   "desc": "パソコンとサーバーの大手です。AI向けサーバーの受注が伸びています。",
+   "news": [
+    {
+     "t": "実測：360.70ドル（+3.44%）",
+     "title": "実測：360.70ドル（+3.44%）",
+     "u": "https://finance.yahoo.com/quote/DELL",
+     "url": "https://finance.yahoo.com/quote/DELL",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値348.72ドルからの反発。AIサーバー関連の買い戻しに乗りました。",
+     "body": "22日終値348.72ドルからの反発。AIサーバー関連の買い戻しに乗りました。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    }
+   ]
+  },
+  {
+   "nm": "コスター・グループ",
+   "en": "CoStar / CSGP",
+   "pct": -2.46,
+   "why": "上昇一色のなか数少ない下落",
+   "desc": "米国の不動産情報サービス会社です。物件データベースを企業に提供します。",
+   "news": [
+    {
+     "t": "実測：31.36ドル（−2.46%）",
+     "title": "実測：31.36ドル（−2.46%）",
+     "u": "https://finance.yahoo.com/quote/CSGP",
+     "url": "https://finance.yahoo.com/quote/CSGP",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日終値32.15ドルからの下落。21日の急騰（+8.8%）の反動が続いています。",
+     "body": "22日終値32.15ドルからの下落。21日の急騰（+8.8%）の反動が続いています。",
+     "pl": "→ 逆風。下落",
+     "dir": "down"
+    }
+   ]
+  }
+ ],
+ "kpiNews": {
+  "SPY": {
+   "label": "S&P500",
+   "items": [
+    {
+     "t": "実測：S&P500先物（3月限）は7,461（+0.26%）",
+     "title": "実測：S&P500先物（3月限）は7,461（+0.26%）",
+     "u": "https://finance.yahoo.com/quote/ESH27.CME",
+     "url": "https://finance.yahoo.com/quote/ESH27.CME",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日終値7,441.50からの上げ幅です。限月を明示したESH27で同じ限月どうしを比べています。",
+     "body": "23日終値7,441.50からの上げ幅です。限月を明示したESH27で同じ限月どうしを比べています。",
+     "pl": "→ 追い風。小幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：12/23終値は7,378.44（+0.82%・60.37高）",
+     "title": "実測：12/23終値は7,378.44（+0.82%・60.37高）",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "22日の7,318.07から反発し、約3週間ぶりの高値で終えました。",
+     "body": "22日の7,318.07から反発し、約3週間ぶりの高値で終えました。",
+     "pl": "→ 追い風。高値回復",
+     "dir": "up"
+    },
+    {
+     "t": "NPR：中国も関税休戦の延長を確認（AP・英語）",
+     "title": "NPR：中国も関税休戦の延長を確認（AP・英語）",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "s": "NPR（AP・英語）・12/24",
+     "src": "NPR（AP・英語）・12/24",
+     "sm": "年明けの最大の不確実性が半年先に延びました。アジア株も全面高で反応しています。",
+     "body": "年明けの最大の不確実性が半年先に延びました。アジア株も全面高で反応しています。",
+     "pl": "→ 追い風。関税リスク後退",
+     "dir": "up"
+    },
+    {
+     "t": "financefeeds：24日は米東部13時で早期終了（英語）",
+     "title": "financefeeds：24日は米東部13時で早期終了（英語）",
+     "u": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/",
+     "s": "financefeeds（英語）・12/24",
+     "src": "financefeeds（英語）・12/24",
+     "sm": "25日は休場、通常取引の再開は28日です。薄商いで値動きが荒くなりやすい時期です。",
+     "body": "25日は休場、通常取引の再開は28日です。薄商いで値動きが荒くなりやすい時期です。",
+     "pl": "→ 中立。薄商い",
+     "dir": "mix"
+    }
+   ]
+  },
+  "ORUKAN": {
+   "label": "オルカン（eMAXIS Slim 全世界株式）",
+   "items": [
+    {
+     "t": "みんかぶ：24日公表の基準価額は36,976円（+291円）",
+     "title": "みんかぶ：24日公表の基準価額は36,976円（+291円）",
+     "u": "https://itf.minkabu.jp/fund/0331418A",
+     "url": "https://itf.minkabu.jp/fund/0331418A",
+     "s": "みんかぶ・12/24",
+     "src": "みんかぶ・12/24",
+     "sm": "23日公表の36,685円から0.79%上昇。23日の米国株高と円安が反映された値です。",
+     "body": "23日公表の36,685円から0.79%上昇。23日の米国株高と円安が反映された値です。",
+     "pl": "→ 追い風。上昇",
+     "dir": "up"
+    },
+    {
+     "t": "実測：12/23のS&P500は0.82%高、ナスダック総合は1.14%高",
+     "title": "実測：12/23のS&P500は0.82%高、ナスダック総合は1.14%高",
+     "u": "https://finance.yahoo.com/quote/SPY",
+     "url": "https://finance.yahoo.com/quote/SPY",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "オルカンの基準価額は1日遅れで海外市場を映すため、23日の上昇が24日公表分に出ました。",
+     "body": "オルカンの基準価額は1日遅れで海外市場を映すため、23日の上昇が24日公表分に出ました。",
+     "pl": "→ 追い風。反映",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ドル円は161.95円（12/24・22時）",
+     "title": "実測：ドル円は161.95円（12/24・22時）",
+     "u": "https://finance.yahoo.com/quote/JPY%3DX",
+     "url": "https://finance.yahoo.com/quote/JPY%3DX",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "円安は、円換算の基準価額を押し上げる方向に働きます。",
+     "body": "円安は、円換算の基準価額を押し上げる方向に働きます。",
+     "pl": "→ 追い風。円換算で有利",
+     "dir": "up"
+    }
+   ]
+  },
+  "DIA": {
+   "label": "NYダウ",
+   "items": [
+    {
+     "t": "実測：ダウ先物（3月限）は50,634（+0.30%）",
+     "title": "実測：ダウ先物（3月限）は50,634（+0.30%）",
+     "u": "https://finance.yahoo.com/quote/YMH27.CBT",
+     "url": "https://finance.yahoo.com/quote/YMH27.CBT",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日の先物終値50,484からの上げです。限月を明示したYMH27で比べています。",
+     "body": "23日の先物終値50,484からの上げです。限月を明示したYMH27で比べています。",
+     "pl": "→ 追い風。小幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：12/23終値は50,106.46ドル（+0.65%・325.23高）",
+     "title": "実測：12/23終値は50,106.46ドル（+0.65%・325.23高）",
+     "u": "https://finance.yahoo.com/quote/DIA",
+     "url": "https://finance.yahoo.com/quote/DIA",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "終値で5万ドル台を回復しました。11セクターすべてが上昇した日です。",
+     "body": "終値で5万ドル台を回復しました。11セクターすべてが上昇した日です。",
+     "pl": "→ 追い風。5万ドル回復",
+     "dir": "up"
+    },
+    {
+     "t": "NPR：中国商務省も休戦延長を確認（AP・英語）",
+     "title": "NPR：中国商務省も休戦延長を確認（AP・英語）",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "s": "NPR（AP・英語）・12/24",
+     "src": "NPR（AP・英語）・12/24",
+     "sm": "関税の影響を受けやすい製造業の銘柄が多いダウには、特に効きやすい材料です。",
+     "body": "関税の影響を受けやすい製造業の銘柄が多いダウには、特に効きやすい材料です。",
+     "pl": "→ 追い風。関税リスク後退",
+     "dir": "up"
+    }
+   ]
+  },
+  "QQQ": {
+   "label": "ナスダック",
+   "items": [
+    {
+     "t": "実測：ナスダック100先物（3月限）は28,215.75（+0.26%）",
+     "title": "実測：ナスダック100先物（3月限）は28,215.75（+0.26%）",
+     "u": "https://finance.yahoo.com/quote/NQH27.CME",
+     "url": "https://finance.yahoo.com/quote/NQH27.CME",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日の28,142.50からの上げです。限月を明示したNQH27で比べています。",
+     "body": "23日の28,142.50からの上げです。限月を明示したNQH27で比べています。",
+     "pl": "→ 追い風。小幅高",
+     "dir": "up"
+    },
+    {
+     "t": "実測：12/23のナスダック総合は25,028.96（+1.14%）",
+     "title": "実測：12/23のナスダック総合は25,028.96（+1.14%）",
+     "u": "https://finance.yahoo.com/quote/QQQ",
+     "url": "https://finance.yahoo.com/quote/QQQ",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "半導体の買い戻しが効き、3指数で最も大きく上げました。",
+     "body": "半導体の買い戻しが効き、3指数で最も大きく上げました。",
+     "pl": "→ 追い風。反発",
+     "dir": "up"
+    },
+    {
+     "t": "TechTimes：トランプ氏「ブラックウェルだけ規制すべき」（英語）",
+     "title": "TechTimes：トランプ氏「ブラックウェルだけ規制すべき」（英語）",
+     "u": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "url": "https://www.techtimes.com/articles/332970/20261224/trump-says-shield-only-nvidia-blackwell-chip-export-bill-would-bar-china-licenses-add-tracking.htm",
+     "s": "TechTimes（英語）・12/24",
+     "src": "TechTimes（英語）・12/24",
+     "sm": "規制の範囲が狭まるなら、ハイテク株にとっての最悪の想定は和らぎます。",
+     "body": "規制の範囲が狭まるなら、ハイテク株にとっての最悪の想定は和らぎます。",
+     "pl": "→ 追い風。規制緩和の可能性",
+     "dir": "up"
+    },
+    {
+     "t": "TradingKey：アジアではサムスン1.6%高、キオクシア3%安（英語）",
+     "title": "TradingKey：アジアではサムスン1.6%高、キオクシア3%安（英語）",
+     "u": "https://www.tradingkey.com/analysis/stocks/more/262360311-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-match-tradingkey",
+     "url": "https://www.tradingkey.com/analysis/stocks/more/262360311-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-match-tradingkey",
+     "s": "TradingKey（英語）・12/24",
+     "src": "TradingKey（英語）・12/24",
+     "sm": "半導体のなかでも明暗が分かれており、買い戻しは一様ではありません。",
+     "body": "半導体のなかでも明暗が分かれており、買い戻しは一様ではありません。",
+     "pl": "→ 中立。銘柄で明暗",
+     "dir": "mix"
+    }
+   ]
+  },
+  "JPY": {
+   "label": "ドル円",
+   "items": [
+    {
+     "t": "実測：ドル円は161.95円（12/24・22時）",
+     "title": "実測：ドル円は161.95円（12/24・22時）",
+     "u": "https://finance.yahoo.com/quote/JPY%3DX",
+     "url": "https://finance.yahoo.com/quote/JPY%3DX",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日終値161.61円から0.34円の円安です。162円の節目が目前に迫っています。",
+     "body": "23日終値161.61円から0.34円の円安です。162円の節目が目前に迫っています。",
+     "pl": "→ 逆風。円安が進行",
+     "dir": "down"
+    },
+    {
+     "t": "FXStreet：薄商いで介入リスクが高まる（英語）",
+     "title": "FXStreet：薄商いで介入リスクが高まる（英語）",
+     "u": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132",
+     "url": "https://www.fxstreet.com/news/japanese-yen-dips-towards-16200-as-us-data-backs-fed-tightening-bets-202612241132",
+     "s": "FXStreet（英語）・12/24",
+     "src": "FXStreet（英語）・12/24",
+     "sm": "日本の当局は沈黙していますが、売買が細る時期を選んで動く傾向があると指摘しています。",
+     "body": "日本の当局は沈黙していますが、売買が細る時期を選んで動く傾向があると指摘しています。",
+     "pl": "→ 注目。介入警戒",
+     "dir": "mix"
+    },
+    {
+     "t": "economies.com：日銀1月利上げの織り込みは約85%（英語）",
+     "title": "economies.com：日銀1月利上げの織り込みは約85%（英語）",
+     "u": "https://www.economies.com/forex/usd-jpy-news/yen-slips-against-dollar-despite-expectations-of-further-bank-of-japan-rate-hikes-51340",
+     "url": "https://www.economies.com/forex/usd-jpy-news/yen-slips-against-dollar-despite-expectations-of-further-bank-of-japan-rate-hikes-51340",
+     "s": "economies.com（英語）・12/24",
+     "src": "economies.com（英語）・12/24",
+     "sm": "日銀が利上げしても円安が止まらないのは、米国の金利がなお高いためと説明しています。",
+     "body": "日銀が利上げしても円安が止まらないのは、米国の金利がなお高いためと説明しています。",
+     "pl": "→ 中立。金利差が主因",
+     "dir": "mix"
+    }
+   ]
+  },
+  "US10Y": {
+   "label": "米10年金利",
+   "items": [
+    {
+     "t": "CNBC：24日の米10年金利は5.011%へ小幅低下（英語）",
+     "title": "CNBC：24日の米10年金利は5.011%へ小幅低下（英語）",
+     "u": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+     "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+     "s": "CNBC（英語）・12/24",
+     "src": "CNBC（英語）・12/24",
+     "sm": "30年債も5.412%と1bp低下。コアPCEの上振れを消化した動きです。",
+     "body": "30年債も5.412%と1bp低下。コアPCEの上振れを消化した動きです。",
+     "pl": "→ 追い風。やや低下",
+     "dir": "up"
+    },
+    {
+     "t": "実測：12/23終値は5.03%",
+     "title": "実測：12/23終値は5.03%",
+     "u": "https://finance.yahoo.com/quote/%5ETNX",
+     "url": "https://finance.yahoo.com/quote/%5ETNX",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "物価の上振れにもかかわらず、ほとんど動きませんでした。利上げ観測は織り込み済みです。",
+     "body": "物価の上振れにもかかわらず、ほとんど動きませんでした。利上げ観測は織り込み済みです。",
+     "pl": "→ 中立。横ばい",
+     "dir": "mix"
+    },
+    {
+     "t": "CNBC：11月のコアPCEは前年比3.4%（英語）",
+     "title": "CNBC：11月のコアPCEは前年比3.4%（英語）",
+     "u": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+     "s": "CNBC（英語）・12/23",
+     "src": "CNBC（英語）・12/23",
+     "sm": "2023年11月以来の高さで、1月の追加利上げ観測が残る理由になっています。",
+     "body": "2023年11月以来の高さで、1月の追加利上げ観測が残る理由になっています。",
+     "pl": "→ 逆風。物価高止まり",
+     "dir": "down"
+    }
+   ]
+  },
+  "WTI": {
+   "label": "WTI原油",
+   "items": [
+    {
+     "t": "実測：WTI2月限は80.66ドル（−0.78%）",
+     "title": "実測：WTI2月限は80.66ドル（−0.78%）",
+     "u": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "url": "https://finance.yahoo.com/quote/CLG27.NYM",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日終値81.29ドルからの続落です。限月を明示したCLG27で同じ限月どうしを比べています。",
+     "body": "23日終値81.29ドルからの続落です。限月を明示したCLG27で同じ限月どうしを比べています。",
+     "pl": "→ 追い風。物価には好材料",
+     "dir": "up"
+    },
+    {
+     "t": "実測：ブレント2月限は90.12ドル（−0.58%）",
+     "title": "実測：ブレント2月限は90.12ドル（−0.58%）",
+     "u": "https://finance.yahoo.com/quote/BZG27.NYM",
+     "url": "https://finance.yahoo.com/quote/BZG27.NYM",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "90ドルの節目すれすれです。イラン情勢の緊張後退と在庫増が重しのままです。",
+     "body": "90ドルの節目すれすれです。イラン情勢の緊張後退と在庫増が重しのままです。",
+     "pl": "→ 追い風。供給不安は後退",
+     "dir": "up"
+    },
+    {
+     "t": "EnergyNow：イラン緊張の後退と在庫増で下落（ロイター・英語）",
+     "title": "EnergyNow：イラン緊張の後退と在庫増で下落（ロイター・英語）",
+     "u": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/",
+     "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/",
+     "s": "EnergyNow（ロイター・英語）・12/23",
+     "src": "EnergyNow（ロイター・英語）・12/23",
+     "sm": "米国の原油在庫が82.8万バレル増と予想外に積み上がったことも伝えられています。",
+     "body": "米国の原油在庫が82.8万バレル増と予想外に積み上がったことも伝えられています。",
+     "pl": "→ 追い風。供給は潤沢",
+     "dir": "up"
+    }
+   ]
+  },
+  "GOLD": {
+   "label": "金 1g（円換算）",
+   "items": [
+    {
+     "t": "実測：金は3,654.80ドル/oz（+1.00%）",
+     "title": "実測：金は3,654.80ドル/oz（+1.00%）",
+     "u": "https://finance.yahoo.com/quote/GCG27.CMX",
+     "url": "https://finance.yahoo.com/quote/GCG27.CMX",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "23日終値3,618.60ドルからの上昇です。円換算の1gは円安も重なり上がりやすい地合いです。",
+     "body": "23日終値3,618.60ドルからの上昇です。円換算の1gは円安も重なり上がりやすい地合いです。",
+     "pl": "→ 中立。資産の逃げ先",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：12/23の金終値は3,618.60ドル/oz（+0.31%）",
+     "title": "実測：12/23の金終値は3,618.60ドル/oz（+0.31%）",
+     "u": "https://finance.yahoo.com/quote/GCG27.CMX",
+     "url": "https://finance.yahoo.com/quote/GCG27.CMX",
+     "s": "実測・12/23",
+     "src": "実測・12/23",
+     "sm": "円換算の1gは18,802円でした。前日の18,753円から49円の上昇です（限月GCG27の実測で訂正）。",
+     "body": "円換算の1gは18,802円でした。前日の18,753円から49円の上昇です（限月GCG27の実測で訂正）。",
+     "pl": "→ 中立。小幅高",
+     "dir": "mix"
+    },
+    {
+     "t": "実測：ドル円は161.95円（12/24・22時）",
+     "title": "実測：ドル円は161.95円（12/24・22時）",
+     "u": "https://finance.yahoo.com/quote/JPY%3DX",
+     "url": "https://finance.yahoo.com/quote/JPY%3DX",
+     "s": "実測・12/24",
+     "src": "実測・12/24",
+     "sm": "円換算の金価格は、国際価格×ドル円÷31.1035で求めます。店頭小売価格とは差があります。",
+     "body": "円換算の金価格は、国際価格×ドル円÷31.1035で求めます。店頭小売価格とは差があります。",
+     "pl": "→ 中立。換算値",
+     "dir": "mix"
+    }
+   ]
+  }
+ },
+ "prevIdx": {
+  "SPY": {
+   "label": "S&P500",
+   "prevIdx": 7378
+  },
+  "DIA": {
+   "label": "NYダウ",
+   "prevIdx": 50106
+  },
+  "QQQ": {
+   "label": "ナスダック",
+   "prevIdx": 25029
+  }
+ },
+ "footerAsOf": "カードの株価・指数・原油・金は、すべて2026年12月23日（水）の米国市場の終値（実測の確定値）です。先物・為替・商品の途中経過は2026年12月24日（木）22時（日本時間）の実測です。<b>24日、中国商務省が米国との関税一時休戦の6カ月延長を確認しました。</b>期限は2027年1月から7月上旬へ延び、前日に米国側（ベッセント財務長官とグリア通商代表）が発表した内容を中国政府も認めた形です（NPR・AP）。<b>これを受けてアジア株は全面高です。</b>日経平均は418.76円高の60,615.39円（+0.70%）、台湾加権指数は2.06%高の38,040.02、香港ハンセン指数は0.46%高の22,697.41、韓国KOSPIは0.44%高の5,246.43、上海総合は0.14%高の3,583.72でした（実測・TradingKey）。米国株先物も22時時点で小幅高で、S&P500先物（3月限）は7,461（+0.26%）、ダウ先物（3月限）は50,634（+0.30%）、ナスダック100先物（3月限）は28,215.75（+0.26%）です。<b>一方でドル円は161円95銭と、162円の節目が目前に迫っています。</b>23日終値の161円61銭から0.34円の円安です。米国のコアPCEが3.4%と高止まりし1月の追加利上げ観測が残るなか、日銀の1月利上げも8割台で織り込まれていますが円安は止まっていません。年末で売買が細るなか、日本の通貨当局による介入が警戒されています（FXStreet・economies.com・実測）。<b>輸出規制法案は24日時点でも署名も拒否もされていません。</b>トランプ大統領はウォール・ストリート・ジャーナルに「ブラックウェルと将来の最上位チップだけ規制し、あとは中国に売るべきだ」と述べたと伝わります。法案は中国向け最上位品の許可を禁じ、H200などは議会への15日前通知で認め、先端品には位置追跡を義務づける内容です（TechTimes・The Korea Times）。商品は、WTI2月限が80.66ドル（−0.78%）、ブレント2月限が90.12ドル（−0.58%）と23日の大幅安のあとも戻りが鈍く、金は3,654.80ドル/oz（+1.00%）です。米10年金利は5.011%へ小幅低下しました（CNBC・実測）。個別では、再生可能エネルギーのXPLRインフラをエイリス・マネジメントが1口11ドルの現金で買収すると発表し、23日終値5.51ドルの約2倍の価格となりました（PR Newswire）。オルカン（eMAXIS Slim 全世界株式）の24日公表の基準価額は36,976円（291円高・+0.79%）で、23日の米国株高を映しています（みんかぶ）。24日の米国市場は短縮取引（米東部13時終了）、25日はクリスマスで休場です。参加者が減るなかで値動きが荒くなりやすい時期です。",
+ "glossary": [
+  {
+   "q": "CPI（消費者物価指数）とは？",
+   "a": "私たちが買うモノ・サービスの値段がどれだけ上がったかを示す「物価の体温計」。物価の上がり方が強いと、中央銀行は金利を上げて経済を冷まそうとするため、株にはマイナスに働きやすい指標です。「コアCPI」は変動の激しい食品・エネルギーを除いた数字で、物価の基調を見るのに使われます。"
+  },
+  {
+   "q": "FRB・FOMC・利上げって？",
+   "a": "FRBは米国の中央銀行、FOMCはその金利を決める会合です。金利が上がるとお金を借りるコストが増え、企業活動や株式投資にブレーキがかかるため、「利上げ観測が強まる＝株安要因」となるのが基本です。"
+  },
+  {
+   "q": "なぜ原油が上がると株が下がるの？",
+   "a": "原油は輸送・製造・電力などあらゆる産業のコストに直結します。原油高→物価高→金利が下がりにくい→株に不利、という連鎖です。ただしエネルギー関連企業にとっては収益増となり、株価の追い風になります。"
+  },
+  {
+   "q": "S&P500・ダウ・ナスダックの違いは？",
+   "a": "S&P500は米国の主要500社の平均で「市場全体」を映す指数。ダウは有名な大企業30社だけの平均。ナスダックはAppleやNVIDIAなどハイテク企業の比率が高い指数で、金利やAI関連ニュースに敏感に動きます。"
+  },
+  {
+   "q": "「織り込み」「様子見」ってどういう意味？",
+   "a": "「織り込み」は、将来の出来事（利上げなど）を予想して、株価に先に反映させておくこと。予想どおりの結果なら株価はあまり動かず、予想と違うと大きく動きます。「様子見」は重要な発表の前に売買を控えること。"
+  },
+  {
+   "q": "PPI（卸売物価指数）とCPIの違いは？",
+   "a": "CPIが「消費者が買う値段」なら、PPIは「企業同士が取引する値段（卸値）」の物価指数です。卸値は数カ月遅れて消費者の値段に反映されることが多いため、PPIは「未来のCPIの先行ヒント」として注目されます。両方落ち着いていれば、インフレ鎮静の説得力が増します。"
+  },
+  {
+   "q": "決算・EPS・ガイダンスって？",
+   "a": "決算は企業の「成績発表」（3カ月ごと）。EPSは1株あたりの利益で、成績の代表的な数字です。ガイダンスは会社自身による「来期の見通し」。株価は過去の成績より未来を見るので、決算の数字が良くてもガイダンスが弱いと売られ、逆に数字が悪くてもガイダンスが強ければ買われることがよくあります。"
+  },
+  {
+   "q": "PER（株価収益率）って何？",
+   "a": "「株価が1株利益の何倍まで買われているか」を示す割高・割安の目安です。例えばPER 30倍なら「30年分の利益に相当する値段」。成長期待が高い企業ほどPERは高くなります（NVIDIAは30倍台、成熟企業は15倍前後が目安）。高PER株は期待で買われている分、期待が崩れたときの下げも大きくなりがちです。"
+  },
+  {
+   "q": "時価総額って何？",
+   "a": "「株価 × 発行株式数」＝会社全体の値段です。米国の巨大テックは数兆ドル規模（NVIDIAは約5兆ドル＝日本の国家予算の数倍）。時価総額が大きい企業ほど指数（S&P500など）への影響も大きいため、大型株の急落は市場全体を揺らします。"
+  },
+  {
+   "q": "ETF（上場投資信託）って何？",
+   "a": "たくさんの株を詰め合わせて1つの商品にした「株の福袋」です。例えばSPYはS&P500全体、QQQはナスダック100に連動します。1本買うだけで数百社に分散投資できるため、初心者の定番。このダッシュボードの指数概算もETFの値動きから計算しています。"
+  },
+  {
+   "q": "長期金利（10年債利回り）と株の関係は？",
+   "a": "米国債の利回り（金利）が上がると、「リスクのある株より安全な債券でいいや」という資金移動が起こり、株には逆風になります。特に将来の利益に期待して買われているハイテク株は金利上昇に弱め。逆に金利低下はハイテク株の追い風です。"
+  },
+  {
+   "q": "円高・円安は米国株投資にどう影響する？",
+   "a": "日本から米国株を買う場合、株価とは別に為替の損益が乗ります。円安（1ドル150円→160円）になると持っている米国株の円建て価値は増え、円高になると減ります。「株は上がったのに円高で利益が消えた」も起こり得るので、ドル円の動き（このページ上部に表示）もセットで見るのがおすすめです。"
+  },
+  {
+   "q": "時間外取引（プレ・アフター）って何？",
+   "a": "通常取引（日本時間 夜22:30〜朝5:00頃）の前後にも取引できる時間帯があります。前が「プレマーケット」（夕方17:00頃〜）、後が「アフターマーケット」（朝5:00〜9:00頃）。決算発表は引け後に出ることが多いため、アフターの急騰急落は翌日の相場の予告編になります。参加者が少なく値が飛びやすい点には注意。"
+  },
+  {
+   "q": "「利益確定売り」「押し目買い」って？",
+   "a": "利益確定売りは、値上がりした株を売って利益を現金にすること。最高値更新の後に小さく下げるのは大抵これで、悪材料とは限りません。押し目買いは、上昇トレンド中の一時的な下げ（押し目）を狙って買うこと。「上がったら売る人、下がったら買う人」が交錯して相場は動きます。"
+  },
+  {
+   "q": "ローソク足チャートの見方（超入門）",
+   "a": "チャートの1本1本が「1日の値動き」を表します。四角い部分（実体）は始値と終値の間で、上に伸びるヒゲはその日の高値、下のヒゲは安値。実体が長い陽線（上昇）は買いの勢いが強かった日、長い上ヒゲは「高値で売りに押された」サインです。まずは「実体が長いか短いか」だけ見るのでも十分役立ちます。"
+  },
+  {
+   "q": "利上げの「織り込み確率」って何？",
+   "a": "金利先物の値動きから逆算した、「市場が次の会合で利上げを何%の確率で見込んでいるか」という数字です（CMEのFedWatchが有名）。例えば9月の利上げ確率が73%→85%と動けば、それだけで金利やドルが先に反応します。実際の決定より「確率の変化」が相場を動かすことが多く、このダッシュボードでも頻繁に登場する指標です。"
+  },
+  {
+   "q": "ドットチャートって？",
+   "a": "FOMC参加者ひとりひとりが「今後の政策金利はこのくらい」と予想した点（ドット）を散らばせた図で、年4回（3・6・9・12月）の会合で公表されます。今回の利上げの有無より「来年はどこまで続くか」が読めるため、株式市場は声明文と同じくらいこの図を注視します。点の集まりが上に動けば「タカ派」、下なら「ハト派」と受け止められます。"
+  },
+  {
+   "q": "円キャリー取引と「巻き戻し」って？",
+   "a": "金利の低い円を借りて、金利の高いドル資産（米国株・米国債など）で運用する取引です。日米の金利差が大きいほど儲かるため、円安と米国株高を同時に支える力になります。逆に日銀が利上げして金利差が縮んだり、急な円高が来ると、一斉に手じまい（巻き戻し）が起きて米国株まで売られることがあります。"
+  },
+  {
+   "q": "PCE（個人消費支出物価指数）とCPIの違いは？",
+   "a": "どちらも物価の指標ですが、FRBが「2%目標」の判断に使うのはPCEです。CPIは家計の買い物かごを固定して測るのに対し、PCEは消費者が実際に買ったもの全体（医療費なども含む）で測るため、対象が広く、変動が少しなだらかになります。市場ではCPI（毎月中旬）が先に出て話題になり、PCE（月末）が答え合わせになる流れです。"
+  },
+  {
+   "q": "セクターローテーション（主役交代）って？",
+   "a": "相場全体の資金が、ある業種から別の業種へ移動することです。例えば「AI半導体が買われる → 利益確定してAIソフトへ → さらにAIサーバー企業へ」といった流れ。指数がほとんど動かない日でも中身では大きく主役が入れ替わっていることがあり、上昇の裾野が広がるなら相場の持続力にとっては健全なサインと見られます。"
+  },
+  {
+   "q": "為替介入って？",
+   "a": "政府・日銀が市場で直接ドルを売って円を買い、円安を止めようとする操作です。2026年夏には過去最大の15.4兆円規模で、米国も協調する異例の介入がありました。ただ効果は一時的になりがちで、根本は日米の金利差です。介入の前に当局が銀行に相場水準を問い合わせる「レートチェック」が観測されると、それだけで円が買われることもあります。"
+  },
+  {
+   "q": "ドル決済システムからの排除（二次制裁）って？",
+   "a": "国際的な取引の多くは米ドルで決済され、送金は最終的に米国の銀行網を通ります。米国が「この相手と取引したらドル決済をさせない」と決めると、その企業は世界中との商売が事実上できなくなります。制裁対象の国ではなく、その国と取引する第三国の企業を狙うので「二次制裁」と呼びます。9月22日にベッセント財務長官が、イラン機に燃料や着陸業務を提供した海外の空港・企業を排除すると警告したのがこの例です。原油や物流のコストに響きます。"
+  },
+  {
+   "q": "先物の「限月（げんげつ）」「期近」って？",
+   "a": "原油などの先物は「いつ受け渡すか」ごとに別の契約に分かれていて、その受け渡しの月を限月と呼びます。いちばん近い限月を「期近（きぢか）」といい、ニュースの「WTI原油の価格」はたいていこの期近の値段です。期近は満期になると次の限月に入れ替わるので、その日だけは違う契約どうしを比べることになり、値段が飛んで見えます。9月22日がまさにそれで、自動計算では−6%に見えましたが、同じ11月限どうしの本当の下げは−2.58%でした。"
+  },
+  {
+   "q": "イールドカーブ（長短金利差）って？",
+   "a": "同じ国債でも、返してもらうまでの期間が2年のものと10年のものでは金利が違います。この期間ごとの金利を並べた線をイールドカーブと呼び、ふつうは期間が長いほど金利が高くなります。銀行は短い期間で安く資金を集めて長い期間で高く貸すのが本業なので、この「差」が広いほど儲かります。9月22日に銀行株が3%前後そろって下げたのは、10年と2年の金利差が0.25%（2月は0.74%）まで縮んでいたためです。"
+  },
+  {
+   "q": "ホルムズ海峡を迂回するパイプラインって？",
+   "a": "湾岸の産油国から出る原油の多くは、ふつうホルムズ海峡を通る船で運ばれます。ただしサウジアラビアには、東部の油田から国土を横切って紅海側のヤンブー港まで原油を送る「東西パイプライン」があり、ここを使えば海峡を通らずに輸出できます。日量で最大400万バレルを運べる能力があり、海峡が使えないときの逃げ道になります。9月23日には、無人機攻撃で止まっていたこのパイプラインが再稼働したと報じられ、原油の下げ材料として意識されました。"
+  },
+  {
+   "q": "PMI（購買担当者景気指数）って？",
+   "a": "企業で仕入れを担当する人に「先月と比べて生産・受注・雇用は増えたか減ったか」と毎月アンケートを取り、指数にしたものです。50が「変わらない」の境目で、上なら拡大、下なら縮小です。政府の統計より早く出るので景気の先回りに使われ、同じ調査の「投入物価」の指数は物価の先行きを映します。9月23日に出た9月の米国の速報値は総合58.4と5年ぶりの高さでしたが、投入物価が66.4と2022年10月以来の高さになり、株は利上げ警戒で下げました。"
+  },
+  {
+   "q": "国債の入札って？ 不調だとなぜ金利が上がるの？",
+   "a": "国は国債を売ってお金を借ります。その売り出しは入札で、買いたい人が「この利回りなら買います」と札を入れ、国は低い利回りの札から順に売ります。買い手が少ないと、より高い利回りを提示しないと売り切れないので落札利回りが上がり、市場全体の金利の目安を押し上げます。9月23日の5年債入札では最高落札利回りが5.033%と直近6回の平均4.186%を大きく上回り、この「買い手が引いた」結果が同じ日の10年金利5.11%への上昇を後押ししました。"
+  },
+  {
+   "q": "関税の「一時休戦」って？",
+   "a": "国どうしが関税のかけ合いをいったん止め、期限を区切って「これ以上は上乗せしない」と約束することです。米国と中国は2025年10月に韓国・釜山で休戦を結び、双方が関税と輸出規制の上乗せを止め、中国が米国産品の購入を増やすことで合意しました。期限が近づくと「切れたら関税が上がるのでは」という不安で、輸入に頼る小売や中国で売る半導体の株が売られやすくなります。9月24日に期限は来年1月10日まで約2か月延長されました。"
+  },
+  {
+   "q": "フォワードガイダンス（先行き指針）って？",
+   "a": "中央銀行が「当面は金利を上げません」といった先々の方針をあらかじめ示して、市場の不安を和らげる手法です。先の道筋が分かると企業や投資家は計画を立てやすく、株価も落ち着きやすくなります。9月24日、ウィリアムズNY連銀総裁はロンドンでの講演で「明示的なフォワードガイダンスの時代は終わった」と述べました。これからは毎回の物価や雇用の数字しだいで判断するという宣言に近く、指標が出るたびに金利と株価が振れやすくなります。"
+  },
+  {
+   "q": "新規失業保険申請件数って？",
+   "a": "先週アメリカで新たに失業保険を申し込んだ人の数で、毎週木曜の日本時間21時30分に発表されます。雇用統計が月1回なのに対して週ごとに出るので、労働市場の温度をいち早く測れます。申請が少ないほど「企業が人を手放していない」ことを意味し、賃金が下がりにくいので物価も下がりにくい、とFRBは受け取ります。だから今の局面では、申請が少ない＝良い数字ほど金利が上がって株の重しになりやすいのです。"
+  }
+ ],
+ "newsAsOf": "2026-12-24 22:30"
+}
