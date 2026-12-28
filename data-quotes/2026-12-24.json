@@ -113,10 +113,10 @@
   "fund": {
     "orukan": {
       "name": "eMAXIS Slim 全世界株式（オール・カントリー）",
-      "nav": 37224,
-      "chgYen": 248,
-      "chgPct": 0.67,
-      "asOf": "2026-12-25",
+      "nav": 37226,
+      "chgYen": 2,
+      "chgPct": 0.01,
+      "asOf": "2026-12-28",
       "source": "みんかぶ",
       "sourceUrl": "https://itf.minkabu.jp/fund/0331418A"
     }
